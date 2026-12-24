@@ -1,0 +1,20 @@
+name = "energy_density"
+defaultTargets = ["EnergyDensity", "QuarticObstruction", "PoissonCore", "Lattice", "Fischer", "Count", "Extremal"]
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "788cec44311d33059c33a64c5c1f032cd6768c64"
+[[lean_lib]]
+name = "EnergyDensity"
+[[lean_lib]]
+name = "QuarticObstruction"
+[[lean_lib]]
+name = "PoissonCore"
+[[lean_lib]]
+name = "Lattice"
+[[lean_lib]]
+name = "Fischer"
+[[lean_lib]]
+name = "Count"
+[[lean_lib]]
+name = "Extremal"

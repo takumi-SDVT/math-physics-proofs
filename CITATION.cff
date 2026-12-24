@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Four results in mathematical physics, with proofs and checks"
+abstract: "Unrefereed proofs, Lean code and checks: Poisson brackets of lattice energy densities; points of zero force of three masses with a Yukawa correction; a formal periodic closed universe; periodic Yang-Mills fields outside a ball. Produced with AI systems."
+type: dataset
+authors:
+  - family-names: Ishii
+    given-names: Takumi
+version: "1.0.0"
+date-released: 2026-12-24
+license:
+  - CC-BY-4.0
+  - Apache-2.0

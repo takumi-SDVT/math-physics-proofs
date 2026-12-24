@@ -1,0 +1,13 @@
+# Output of check_theorem1_main.py (run 2026-12-24). P+gJ = P means {g,J_k} is contained in P_k; P = J - (Casimirs) is the content of Theorem 1. "sl(0)" in the last block is G2.
+== python3 check_theorem1_main.py 2 5   (first number n: sl(n); n=0 means G2)
+sl(2) k=3: S=10 J=10 P=10 gJ=10 P+gJ=10
+sl(2) k=4: S=15 J=15 P=14 gJ=14 P+gJ=14
+sl(2) k=5: S=21 J=21 P=21 gJ=21 P+gJ=21
+== python3 check_theorem1_main.py 3 4   (first number n: sl(n); n=0 means G2)
+sl(3) k=3: S=120 J=119 P=119 gJ=119 P+gJ=119
+sl(3) k=4: S=330 J=330 P=329 gJ=329 P+gJ=329
+== python3 check_theorem1_main.py 4 3   (first number n: sl(n); n=0 means G2)
+sl(4) k=3: S=680 J=664 P=664 gJ=664 P+gJ=664
+== python3 check_theorem1_main.py 0 3   (first number n: sl(n); n=0 means G2)
+G2 Jacobi ok: True Killing rank 14
+sl(0) k=3: S=560 J=553 P=553 gJ=553 P+gJ=553

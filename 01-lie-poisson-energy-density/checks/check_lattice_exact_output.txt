@@ -1,0 +1,21 @@
+$ python3 check_lattice_exact.py 3 -5 2
+ degree <=2 closure: 141
+L 3 m2 -5 lam 2 rank by top degree [15, 126, 1596] of [21, 231, 1771]
+elements violating criticality at the uniform vacuum: 0
+M(q0,q0) in span: False
+M(q0,p0) in span: False
+M(q0,q0)^2 in span: False
+$ python3 check_lattice_exact.py 3 0 1
+ degree <=2 closure: 141
+L 3 m2 0 lam 1 rank by top degree [15, 126, 1596] of [21, 231, 1771]
+elements violating criticality at the uniform vacuum: 0
+M(q0,q0) in span: False
+M(q0,p0) in span: False
+M(q0,q0)^2 in span: True
+$ python3 check_lattice_exact.py 3 7 1
+ degree <=2 closure: 141
+L 3 m2 7 lam 1 rank by top degree [15, 126, 1596] of [21, 231, 1771]
+elements violating criticality at the uniform vacuum: 0
+M(q0,q0) in span: False
+M(q0,p0) in span: False
+M(q0,q0)^2 in span: False

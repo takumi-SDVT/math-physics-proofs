@@ -1,0 +1,7 @@
+A 1 dim 3 identities hold: True  pairs with c!=0: 9 of 9  span of those f: 3
+A 2 dim 8 identities hold: True  pairs with c!=0: 24 of 24  span of those f: 8
+A 4 dim 24 identities hold: True  pairs with c!=0: 72 of 72  span of those f: 24
+B 3 dim 21 identities hold: True  pairs with c!=0: 63 of 63  span of those f: 21
+C 3 dim 21 identities hold: True  pairs with c!=0: 63 of 63  span of those f: 21
+D 4 dim 28 identities hold: True  pairs with c!=0: 84 of 84  span of those f: 28
+G 2 dim 14 identities hold: True  pairs with c!=0: 42 of 42  span of those f: 14

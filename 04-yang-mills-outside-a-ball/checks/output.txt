@@ -1,0 +1,16 @@
+$ python3 check_spherical_identities.py
+E1: [0, 0]
+E2 (a_t): 0
+E2 (a_r): 0
+D_t^2: 0
+current: 0
+
+$ python3 check_su2_reduction.py
+Yang-Mills, component t : equals (E1)/(E2) up to a nonzero factor: True
+Yang-Mills, component r : equals (E1)/(E2) up to a nonzero factor: True
+Yang-Mills, component theta : equals (E1)/(E2) up to a nonzero factor: True
+Yang-Mills, component phi : equals (E1)/(E2) up to a nonzero factor: True
+r^2(|E|^2+|B|^2)=Q^2/r^2+2|D_t w|^2+2|D_r w|^2+(1-|w|^2)^2/r^2: True
+gauge action on (w,a): True
+D(x.sigma)/2i in t,r: [[0, 0, 0], [0, 0, 0]]  theta: [0, u(t, r), -v(t, r)]  phi (sin theta=3/5): [0, 3*v(t, r)/5, 3*u(t, r)/5]
+

@@ -1,0 +1,19 @@
+$ python3 certify_alpha.py
+alpha>=0, u in [0,40]: boxes 3416
+alpha in [-0.906,0], u in [0,40]: boxes 30996
+tail bound for |B y| etc (<0.1 suffices): [0.000000041613825417468553262393139207, 0.0000000416138254174685532623931415181]
+
+$ python3 h2h3_interval.py
+H2 ('PASS', 592)
+H3 ('PASS', 5418)
+H3 at alpha<=3175.4 (should fail): FAIL
+
+$ python3 check_six_interval.py
+1.65245799048 -20.7632679128 unique zero in box: True saddle
+1.7156286747 0.11765203267 unique zero in box: True saddle
+-1.42840188565 0.0842636280069 unique zero in box: True saddle
+0.361452577511 0.00554580716717 unique zero in box: True local maximum of V
+-0.367013843581 0.00574217214356 unique zero in box: True local maximum of V
+0.000374644990379 0.000286409359252 unique zero in box: True saddle
+verified 6 smallest distance 0.36112
+

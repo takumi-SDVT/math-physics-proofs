@@ -1,0 +1,51 @@
+$ python3 check_components.py
+off-diagonal zero: True
+S_tx=-(2/R)E1: True
+S_xx=-(2A^2/R)E3: True
+R^2R_x S_tt=N^2 E2 + (multiple of E1): True
+S_phph=sin^2 S_thth: True
+div: [-2*f(t, x)*Derivative(R(t, x), t)/R(t, x)**3, -2*f(t, x)*Derivative(R(t, x), x)/R(t, x)**3, 0, 0]
+
+$ python3 check_constraint_data.py
+Laplace eigenvalues: -8 -24
+charge, order 0 : sqrt(2)
+charge, order 1 : 0
+charge, order 2 : -40*sqrt(2)
+kappa*2rho first order / Y: 40
+homogeneous: Q(1),Q'(1),Q''(1)= sqrt(2) 0 -12*sqrt(2)
+
+$ python3 formal_series.py 9
+order 1 residual zero: True
+order 2 solved, unique; E1,E3,E2 (full, not only average) zero: True q_2=-10 0s
+order 3 solved, unique; E1,E3,E2 (full, not only average) zero: True W_2=-7964/25 0s
+order 4 solved, unique; E1,E3,E2 (full, not only average) zero: True q_4=-62729/50 0s
+order 5 solved, unique; E1,E3,E2 (full, not only average) zero: True W_4=-372188381/6250 0s
+order 6 solved, unique; E1,E3,E2 (full, not only average) zero: True q_6=-8027920515767/39900000 0s
+order 7 solved, unique; E1,E3,E2 (full, not only average) zero: True W_6=-569490098409751541/42393750000 0s
+order 8 solved, unique; E1,E3,E2 (full, not only average) zero: True q_8=-38764841422853100274600203221/1113242818807350000000 1s
+order 9 solved, unique; E1,E3,E2 (full, not only average) zero: True W_8=-109427532570072122908994487683243/32891265101126250000000 2s
+w2 = -1991/25 -79.64
+w4 = -411829191/25000 -16473.16764
+w(.002)=1.9996811764293 (from orders<=5)
+eps=0.002 series w=1.999681533694  collocation w=1.999681533694
+eps=0.005 series w=1.998012649770  collocation w=1.998012649484
+eps=0.001 series w=1.999920365858  collocation w=1.999920365851
+W = ['4', '0', '-7964/25', '0', '-372188381/6250', '0', '-569490098409751541/42393750000', '0', '-109427532570072122908994487683243/32891265101126250000000'] ['17.85', '15.62', '15.42', '15.5']
+
+$ python3 periodic_scalar_check.py 6 12 0.002
+J,K=6,12 eps=0.0020 w=1.999681533433 q=0.999960024777 colloc=2.1e-11 it=3 Einstein tt,xx,thth,tx: 4.9e-09 4.9e-09 1.4e-10 4.0e-11 N range 0.970..1.029  tail 1.0e-10 1.5e-13  (3s)
+
+$ python3 periodic_scalar_check.py 9 18 0.002,0.005,0.01,0.015
+J,K=9,18 eps=0.0020 w=1.999681533694 q=0.999960024777 colloc=4.0e-14 it=3 Einstein tt,xx,thth,tx: 1.4e-12 1.4e-12 9.0e-14 2.9e-14 N range 0.970..1.029  tail 1.1e-14 1.4e-17  (14s)
+J,K=9,18 eps=0.0050 w=1.998012649484 q=0.999750964566 colloc=2.9e-11 it=3 Einstein tt,xx,thth,tx: 1.6e-08 1.6e-08 2.0e-10 4.6e-11 N range 0.925..1.073  tail 3.6e-11 2.0e-13  (26s)
+J,K=9,18 eps=0.0100 w=1.992093787606 q=0.999015249251 colloc=2.9e-08 it=4 Einstein tt,xx,thth,tx: 2.0e-05 2.0e-05 9.7e-08 3.3e-08 N range 0.848..1.143  tail 1.0e-08 1.8e-10  (40s)
+J,K=9,18 eps=0.0150 w=1.982363052399 q=0.997825703558 colloc=1.2e-06 it=4 Einstein tt,xx,thth,tx: 8.2e-04 8.2e-04 2.5e-06 1.2e-06 N range 0.771..1.208  tail 2.0e-07 5.2e-09  (49s)
+
+$ python3 light_rays.py periodic_scalar_J6K12.json periodic_scalar_J9K18.json      # J6K12: periodic_scalar_check.py 6 12 0.002,0.005,0.01
+J,K=6,12 eps=0.0020 shift between -0.012331 and 0.012799; fixed points [(0.79971, 0.975185), (2.34189, 1.025446)]  (log slope)/eps: [-12.564, 12.564]
+J,K=6,12 eps=0.0050 shift between -0.029929 and 0.032848; fixed points [(0.82114, 0.939176), (2.32045, 1.064763)]  (log slope)/eps: [-12.55, 12.55]
+J,K=6,12 eps=0.0100 shift between -0.056787 and 0.068436; fixed points [(0.85685, 0.882474), (2.28474, 1.133178)]  (log slope)/eps: [-12.503, 12.503]
+J,K=9,18 eps=0.0020 shift between -0.012331 and 0.012799; fixed points [(0.79971, 0.975185), (2.34189, 1.025446)]  (log slope)/eps: [-12.564, 12.564]
+J,K=9,18 eps=0.0050 shift between -0.029929 and 0.032848; fixed points [(0.82114, 0.939176), (2.32045, 1.064763)]  (log slope)/eps: [-12.55, 12.55]
+J,K=9,18 eps=0.0100 shift between -0.056803 and 0.068421; fixed points [(0.85673, 0.882471), (2.28487, 1.133182)]  (log slope)/eps: [-12.503, 12.503]
+J,K=9,18 eps=0.0150 shift between -0.080565 and 0.106839; fixed points [(0.89205, 0.829961), (2.24954, 1.204876)]  (log slope)/eps: [-12.425, 12.425]

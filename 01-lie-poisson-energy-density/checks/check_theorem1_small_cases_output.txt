@@ -1,0 +1,41 @@
+# Output of check_theorem1_small_cases.py (run 2026-12-24). Columns: see the header of the script; gJ-P = 0 means P_k = {g, J_k}.
+== C 1 8
+C 1 dim g 3 dim S2 6 P2 5
+ k=3 S^k=10 S/J=0 J_inv=0 codimP=0 gJ-P=0 J/J2=None  0.0s
+ k=4 S^k=15 S/J=0 J_inv=1 codimP=1 gJ-P=0 J/J2=0  0.0s
+ k=5 S^k=21 S/J=0 J_inv=0 codimP=0 gJ-P=0 J/J2=0  0.0s
+ k=6 S^k=28 S/J=0 J_inv=1 codimP=1 gJ-P=0 J/J2=0  0.0s
+ k=7 S^k=36 S/J=0 J_inv=0 codimP=0 gJ-P=0 J/J2=0  0.0s
+ k=8 S^k=45 S/J=0 J_inv=1 codimP=1 gJ-P=0 J/J2=0  0.0s
+== C 2 6
+C 2 dim g 10 dim S2 55 P2 35
+ k=3 S^k=220 S/J=10 J_inv=0 codimP=10 gJ-P=0 J/J2=None  0.0s
+ k=4 S^k=715 S/J=1 J_inv=1 codimP=2 gJ-P=0 J/J2=84  0.1s
+ k=5 S^k=2002 S/J=0 J_inv=0 codimP=0 gJ-P=0 J/J2=10  0.5s
+ k=6 S^k=5005 S/J=0 J_inv=2 codimP=2 gJ-P=0 J/J2=0  4.0s
+== C 3 4
+C 3 dim g 21 dim S2 231 P2 126
+ k=3 S^k=1771 S/J=175 J_inv=0 codimP=175 gJ-P=0 J/J2=None  0.8s
+ k=4 S^k=10626 S/J=105 J_inv=1 codimP=106 gJ-P=0 J/J2=2520  11.1s
+== A 2 6
+A 2 dim g 8 dim S2 36 P2 27
+ k=3 S^k=120 S/J=1 J_inv=0 codimP=1 gJ-P=0 J/J2=None  0.0s
+ k=4 S^k=330 S/J=0 J_inv=1 codimP=1 gJ-P=0 J/J2=8  0.1s
+ k=5 S^k=792 S/J=0 J_inv=1 codimP=1 gJ-P=0 J/J2=0  0.2s
+ k=6 S^k=1716 S/J=0 J_inv=2 codimP=2 gJ-P=0 J/J2=0  0.4s
+== A 3 5
+A 3 dim g 15 dim S2 120 P2 84
+ k=3 S^k=680 S/J=16 J_inv=0 codimP=16 gJ-P=0 J/J2=None  0.2s
+ k=4 S^k=3060 S/J=1 J_inv=1 codimP=2 gJ-P=0 J/J2=209  0.9s
+ k=5 S^k=11628 S/J=0 J_inv=1 codimP=1 gJ-P=0 J/J2=15  16.2s
+== B 3 4
+B 3 dim g 21 dim S2 231 P2 168
+ k=3 S^k=1771 S/J=28 J_inv=0 codimP=28 gJ-P=0 J/J2=None  1.0s
+ k=4 S^k=10626 S/J=1 J_inv=1 codimP=2 gJ-P=0 J/J2=524  13.8s
+== D 4 3
+D 4 dim g 28 dim S2 406 P2 300
+ k=3 S^k=4060 S/J=56 J_inv=0 codimP=56 gJ-P=0 J/J2=None  2.1s
+== G 2 4
+G 2 dim g 14 dim S2 105 P2 77
+ k=3 S^k=560 S/J=7 J_inv=0 codimP=7 gJ-P=0 J/J2=None  0.1s
+ k=4 S^k=2380 S/J=0 J_inv=1 codimP=1 gJ-P=0 J/J2=91  0.8s

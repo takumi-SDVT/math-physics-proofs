@@ -1,0 +1,9 @@
+n 1 det coefficient 2 (n+1)! = 2 only top term: True
+n 2 det coefficient 6 (n+1)! = 6 only top term: True
+n 3 det coefficient 24 (n+1)! = 24 only top term: True
+n 4 det coefficient 120 (n+1)! = 120 only top term: True
+n 5 det coefficient 720 (n+1)! = 720 only top term: True
+k 3 psi(F) 64 formula 64
+k 4 psi(F) 160 formula 160
+k 5 psi(F) 576 formula 576
+k 6 psi(F) 2688 formula 2688

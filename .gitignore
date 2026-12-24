@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+.lake/
+minima
+periodic_scalar_J*.json
