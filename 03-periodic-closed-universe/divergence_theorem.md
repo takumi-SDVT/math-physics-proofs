@@ -1,14 +1,26 @@
 # The power series of the periodic closed universe does not converge
 
-Takumi Ishii, 24 December 2026. Written with AI systems; the README of this repository says who did what. Status: proof on paper, not refereed. An AI system of another developer (Gemini, Google) rederived every step and found the theorem correct. It asked for corrections in the wording of step 2 and for more precise statements; they are made here. Its own program, written from E1–E3, gives the same highest coefficients for n = 1 to 7. Computer algebra: `checks/check_divergence.py`.
+Takumi Ishii, 24 December 2026. Written with AI systems; the README of this repository says who did what. Status: proof on paper, not refereed. An AI system of another developer (Gemini, Google) rederived every step and found the theorem correct. It asked for corrections in the wording of step 2 and for more precise statements; they are made here. Its own program, written from E1–E3, gives the same highest coefficients for n = 1 to 7. Lemma 0 was missing in the first public version, where the bound was used without proof; the same system has checked it too, also by solving the first orders without assuming the bound. Computer algebra: `checks/check_divergence.py`.
 
-Notation and results of `formal_series_theorem.md` are used: Λ = 2, y = cos²x, z = 1 − y, C = cos ωt; a = Σεⁿa_n, b = Σεⁿb_n, ω² = 4 + O(ε²), q = 1 + O(ε²); a_n, b_n are polynomials in C and y of degree ≤ n in C and ≤ n in y; b_1 = (1+4y)C, a_1 = (12y−7)C. The series solves E1, E2, E3.
+Notation and results of `formal_series_theorem.md` are used: Λ = 2, y = cos²x, z = 1 − y, C = cos ωt; a = Σεⁿa_n, b = Σεⁿb_n, ω² = 4 + O(ε²), q = 1 + O(ε²); a_n, b_n are polynomials in C and y of degree ≤ n in C and ≤ n in y; b_1 = (1+4y)C, a_1 = (12y−7)C. The series solves E1, E2, E3. The bound on the degree in C is part of the formal theorem. The bound on the degree in y is Lemma 0 below.
 
 **Theorem.** For every r > 0 the numbers rⁿ·sup|b_n| (supremum over all t and x) are unbounded. So for every ε ≠ 0 the terms εⁿb_n are unbounded in the norm sup|·| over t and x, and the series for b does not converge uniformly.
 
 **Consequence.** There is no family of periodic solutions with this expansion that depends analytically on ε near ε = 0, as a map into the bounded functions of (ωt, x). This does **not** exclude true solutions: a divergent series can still be asymptotic to solutions, or to approximate solutions.
 
 ## Proof
+
+**0. The degree in y.** *Lemma 0.* a_n and b_n have degree ≤ n in y.
+
+*Proof.* The formal theorem says that a_n and b_n are polynomials in C and y. Induction on n; n = 1 is clear. Let n ≥ 2. Write k = 1 − 2z b_y and m = M/R. By the induction hypothesis the orders below n contribute terms of degree ≤ n in y to the order-n part of E1 divided by c e^b, and terms of degree ≤ n+1 to E2 divided by c e^b and to E3 multiplied by 2R. (z∂_y does not raise the degree. The explicit factors y and z occur at most once more.) The new constants q_n and W_{n−1} multiply polynomials of degree ≤ 2 ≤ n+1.
+
+*Harmonics cos jτ, j ≥ 1 (τ = ωt).* E1 gives a_n = b_n − 2z ∂_yb_n + g with g a polynomial of degree ≤ n. Inserted into the linear part of E3 this gives
+
+ 2z(∂_t²b_n − ℒb_n) + 4yz g_y + 2yg − 2zg + (degree ≤ n+1) = 0.
+
+So the polynomial ∂_t²b_n − ℒb_n has degree ≤ n in y. On the harmonic j it is T_jb_n with T_j = −4j² − ℒ, and T_jy^d = ((2d+1)² − 5 − 4j²)y^d + lower terms. The bracket vanishes only for j = 1, d = 1. So if b_n had degree d > n ≥ 2 in this harmonic, T_jb_n would have degree d > n. Hence b_n has degree ≤ n, and then so has a_n.
+
+*Time average.* Here a_n = b_n − 2z ∂_yb_n − P, where by E2 the polynomial (2y−1)P − 2yzP′ has degree ≤ n+1. It sends y^d to 2(d+1)y^{d+1} + lower terms, so deg P ≤ n. The rest is as before with g = −P and j = 0, where (2d+1)² − 5 never vanishes. ∎
 
 **1. Highest coefficients.** Let 𝓡 be the ring of formal series f = Σ_{n≥0} εⁿf_n with f_n ∈ ℚ[C,y] of degree ≤ n in C and ≤ n in y. Let [f_n] be the coefficient of Cⁿyⁿ in f_n. Since degrees are bounded by n in each variable,
 

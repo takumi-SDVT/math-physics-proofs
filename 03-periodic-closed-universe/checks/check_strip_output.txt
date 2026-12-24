@@ -1,0 +1,8 @@
+$ python3 check_strip.py 7
+1. E3 with a=b-2zb_y+g gives 2z(b_tt-Lb)+4yz g_y+2yg-2zg: True  zero order: True
+   (2y-1)P-2yzP' on y^d: leading coefficient [4, 6, 8, 10] = 2(d+1)
+2. orders 1..7: degrees <= n; Fourier coefficient (n,2n) of b_n is [b_n]/8^n, (n+1,2n+2) is 0: True
+3. formal solution of (M) to order 4: True
+   eps=0.30 integral/closed form: 1.0
+   eps=0.10 integral/closed form: 0.999999999999
+   eps=0.05 integral/closed form: 0.999999999975
