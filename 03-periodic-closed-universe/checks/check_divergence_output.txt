@@ -1,0 +1,7 @@
+$ python3 check_divergence.py
+1. E1 -> -2*p**2 - 4*p*r - p + r - 2*thp   equals the stated form: True
+   (E3)-(E2) after E1: 2*V*(2*U**2*p - 2*U**2*r - U**2 + 2*p + 2*r + 1)   multiple of 2p(1+T)+2r(1-T)+(1-T), T=U^2: True
+2. scalar equation delta*theta(p)=p(1-4p)-delta(1-4p+12p^2)/4: True
+4. c_k = ['1', '1', '23/4', '145/4', '2337/8', '21921/8', '1856823/64']  c_k>=k!/2 for k<=40: True
+3. u_n from the scalar equation: ['4', '96', '17536/3', '530432', '305731584/5', '8339849216', '9065613557760/7', '223705502318592', '380985479616004096/9']
+   from the full series        : ['4', '96', '17536/3', '530432', '305731584/5', '8339849216', '9065613557760/7', '223705502318592', '380985479616004096/9']  equal: True
