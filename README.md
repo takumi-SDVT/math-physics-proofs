@@ -1,6 +1,6 @@
 # Four results in mathematical physics, with proofs and checks
 
-Takumi Ishii (independent), 24 December 2026.
+Takumi Ishii (independent), 24 December 2026; part 3 extended on 25 December 2026.
 
 This repository fixes in public what has been proved so far, how each statement was checked, and what is still missing. **Nothing here has been refereed by a human expert.** The mathematics, programs and text were produced with AI systems; see "Who did what".
 
@@ -8,7 +8,7 @@ This repository fixes in public what has been proved so far, how each statement 
 |---|---|---|
 | `01-lie-poisson-energy-density` | What the energy densities of a lattice chain generate under Poisson brackets; and what a simple Lie algebra and the square of a highest root vector generate | Lean 4 for the chain; Lean 4 plus two textbook facts for the general theorem |
 | `02-three-masses-yukawa` | Three masses with a Newton + Yukawa force have at most four points of zero force if the Yukawa strength is at most 3175 | Paper proof, read by a second AI system; interval arithmetic for the numbers |
-| `03-periodic-closed-universe` | A formal power series for a closed universe that repeats in time and is not homogeneous exists to all orders, and it diverges; and no family of true solutions with bounded derivatives (up to order about 100) follows it | Paper proofs, read by other AI systems; numerical approximate solutions |
+| `03-periodic-closed-universe` | When can a closed universe with Λ > 0 return exactly to its initial state? Near the static universe, a spherically symmetric (and mirror symmetric) one cannot, although a formal power series for it exists to all orders. One that expands differently in three directions can, even without matter | Paper proofs, read by other AI systems; computer-assisted proofs with interval arithmetic |
 | `04-yang-mills-outside-a-ball` | A spherically symmetric SU(2) Yang–Mills field outside a ball that repeats in time is static | Paper proof, read by a second AI system |
 
 Levels of checking used below: **Lean** (the proof is checked by the Lean 4 kernel); **paper + AI review** (a written proof, rederived by an AI system of another developer); **numerical** (evidence, not proof).
@@ -46,21 +46,41 @@ Files: `proof.md`, `six_points_and_threshold.md`, `checks/`.
 
 **Closest earlier work.** The method extends S. Moran, F. Cordella, arXiv:2612.22234 (14 December 2026), who prove the bound four for every single power law, including Newton's. The duality and the counting are theirs. The changes needed for force laws that are not powers are in `proof.md`. We found no earlier bound for a Yukawa correction with three fixed sources.
 
-## 3. A closed universe that repeats in time
+## 3. When does a closed universe return?
 
-Files: `formal_series_theorem.md`, `divergence_theorem.md`, `strip_theorem.md`, `nonexistence_theorem.md`, `constraint_and_numerics.md`, `checks/`.
+Files: `formal_series_theorem.md`, `divergence_theorem.md`, `strip_theorem.md`, `nonexistence_theorem.md`, `nonexistence_without_derivative_bound.md`, `returning_small.md`, `returning_large.md`, `returning_vacuum.md`, `constraint_and_numerics.md`, `checks/`.
 
-**Proved.** Take Einstein's equations with Λ > 0 and a massless scalar field on closed spherical slices, near the static universe.
+Einstein's equations with Λ > 0 on ℝ×S³, with a massless scalar field or without matter. "Returns" means: the metric is periodic in time and not static. If there is a scalar field, only the metric returns; the field itself keeps growing.
+
+| Universe | Returns? | Status |
+|---|---|---|
+| Spherically symmetric, mirror symmetric, near the static universe, frequency near that of the first inhomogeneous oscillation (N = 3), waves not arbitrarily short | no | proved, read by two AI systems |
+| Homogeneous, small deviation from the static universe, scalar field | yes, three families | proved, read by one AI system; close to earlier work |
+| Homogeneous, large deviation, scalar field | yes, two families | computer-assisted proof, **not yet read by a second system** |
+| Homogeneous, no matter, two axes equal | no, for any size | proved, read by one AI system |
+| Homogeneous, no matter, three different axes | yes, at least two solutions | computer-assisted proof, done twice with separate programs |
+| Spherically symmetric without mirror symmetry; with arbitrarily short waves; with another frequency; with a large amplitude | open | |
+| Neither homogeneous nor spherically symmetric | open | |
+
+**Proved: spherical symmetry (no return).** Scalar field, near the static universe.
 - There is a unique formal power series in an amplitude ε for a spherically symmetric, inhomogeneous solution whose metric is periodic in time at every order (with the normalisation stated there). Its frequency is ω = 2 − (1991/25)ε² − … (Λ = 2, radius 1).
 - This series does not converge for any ε ≠ 0. Its terms do not even stay bounded.
 - A partial statement about true solutions: if they exist for a sequence ε → 0 and follow the series, then their extension to complex x cannot stay bounded in strips of width ½ log(1/ε) − const.
-- (Added 25 December 2026, `nonexistence_theorem.md`.) There is no family of smooth, spherically symmetric, reflection symmetric solutions with a periodic metric that starts at the static universe, follows this series (up to an error of order ε² in the sup norm) and has bounded derivatives up to order about 100.
+- `nonexistence_theorem.md`: there is no family of smooth, spherically symmetric, reflection symmetric solutions with a periodic metric that starts at the static universe, follows this series (up to an error of order ε² in the sup norm) and has bounded derivatives up to order about 100.
+- `nonexistence_without_derivative_bound.md` (new, 25 December 2026): the bound on derivatives is not needed. A smooth, periodic, reflection symmetric solution close to the static universe in the sup norm, with frequency close to 2, is static, unless arbitrarily short waves or steep fronts carry a fixed part of the amplitude at the centre. In particular no family of smooth solutions follows the series, not even at leading order.
 
-**Not proved.** Whether such a universe exists without these conditions: with derivatives that grow without bound as ε → 0, without the reflection symmetry, with very short waves, or with a large amplitude. Nothing is said about universes that are not spherically symmetric; numerically, homogeneous universes that expand differently in different directions can return exactly (not included here).
+**Proved: different expansion in different directions (return).** New on 25 December 2026. Metrics −dτ² + ¼Σa_i(τ)²σ_i² (Bianchi type IX).
+- `returning_small.md`: three families of returning universes with a scalar field start at the static universe. For small amplitude they are unstable.
+- `returning_large.md`: two of the families continue until the ratio of two axes is 2.15 and 1.61.
+- `returning_vacuum.md`: without matter, a universe with two equal axes never returns. With three different axes there are at least two solutions that return, with periods 1.8595… and 1.5758… (Λ = 2). Here nothing at all grows; the whole spacetime repeats.
+- Consequence: for every λ > 0 there are Lorentzian metrics on the closed manifold S³×S¹ with R_ab = λg_ab that are not of constant curvature.
 
-**How it was checked.** All four statements: paper + AI review (the last one was rederived by two AI systems, Gemini and Claude, in several rounds; no human expert has read it); the first nine orders in exact arithmetic. Numerical approximate solutions agree with the series to 12 digits at ε = 0.002, and all Einstein equations, computed separately from the four-dimensional metric, hold there up to 1.4·10⁻¹².
+**Not proved.** The open cases of the table. The instability of the returning universes of large amplitude and without matter: this is numerical only. A small disturbance seems to make them expand or collapse, so they are exact solutions and not a model of our universe.
 
-**Closest earlier work.** B. Losic, W. G. Unruh (arXiv:gr-qc/0408011) state that an inhomogeneous perturbation must be accompanied by the growing homogeneous one, which would exclude such series; H. Noh, J. Hwang, J. D. Barrow (arXiv:2003.14108) dispute this. We explain in `constraint_and_numerics.md` why the statement fails for a scalar field: a second-order shift of the conserved scalar charge satisfies the constraint, and, as we read it, eq. (38) of the earlier paper leaves out a term that is there because the momentum is a density. Periodic Einstein–scalar solutions were known, perturbatively and numerically, for Λ < 0. For Λ > 0 or closed slices we found none.
+**How it was checked.** Paper + AI review; the first nine orders of the series in exact arithmetic. The solutions without matter: one program with ball arithmetic (Arb) and a second, separate one in exact integer arithmetic by another AI system. Numerical approximate solutions agree with the series to 12 digits at ε = 0.002, and all Einstein equations, computed separately from the four-dimensional metric, hold there up to 1.4·10⁻¹². No human expert has read any of this.
+
+**Closest earlier work.** B. Losic, W. G. Unruh (arXiv:gr-qc/0408011) state that an inhomogeneous perturbation must be accompanied by the growing homogeneous one, which would exclude such series; H. Noh, J. Hwang, J. D. Barrow (arXiv:2003.14108) dispute this. We explain in `constraint_and_numerics.md` why the statement fails for a scalar field: a second-order shift of the conserved scalar charge satisfies the constraint, and, as we read it, eq. (38) of the earlier paper leaves out a term that is there because the momentum is a density. Periodic Einstein–scalar solutions were known, perturbatively and numerically, for Λ < 0.
+ For homogeneous universes: J. M. Heinzle, N. Röhr, C. Uggla (arXiv:gr-qc/0406072) show that a centre manifold of the static universe is filled with periodic orbits, for two equal axes and a fluid, so one of our three small families is not new in kind. H. P. de Oliveira, A. M. Ozorio de Almeida, I. Damião Soares, E. V. Tonini (arXiv:gr-qc/0202047) describe bounded orbits with three different axes for dust and Λ from the linear approximation, and remark that the case without dust has the same structure of chaos. In what we searched we found no proof and no computed orbit for the case without matter, and neither an example nor a nonexistence theorem for closed Lorentzian Einstein manifolds with λ > 0 and nonconstant curvature. The searches do not cover MathSciNet and Google Scholar.
 
 ## 4. Yang–Mills fields outside a ball
 
@@ -81,13 +101,14 @@ Files: `proof.md`, `checks/`.
 - **Takumi Ishii** wrote the notes from which the questions came, chose which questions to pursue, directed the work and its order, and set the rules for checking (search the literature first, have proofs read by a second system, say what is not proved). In part 1 he pointed out that the case N = 1, m = 0 needs a separate treatment.
 - **Claude** (Anthropic) turned the notes into precise statements, found and wrote the proofs, the Lean code, the programs and this text.
 - **Gemini** (Google) rederived the paper proofs as a second reader. The gaps and errors it found are repaired. Its reports are summarised in the files, not reproduced.
+- **Antigravity** (Google) rederived `returning_vacuum.md` and wrote the separate programs `verify_r4.py`, `verify_symbolic.py` and `check_floquet.py` in `03-periodic-closed-universe/checks/returning`.
 - The literature searches were made with AI systems with web search. "Read", "opened" and "we" in the files refer to this joint work: a paper marked as read was opened by an AI system at the places used, not necessarily by a person.
 
 An AI review is not a human review. Two AI systems can share the same blind spot. Please treat the paper proofs as unrefereed.
 
 ## How to run the checks
 
-Python 3 with numpy, scipy, sympy and mpmath. Run each program inside its `checks` folder; the expected output is stored next to it (`*output*.txt`), with the commands. `minima.cpp` needs a C++ compiler. Random searches stop after a fixed time, so their counts vary from one computer to another. For Lean see `01-lie-poisson-energy-density/lean/README.md`.
+Python 3 with numpy, scipy, sympy and mpmath; the programs `large_*.py` and `vacuum_proof.py` in part 3 also need python-flint. Run each program inside its `checks` folder; the expected output is stored next to it (`*output*.txt`), with the commands. `minima.cpp` needs a C++ compiler. Random searches stop after a fixed time, so their counts vary from one computer to another. For Lean see `01-lie-poisson-energy-density/lean/README.md`.
 
 ## Licence and citation
 

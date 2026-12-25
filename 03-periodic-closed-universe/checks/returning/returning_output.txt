@@ -1,0 +1,226 @@
+$ python3 check_small_families.py
+C'+2SC = 0
+linear part x''= [[-4, 4, 4], [4, -4, 4], [4, 4, -4]] eigenvalues {4: 1, -8: 2}  C(0)= 1
+L |G(z0;d)| for d=1e-2,1e-3,1e-4: [0.023, 0.0023, 0.00023]  det J(d->0) -24.3004
+P |G(z0;d)| for d=1e-2,1e-3,1e-4: [0.013, 0.0013, 0.00013]  det J(d->0) 43.3155
+R |G(z0;d)| for d=1e-2,1e-3,1e-4: [0.062, 0.0063, 0.00063]  det J(d->0) -67.3585
+formula for L, -(16/3)sinh(2h): -24.299092943837472
+
+$ python3 large_proof_run.py check P 0.77 large/P*.jsonl
+P boxes 1040 from 0 to 0.77  no gaps; min of C=phi'^2 >= 0.0005887471488676965
+$ python3 large_proof_run.py check R 0.32 large/R*.jsonl
+R boxes 149 from 0 to 0.32  no gaps; min of C=phi'^2 >= 0.0008696975623909127
+
+$ python3 large_glue.py P 24 K 4 large/P*.jsonl   (K = 0,1,2,3; several minutes each)
+P part 1 junctions 260 failures 0 range 0.0 0.77 min C 0.0005887471488676965
+P part 3 junctions 259 failures 0 range 0.0 0.77 min C 0.0005887471488676965
+P part 0 junctions 260 failures 0 range 0.0 0.77 min C 0.0005887471488676965
+P part 2 junctions 260 failures 0 range 0.0 0.77 min C 0.0005887471488676965
+
+$ python3 large_glue.py R 24 K 6 large/R*.jsonl   (K = 0,...,5)
+R part 0 junctions 25 failures 0 range 0.0 0.32 min C 0.0008696975623909127
+R part 1 junctions 25 failures 0 range 0.0 0.32 min C 0.0008696975623909127
+R part 2 junctions 25 failures 0 range 0.0 0.32 min C 0.0008696975623909127
+R part 3 junctions 25 failures 0 range 0.0 0.32 min C 0.0008696975623909127
+R part 4 junctions 24 failures 0 range 0.0 0.32 min C 0.0008696975623909127
+R part 5 junctions 24 failures 0 range 0.0 0.32 min C 0.0008696975623909127
+
+$ python3 vacuum_proof.py P .7709 .7716 8 24
+P [0.7709,0.7716] 8 intervals proved; gluing failures 0 ; C(a) = [0.00186 +/- 8.58e-6]  C(b) = [-0.0017 +/- 3.07e-5] ; 4d curvature K12 in 6.4012206718325615 6.42242756485939 (constant curvature would be 2/3)
+$ python3 vacuum_proof.py R .321 .322 5 24
+R [0.321,0.322] 5 intervals proved; gluing failures 0 ; C(a) = [0.0048 +/- 4.45e-5]  C(b) = [-0.0055 +/- 5.30e-5] ; 4d curvature K12 in 4.616160795092583 4.659823313355446 (constant curvature would be 2/3)
+
+$ python3 verify_symbolic.py
+========================================================================
+SYMBOLIC VERIFICATION OF SETTING, THEOREM R3, THEOREM R4, COROLLARY
+========================================================================
+[OK] Levi-Civita connection (torsion-free & metric-compatible) verified.
+[OK] All off-diagonal Ricci components R_{ab} (a != b) vanish identically.
+[OK] Setting: R_00 = -sum(x_i'' + v_i^2), R_ii = x_i'' + S v_i + Ric_i.
+[OK] Setting: Given (1), R_00 = -2 is equivalent to C = 0.
+[OK] Setting: C' = -2 S C holds identically along (1).
+[OK] Theorem R3: R_00 + R_33 and d^2 a / dt^2 = 1/a^3 verified.
+[OK] Theorem R3 (extra): Ric_1 + Ric_3 = 4/a^2 and Ric_3 = 2 c^2 / a^4.
+[OK] Theorem R4 (Not static): R_tt = N * Delta N => R_00 = (Delta N)/N = -2.
+[OK] Corollary: K(e1, e2) = K^Sigma(e1, e2) + v1*v2 and de Sitter K = 2/3 verified.
+[OK] Polynomial Kretschmann identity in (q, r, v) verified (de Sitter = 32/3).
+
+ALL SYMBOLIC CHECKS PASSED.
+
+$ python3 verify_r4.py
+========================================================================
+INDEPENDENT VERIFIED PROOF OF THEOREM R4 AND COROLLARY
+========================================================================
+[OK] Interval arithmetic kernel self-test passed (P = 128 bits, exact integer rounding).
+
+========================================================================
+RIGOROUS 4D KRAWCZYK PROOF FOR TYPE P
+========================================================================
+Initial box radius r0 = 2^(-20) ~= 9.537e-07
+Residual ||F(u0)||_inf <= 1.554e-23
+Contraction norm rho0 = ||I - A * DF(U0)||_inf <= 4.250e-02
+[PROVED] K(U0) strictly subset int(U0) and rho0 < 1 -> UNIQUE ZERO u* in U0!
+Refinement pass 2: r_in <= 4.053e-08, rho <= 1.806e-03, r_out <= 7.316e-11
+Refinement pass 3: r_in <= 7.316e-11, rho <= 3.259e-06, r_out <= 2.384e-16
+Refinement pass 4: r_in <= 2.384e-16, rho <= 1.062e-11, r_out <= 5.375e-24
+
+Verified tight enclosure of exact solution u*:
+  s1 in [-0.1509888057338354488778357697, -0.1509888057338354488778250206]
+  s2 in [-0.1171479316032584072247112148, -0.1171479316032584072247009074]
+  h  in [0.4648761481729117836645556940, 0.4648761481729117836645631935]
+  d  in [0.7712689584186181684560502826, 0.7712689584186181684560573352]
+[PROVED] h* > 0 and d* strictly in (0.7709, 0.7716).
+  T = 4h in [1.859504592691647134658222, 1.859504592691647134658253]
+  a_1(0) in [1.26446065739857781505, 1.26446065739857781506]
+  a_2(0) in [0.58471935322218589800, 0.58471935322218589801]
+  a_3(0) in [0.88945360513280586918, 0.88945360513280586919]
+  v_1(0) in [0.00000000000000000000, 0.00000000000000000000]
+  v_2(0) in [0.00000000000000000000, 0.00000000000000000000]
+  v_3(0) in [0.00000000000000000000, 0.00000000000000000000]
+  K_12(0) in [6.41225462942087002126, 6.41225462942087002127]
+[PROVED] Corollary: K_12(0) subset [6.40, 6.43] and K_12(0) > 2/3 (not constant curvature).
+[PROVED] Uniform scale factor bounds for ALL tau in R: a_i(tau) in [0.58468474, 1.26460926] subset (0, inf).
+[PROVED] Minimal period of P is strictly T_P = 4h* (x1 > x2 on [0, h*), transverse zero at h*).
+  Kret(0)  in [1121.365754968406, 1121.365754968407]
+  Kret(h*) in [343.786707283533, 343.786707283534]
+  Kret([0, h*]) subset [-737.5996, 1142.2797]
+[PROVED] Kret(0) != Kret(h*) -> Type P admits NO local timelike Killing field (not even locally stationary/static).
+Elapsed time for Type P: 4.31s
+
+========================================================================
+RIGOROUS 4D KRAWCZYK PROOF FOR TYPE R
+========================================================================
+Initial box radius r0 = 2^(-20) ~= 9.537e-07
+Residual ||F(u0)||_inf <= 7.611e-26
+Contraction norm rho0 = ||I - A * DF(U0)||_inf <= 5.441e-03
+[PROVED] K(U0) strictly subset int(U0) and rho0 < 1 -> UNIQUE ZERO u* in U0!
+Refinement pass 2: r_in <= 5.189e-09, rho <= 2.961e-05, r_out <= 1.536e-13
+Refinement pass 3: r_in <= 1.536e-13, rho <= 8.763e-10, r_out <= 1.347e-22
+Refinement pass 4: r_in <= 1.347e-22, rho <= 8.603e-19, r_out <= 5.509e-26
+
+Verified tight enclosure of exact solution u*:
+  s  in [-0.1241040702558104928785172149, -0.1241040702558104928785171196]
+  w  in [0.6585461318866919912039699577, 0.6585461318866919912039700670]
+  h  in [0.2626423154592809390091491030, 0.2626423154592809390091491402]
+  d  in [0.3214712030248998564315960280, 0.3214712030248998564315960562]
+[PROVED] h* > 0 and d* strictly in (0.321, 0.322).
+  T = 6h in [1.575853892755685634054894, 1.575853892755685634054895]
+  a_1(0) in [1.21819119652536938683, 1.21819119652536938684]
+  a_2(0) in [0.75213483310085373314, 0.75213483310085373315]
+  a_3(0) in [0.75213483310085373314, 0.75213483310085373315]
+  v_1(0) in [0.00000000000000000000, 0.00000000000000000000]
+  v_2(0) in [0.65854613188669199120, 0.65854613188669199121]
+  v_3(0) in [-0.65854613188669199121, -0.65854613188669199120]
+  K_12(0) in [4.63711753646479864886, 4.63711753646479864887]
+[PROVED] Corollary: K_12(0) subset [4.61, 4.66] and K_12(0) > 2/3 (not constant curvature).
+[CHECK] Paper's v_2(0) = 0.658546134 is strictly ABOVE rigorous upper bound [0.658546131886, 0.658546131887] (off by +2.1e-9).
+[PROVED] Uniform scale factor bounds for ALL tau in R: a_i(tau) in [0.70526706, 1.21822870] subset (0, inf).
+[PROVED] Minimal period of R is strictly T_R = 6h* (x1 > x2 > x3 on (0, h*), all 6 orderings occur once per 6h*).
+  Kret(0)  in [758.498884257433, 758.498884257434]
+  Kret(h*) in [-589.032489653489, -589.032489653488]
+  Kret([0, h*]) subset [-627.9176, 817.7332]
+[PROVED] Kret(0) != Kret(h*) -> Type R admits NO local timelike Killing field (not even locally stationary/static).
+Elapsed time for Type R: 3.64s
+
+========================================================================
+GLOBAL NON-ISOMETRY OF SPACETIMES P AND R
+========================================================================
+  sup_{tau in R} Kret_R(tau) <= 817.7332
+  Kret_P(0)                    >= 1121.3657
+[PROVED] P and R are strictly NON-ISOMETRIC 4D Lorentzian Einstein manifolds!
+
+========================================================================
+INDEPENDENT CHECK OF ENDPOINT C-ENCLOSURES IN ORIGINAL PROOF
+========================================================================
+  [P, d=0.7709] 3D Krawczyk PASSED (rho <= 1.786e-02): C(0) in [0.0018621200, 0.0018642884] subset [0.00185, 0.00187], K_12(0) in [6.40365979, 6.40366255]
+  [P, d=0.7716] 3D Krawczyk PASSED (rho <= 1.793e-02): C(0) in [-0.0016758594, -0.0016736794] subset [-0.0018, -0.0016], K_12(0) in [6.41997480, 6.41997758]
+  [R, d=0.321] 3D Krawczyk PASSED (rho <= 1.456e-03): C(0) in [0.0048363568, 0.0048365021] subset [0.0047, 0.0049], K_12(0) in [4.62392274, 4.62392291]
+  [R, d=0.322] 3D Krawczyk PASSED (rho <= 1.460e-03): C(0) in [-0.0054552397, -0.0054550927] subset [-0.0056, -0.0054], K_12(0) in [4.65198744, 4.65198762]
+
+ALL RIGOROUS VERIFICATIONS PASSED in 11.14s.
+
+$ python3 check_floquet.py      (floating point, not a proof)
+========================================================================
+FLOQUET STABILITY AND VOLUME DIAGNOSTICS (FLOAT64 AUXILIARY CHECK)
+========================================================================
+=== Type P (T = 1.859504592692) ===
+  Period closure error ||y(T) - y(0)||_2 = 4.680e-14
+  det(Monodromy) = 1.000000000000 (exact theoretical = 1)
+  Floquet multipliers (eigenvalues of 6x6 monodromy matrix M):
+    mu_1 = +24.0810021545 +0.0000000000j   (|mu| = 24.0810021545, Re(lambda) = +1.710898)
+    mu_2 = +23.5132498335 +0.0000000000j   (|mu| = 23.5132498335, Re(lambda) = +1.698067)
+    mu_3 = +1.0000004110 +0.0000000000j   (|mu| = 1.0000004110, Re(lambda) = +0.000000)
+    mu_4 = +0.9999995890 +0.0000000000j   (|mu| = 0.9999995890, Re(lambda) = -0.000000)
+    mu_5 = +0.0425292126 +0.0000000000j   (|mu| = 0.0425292126, Re(lambda) = -1.698067)
+    mu_6 = +0.0415265110 +0.0000000000j   (|mu| = 0.0415265110, Re(lambda) = -1.710898)
+  Volume factor a1*a2*a3 range: [0.65762163, 0.68676419] (ratio max/min = 1.044315)
+  Hubble trace S = v1+v2+v3 range: [-0.17974420, 0.17974420]
+=== Type R (T = 1.575853892756) ===
+  Period closure error ||y(T) - y(0)||_2 = 1.750e-14
+  det(Monodromy) = 1.000000000000 (exact theoretical = 1)
+  Floquet multipliers (eigenvalues of 6x6 monodromy matrix M):
+    mu_1 = +14.6330217911 +0.0000000000j   (|mu| = 14.6330217911, Re(lambda) = +1.702747)
+    mu_2 = -13.7461129745 +0.0000000000j   (|mu| = 13.7461129745, Re(lambda) = +1.663070)
+    mu_3 = +1.0000000793 +0.0000000000j   (|mu| = 1.0000000793, Re(lambda) = +0.000000)
+    mu_4 = +0.9999999207 +0.0000000000j   (|mu| = 0.9999999207, Re(lambda) = -0.000000)
+    mu_5 = -0.0727478380 +0.0000000000j   (|mu| = 0.0727478380, Re(lambda) = -1.663070)
+    mu_6 = +0.0683385848 +0.0000000000j   (|mu| = 0.0683385848, Re(lambda) = -1.702747)
+  Volume factor a1*a2*a3 range: [0.68913905, 0.69973739] (ratio max/min = 1.015379)
+  Hubble trace S = v1+v2+v3 range: [-0.09130232, 0.09130232]
+
+$ python3 bianchi9_vacuum.py P .04      (floating point, not a proof)
+P d 0.02 T 2.2217 q^2 0.99920 err 4e-16
+P d 0.06 T 2.2237 q^2 0.99283 err 3e-15
+P d 0.10 T 2.2274 q^2 0.98021 err 6e-16
+P d 0.14 T 2.2324 q^2 0.96160 err 1e-15
+P d 0.18 T 2.2381 q^2 0.93729 err 2e-16
+P d 0.22 T 2.2437 q^2 0.90762 err 3e-16
+P d 0.26 T 2.2483 q^2 0.87288 err 2e-15
+P d 0.30 T 2.2507 q^2 0.83329 err 1e-15
+P d 0.34 T 2.2500 q^2 0.78894 err 1e-15
+P d 0.38 T 2.2449 q^2 0.73976 err 2e-16
+P d 0.42 T 2.2344 q^2 0.68556 err 1e-15
+P d 0.46 T 2.2178 q^2 0.62608 err 1e-15
+P d 0.50 T 2.1943 q^2 0.56105 err 2e-15
+P d 0.54 T 2.1637 q^2 0.49033 err 9e-16
+P d 0.58 T 2.1260 q^2 0.41403 err 9e-16
+P d 0.62 T 2.0815 q^2 0.33264 err 5e-16
+P d 0.66 T 2.0306 q^2 0.24704 err 6e-16
+P d 0.70 T 1.9738 q^2 0.15860 err 6e-16
+P d 0.74 T 1.9116 q^2 0.06916 err 1e-15
+P d 0.78 T 1.8444 q^2 -0.01900 err 9e-16
+P VACUUM d 0.771268958419 T 1.859504592692 a_i(0) [1.26446066 0.58471935 0.88945361] x'(0) [0. 0. 0.]
+  back 7.0170359564051594e-12  max|phi2| 3.552713678800501e-15
+  a_i range [0.58471935 0.58471935 0.88945361] [1.26446066 1.26446066 1.13256592]  volume 0.6576..0.6868  max a_i/a_j 2.1625
+  multipliers [ 0.04153+0.j       0.04253+0.j       1.     -0.00004j  1.     +0.00004j
+ 23.51325+0.j      24.081  +0.j     ]
+$ python3 bianchi9_vacuum.py R .04      (floating point, not a proof)
+R d 0.02 T 2.2173 q^2 0.99534 err 2e-15
+R d 0.06 T 2.1867 q^2 0.95989 err 8e-16
+R d 0.10 T 2.1321 q^2 0.89146 err 8e-16
+R d 0.14 T 2.0590 q^2 0.79043 err 1e-15
+R d 0.18 T 1.9714 q^2 0.65716 err 6e-15
+R d 0.22 T 1.8720 q^2 0.49395 err 2e-15
+R d 0.26 T 1.7626 q^2 0.30673 err 4e-16
+R d 0.30 T 1.6436 q^2 0.10672 err 2e-16
+R d 0.34 T 1.5150 q^2 -0.08829 err 4e-16
+R VACUUM d 0.321471203025 T 1.575853892753 a_i(0) [1.2181912  0.75213483 0.75213483] x'(0) [ 0.          0.65854613 -0.65854613]
+  back 1.1350246849354234e-11  max|phi2| 2.6645352591003757e-15
+  a_i range [0.70529415 0.70529475 0.70529475] [1.2181912  1.21818356 1.21818356]  volume 0.6891..0.6997  max a_i/a_j 1.6511
+  multipliers [-13.74611+0.j       -0.07275+0.j        0.06834+0.j
+   1.     -0.00003j   1.     +0.00003j  14.63302+0.j     ]
+
+$ python3 bianchi9_map.py L 1. 3      (floating point, not a proof)
+L d 0.02 T 2.2218  max axis ratio 1.020  vol 1.000..1.000  phi2 min 0.9994 q 0.9995  back 1e-12  multipliers [85.046+0.j  1.   +0.j  1.   -0.j  1.   +0.j  1.   -0.j  0.012+0.j]
+L d 0.11 T 2.2305  max axis ratio 1.116  vol 0.992..0.994  phi2 min 0.9841 q 0.9857  back 2e-12  multipliers [85.755+0.j     1.   +0.j     0.999-0.035j  0.999+0.035j  1.   +0.j
+  0.012+0.j   ]
+L d 0.20 T 2.2491  max axis ratio 1.221  vol 0.975..0.981  phi2 min 0.9520 q 0.9571  back 2e-11  multipliers [87.293+0.j     1.   +0.j     0.983-0.184j  0.983+0.184j  1.   +0.j
+  0.011+0.j   ]
+L d 0.45 T 2.3390  max axis ratio 1.568  vol 0.896..0.926  phi2 min 0.8088 q 0.8330  back 1e-11  multipliers [95.222+0.j     1.   +0.j     0.086-0.996j  0.086+0.996j  1.   +0.j
+  0.011+0.j   ]
+L d 0.75 T 2.5014  max axis ratio 2.117  vol 0.771..0.850  phi2 min 0.5963 q 0.6562  back 2e-11  multipliers [112.008+0.j      1.   +0.j     -0.824+0.566j  -0.824-0.566j
+   1.   +0.j      0.009+0.j   ]
+L d 0.95 T 2.6357  max axis ratio 2.586  vol 0.684..0.803  phi2 min 0.4595 q 0.5440  back 3e-11  multipliers [128.876+0.j   2.789+0.j   1.   +0.j   1.   +0.j   0.359+0.j   0.008+0.j]
+
+The files large/*.jsonl were written by large_proof_run.py, for example
+$ python3 large_proof_run.py P 0 .12 24 large/P01.jsonl 1700      (the 20 jobs took about 70 minutes of computing time in total)

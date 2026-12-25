@@ -1,6 +1,6 @@
 # No periodic closed universe with bounded derivatives grows out of the N = 3 mode
 
-Takumi Ishii, 25 December 2026. Written with AI systems; the README of this repository says who did what. Status: proof on paper, not refereed by a human expert. Two AI systems (Gemini, Google; Claude, Anthropic) refereed three earlier versions step by step. In the last round they found no fatal error, and the text below differs from what they read only by added hypotheses and explanations. In earlier rounds Lemma 6 had to be rewritten.
+Takumi Ishii, 25 December 2026. Written with AI systems; the README of this repository says who did what. Status: proof on paper, not refereed by a human expert. Two AI systems (Gemini, Google; Claude, Anthropic) refereed three earlier versions step by step. In the last round they found no fatal error, and the text below differs from what they read only by added hypotheses and explanations. In earlier rounds Lemma 6 had to be rewritten. The bound on derivatives (H2) is removed in `nonexistence_without_derivative_bound.md`.
 
 Uses: `formal_series_theorem.md` (the formal series), `divergence_theorem.md` (its divergence), `strip_theorem.md` (Theorem A).
 
