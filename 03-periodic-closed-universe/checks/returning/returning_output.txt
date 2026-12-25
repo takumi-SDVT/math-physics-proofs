@@ -11,6 +11,11 @@ P boxes 1040 from 0 to 0.77  no gaps; min of C=phi'^2 >= 0.0005887471488676965
 $ python3 large_proof_run.py check R 0.32 large/R*.jsonl
 R boxes 149 from 0 to 0.32  no gaps; min of C=phi'^2 >= 0.0008696975623909127
 
+$ python3 large_anchor.py P large/P*.jsonl
+P first interval [0,0.004] linear zero inside the box at d=0: [True, True, True]  distance/radius [3.33609839350564e-05, 3.44836435051568e-05, 0.009065289904336223]  h >= 0.46542
+$ python3 large_anchor.py R large/R*.jsonl
+R first interval [0,0.004] linear zero inside the box at d=0: [True, True, True]  distance/radius [0.004391274932861952, 0.024038432506811223, 0.031103061969668142]  h >= 0.26343
+
 $ python3 large_glue.py P 24 K 4 large/P*.jsonl   (K = 0,1,2,3; several minutes each)
 P part 1 junctions 260 failures 0 range 0.0 0.77 min C 0.0005887471488676965
 P part 3 junctions 259 failures 0 range 0.0 0.77 min C 0.0005887471488676965

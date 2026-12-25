@@ -56,7 +56,7 @@ Einstein's equations with Λ > 0 on ℝ×S³, with a massless scalar field or wi
 |---|---|---|
 | Spherically symmetric, mirror symmetric, near the static universe, frequency near that of the first inhomogeneous oscillation (N = 3), waves not arbitrarily short | no | proved, read by two AI systems |
 | Homogeneous, small deviation from the static universe, scalar field | yes, three families | proved, read by one AI system; close to earlier work |
-| Homogeneous, large deviation, scalar field | yes, two families | computer-assisted proof, **not yet read by a second system** |
+| Homogeneous, large deviation, scalar field | yes, two families | computer-assisted proof, done twice with separate programs |
 | Homogeneous, no matter, two axes equal | no, for any size | proved, read by one AI system |
 | Homogeneous, no matter, three different axes | yes, at least two solutions | computer-assisted proof, done twice with separate programs |
 | Spherically symmetric without mirror symmetry; with arbitrarily short waves; with another frequency; with a large amplitude | open | |
@@ -77,7 +77,7 @@ Einstein's equations with Λ > 0 on ℝ×S³, with a massless scalar field or wi
 
 **Not proved.** The open cases of the table. The instability of the returning universes of large amplitude and without matter: this is numerical only. A small disturbance seems to make them expand or collapse, so they are exact solutions and not a model of our universe.
 
-**How it was checked.** Paper + AI review; the first nine orders of the series in exact arithmetic. The solutions without matter: one program with ball arithmetic (Arb) and a second, separate one in exact integer arithmetic by another AI system. Numerical approximate solutions agree with the series to 12 digits at ε = 0.002, and all Einstein equations, computed separately from the four-dimensional metric, hold there up to 1.4·10⁻¹². No human expert has read any of this.
+**How it was checked.** Paper + AI review; the first nine orders of the series in exact arithmetic. The solutions of large amplitude and those without matter: one program with ball arithmetic (Arb) and a second, separate one by another AI system, with outward rounding or exact integers. Numerical approximate solutions agree with the series to 12 digits at ε = 0.002, and all Einstein equations, computed separately from the four-dimensional metric, hold there up to 1.4·10⁻¹². No human expert has read any of this.
 
 **Closest earlier work.** B. Losic, W. G. Unruh (arXiv:gr-qc/0408011) state that an inhomogeneous perturbation must be accompanied by the growing homogeneous one, which would exclude such series; H. Noh, J. Hwang, J. D. Barrow (arXiv:2003.14108) dispute this. We explain in `constraint_and_numerics.md` why the statement fails for a scalar field: a second-order shift of the conserved scalar charge satisfies the constraint, and, as we read it, eq. (38) of the earlier paper leaves out a term that is there because the momentum is a density. Periodic Einstein–scalar solutions were known, perturbatively and numerically, for Λ < 0.
  For homogeneous universes: J. M. Heinzle, N. Röhr, C. Uggla (arXiv:gr-qc/0406072) show that a centre manifold of the static universe is filled with periodic orbits, for two equal axes and a fluid, so one of our three small families is not new in kind. H. P. de Oliveira, A. M. Ozorio de Almeida, I. Damião Soares, E. V. Tonini (arXiv:gr-qc/0202047) describe bounded orbits with three different axes for dust and Λ from the linear approximation, and remark that the case without dust has the same structure of chaos. In what we searched we found no proof and no computed orbit for the case without matter, and neither an example nor a nonexistence theorem for closed Lorentzian Einstein manifolds with λ > 0 and nonconstant curvature. The searches do not cover MathSciNet and Google Scholar.
@@ -101,14 +101,14 @@ Files: `proof.md`, `checks/`.
 - **Takumi Ishii** wrote the notes from which the questions came, chose which questions to pursue, directed the work and its order, and set the rules for checking (search the literature first, have proofs read by a second system, say what is not proved). In part 1 he pointed out that the case N = 1, m = 0 needs a separate treatment.
 - **Claude** (Anthropic) turned the notes into precise statements, found and wrote the proofs, the Lean code, the programs and this text.
 - **Gemini** (Google) rederived the paper proofs as a second reader. The gaps and errors it found are repaired. Its reports are summarised in the files, not reproduced.
-- **Antigravity** (Google) rederived `returning_vacuum.md` and wrote the separate programs `verify_r4.py`, `verify_symbolic.py` and `check_floquet.py` in `03-periodic-closed-universe/checks/returning`.
+- **Antigravity** (Google) rederived `returning_vacuum.md` and `returning_large.md` and wrote the separate programs `verify_r4.py`, `verify_symbolic.py`, `check_floquet.py`, `prove_r2.cpp` and `check_r2_extra.py` in `03-periodic-closed-universe/checks/returning`.
 - The literature searches were made with AI systems with web search. "Read", "opened" and "we" in the files refer to this joint work: a paper marked as read was opened by an AI system at the places used, not necessarily by a person.
 
 An AI review is not a human review. Two AI systems can share the same blind spot. Please treat the paper proofs as unrefereed.
 
 ## How to run the checks
 
-Python 3 with numpy, scipy, sympy and mpmath; the programs `large_*.py` and `vacuum_proof.py` in part 3 also need python-flint. Run each program inside its `checks` folder; the expected output is stored next to it (`*output*.txt`), with the commands. `minima.cpp` needs a C++ compiler. Random searches stop after a fixed time, so their counts vary from one computer to another. For Lean see `01-lie-poisson-energy-density/lean/README.md`.
+Python 3 with numpy, scipy, sympy and mpmath; the programs `large_*.py` and `vacuum_proof.py` in part 3 also need python-flint. Run each program inside its `checks` folder; the expected output is stored next to it (`*output*.txt`), with the commands. `minima.cpp` and `prove_r2.cpp` need a C++ compiler; the second one needs an x86-64 processor and the options given in its first lines. Random searches stop after a fixed time, so their counts vary from one computer to another. For Lean see `01-lie-poisson-energy-density/lean/README.md`.
 
 ## Licence and citation
 

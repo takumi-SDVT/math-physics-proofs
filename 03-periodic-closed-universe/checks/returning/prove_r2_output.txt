@@ -1,0 +1,88 @@
+=== Self-verified constants & axis ratios (FE_UPWARD, zero libm transcendentals) ===
+pi       in [3.141592653589788, 3.141592653589797]
+sqrt(8)  in [2.828427124746189, 2.828427124746191]
+sqrt(3)  in [1.732050807568877, 1.732050807568878]
+e^0.77   in [2.159766253784914, 2.159766253784916] > 2.15 ? PASS
+e^0.48   in [1.616074402192893, 1.616074402192894] > 1.61 ? PASS
+
+====================================================================
+RIGOROUS VERIFICATION OF FAMILY P
+Target range: (0, 77/100]
+Dyadic verified domain: [0, 0.77001953125]
+Number of intervals: 985, Junctions: 984
+====================================================================
+[PASS] d = 0 anchoring: exact linear-problem zero strictly inside Z_0(0)
+[INFO] Certified enclosure at d = 77/100 (outward-rounded decimals):
+       p1   in [-0.1954116051, -0.1951626362]
+       p2   in [-0.1513440409, -0.1510903543]
+       h    in [0.4653565953, 0.4654808951]
+       C(0) in [0.005160049565, 0.007626246004]
+[PASS] All 985 Krawczyk intervals verified (0 failures)
+[PASS] All 984 junction gluings verified (0 failures, max q_junc <= 0.0002718)
+[PASS] Interval widths: min >= 0.00024414, max <= 0.0078125
+[PASS] Max box radius r <= 0.00399143
+[PASS] Max Krawczyk contraction factor q <= 0.698317 (< 1)
+[PASS] Certified lower bound min h(d) >= 0.46533512 (> 0)
+[PASS] Certified lower bound min_{d} C(0; d) >= 0.0050244263 (> 0)
+[PASS] Certified lower bound min_{d, tau in R} C(tau; d) >= 0.0039324195 (> 0)
+[PASS] Minimal period (4h) verified on all intervals: YES
+       (At exact target endpoint: C(0) >= 0.0051600495, C(tau) >= 0.0039324195)
+
+Sample certified segment enclosures:
+  seg    0 d in [0.00000000, 0.00781250] y0=(-0.00127, 0.00036, 0.55536) r_max=3.99e-03
+  seg   82 d in [0.30078125, 0.30273438] y0=(-0.08641, 0.00670, 0.56269) r_max=6.67e-04
+  seg  164 d in [0.43261719, 0.43359375] y0=(-0.11286, -0.01670, 0.55742) r_max=3.20e-04
+  seg  246 d in [0.51269531, 0.51367188] y0=(-0.12770, -0.04015, 0.54625) r_max=4.92e-04
+  seg  328 d in [0.56152344, 0.56201172] y0=(-0.13728, -0.05732, 0.53602) r_max=1.59e-04
+  seg  410 d in [0.60156250, 0.60205078] y0=(-0.14592, -0.07292, 0.52564) r_max=1.98e-04
+  seg  492 d in [0.64160156, 0.64208984] y0=(-0.15551, -0.08972, 0.51362) r_max=2.50e-04
+  seg  574 d in [0.66967773, 0.66992188] y0=(-0.16289, -0.10211, 0.50430) r_max=7.54e-05
+  seg  656 d in [0.68969727, 0.68994141] y0=(-0.16858, -0.11133, 0.49720) r_max=8.65e-05
+  seg  738 d in [0.70971680, 0.70996094] y0=(-0.17463, -0.12083, 0.48974) r_max=9.95e-05
+  seg  820 d in [0.72973633, 0.72998047] y0=(-0.18107, -0.13063, 0.48196) r_max=1.15e-04
+  seg  902 d in [0.74975586, 0.75000000] y0=(-0.18794, -0.14073, 0.47386) r_max=1.33e-04
+  seg  984 d in [0.76977539, 0.77001953] y0=(-0.19525, -0.15116, 0.46546) r_max=1.54e-04
+
+====================================================================
+RIGOROUS VERIFICATION OF FAMILY R
+Target range: (0, 32/100]
+Dyadic verified domain: [0, 0.320068359375]
+Number of intervals: 175, Junctions: 174
+====================================================================
+[PASS] d = 0 anchoring: exact linear-problem zero strictly inside Z_0(0)
+[INFO] Certified enclosure at d = 32/100 (outward-rounded decimals):
+       p1   in [-0.3834714721, -0.3827984448]
+       p2   in [0.7227966269, 0.7230480399]
+       h    in [0.2633957186, 0.2634672278]
+       C(0) in [0.01434779885, 0.01570042181]
+[PASS] All 175 Krawczyk intervals verified (0 failures)
+[PASS] All 174 junction gluings verified (0 failures, max q_junc <= 2.908e-05)
+[PASS] Interval widths: min >= 0.000732421, max <= 0.00390625
+[PASS] Max box radius r <= 0.00399508
+[PASS] Max Krawczyk contraction factor q <= 0.413281 (< 1)
+[PASS] Certified lower bound min h(d) >= 0.26328203 (> 0)
+[PASS] Certified lower bound min_{d} C(0; d) >= 0.013511721 (> 0)
+[PASS] Certified lower bound min_{d, tau in R} C(tau; d) >= 0.011398757 (> 0)
+[PASS] Minimal period (6h) verified on all intervals: YES
+       (At exact target endpoint: C(0) >= 0.014347798, C(tau) >= 0.011398757)
+
+Sample certified segment enclosures:
+  seg    0 d in [0.00000000, 0.00390625] y0=(-0.00195, 0.86183, 0.37023) r_max=3.25e-03
+  seg   14 d in [0.05468750, 0.05859375] y0=(-0.05357, 0.76672, 0.36505) r_max=3.81e-03
+  seg   28 d in [0.08984375, 0.09179688] y0=(-0.08512, 0.72666, 0.35774) r_max=1.09e-03
+  seg   42 d in [0.11718750, 0.11914062] y0=(-0.11115, 0.70360, 0.35015) r_max=1.25e-03
+  seg   56 d in [0.14453125, 0.14648438] y0=(-0.13852, 0.68754, 0.34128) r_max=1.48e-03
+  seg   70 d in [0.17187500, 0.17382812] y0=(-0.16775, 0.67778, 0.33133) r_max=1.80e-03
+  seg   84 d in [0.19921875, 0.20117188] y0=(-0.19938, 0.67383, 0.32043) r_max=2.23e-03
+  seg   98 d in [0.22656250, 0.22851562] y0=(-0.23399, 0.67542, 0.30869) r_max=2.83e-03
+  seg  112 d in [0.25390625, 0.25585938] y0=(-0.27224, 0.68248, 0.29619) r_max=3.69e-03
+  seg  126 d in [0.27246094, 0.27343750] y0=(-0.29989, 0.69022, 0.28752) r_max=1.10e-03
+  seg  140 d in [0.28613281, 0.28710938] y0=(-0.32226, 0.69777, 0.28074) r_max=1.28e-03
+  seg  154 d in [0.29980469, 0.30078125] y0=(-0.34605, 0.70688, 0.27379) r_max=1.50e-03
+  seg  168 d in [0.31347656, 0.31445312] y0=(-0.37140, 0.71763, 0.26665) r_max=1.76e-03
+  seg  174 d in [0.31933594, 0.32006836] y0=(-0.38255, 0.72265, 0.26359) r_max=1.06e-03
+
+====================================================================
+SUMMARY: P=PROVED, R=PROVED, AxisRatios=PROVED
+Timing: certificate generation = 24.318 s, standalone rigorous verification = 19.303 s
+====================================================================
