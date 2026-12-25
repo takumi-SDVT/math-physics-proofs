@@ -1,6 +1,6 @@
-# Four results in mathematical physics, with proofs and checks
+# Five results in mathematical physics, with proofs and checks
 
-Takumi Ishii (independent), 24 December 2026; part 3 extended on 25 December 2026.
+Takumi Ishii (independent), 24 December 2026; part 3 extended on 25 December 2026; part 5 added on 26 December 2026.
 
 This repository fixes in public what has been proved so far, how each statement was checked, and what is still missing. **Nothing here has been refereed by a human expert.** The mathematics, programs and text were produced with AI systems; see "Who did what".
 
@@ -10,8 +10,9 @@ This repository fixes in public what has been proved so far, how each statement 
 | `02-three-masses-yukawa` | Three masses with a Newton + Yukawa force have at most four points of zero force if the Yukawa strength is at most 3175 | Paper proof, read by a second AI system; interval arithmetic for the numbers |
 | `03-periodic-closed-universe` | When can a closed universe with Λ > 0 return exactly to its initial state? Near the static universe, a spherically symmetric one cannot if the first oscillation, with a frequency near its own, carries a fixed part of the amplitude, although a formal power series for it exists to all orders. One that expands differently in three directions can, even without matter | Paper proofs, read by other AI systems; computer-assisted proofs with interval arithmetic |
 | `04-yang-mills-outside-a-ball` | A spherically symmetric SU(2) Yang–Mills field outside a ball that repeats in time is static | Paper proof, read by a second AI system |
+| `05-flat-brane-self-tuning` | Extra scalars do not let a flat brane hide an interval of vacuum energies if the bulk potential is smooth with bounded derivatives; with only finitely many bounded derivatives there is an example that does | Lean 4 for one scalar; paper proofs + AI review for the rest |
 
-Levels of checking used below: **Lean** (the proof is checked by the Lean 4 kernel); **paper + AI review** (a written proof, rederived by an AI system of another developer); **numerical** (evidence, not proof).
+Levels of checking used below: **Lean** (the proof is checked by the Lean 4 kernel); **paper + AI review** (a written proof, rederived by an AI system of another developer; in part 5, for some proofs, only by a separate session of the same system, see there); **numerical** (evidence, not proof).
 
 **On earlier work.** We do not claim that these results are new. For each we say what we found that is close and what we did not search. MathSciNet and Google Scholar were not searched for any of them. If you know an earlier source, please open an issue.
 
@@ -97,21 +98,54 @@ Files: `proof.md`, `checks/`.
 
 **Closest earlier work.** The "no classical glueballs" theorems of S. Coleman, R. Weder, H. Pagels, and S. Coleman–L. Smarr (all 1977) assume a field that is regular in all of space; their identity has an extra boundary term outside a ball. For vacuum gravity a similar statement near infinity is due to S. Alexakis, V. Schlue (arXiv:1504.04592). We found no exterior theorem for Yang–Mills. The full texts of M. Magg (1978) and L. V. Kapitanskii (1986) could not be opened.
 
+## 5. Can extra scalars hide the vacuum energy of a brane?
+
+Files: `one_scalar_and_convergent.md`, `convex_potentials.md`, `two_scalars.md`, `smooth_potentials.md`, `lean/`, `checks/`.
+
+A flat three-brane sits in five-dimensional gravity with N scalar fields φ and a bulk potential V. The brane action is T(φ) + c·f(φ), where c stands for the vacuum energy on the brane. "c can be hidden" means: there is a static solution with a flat brane, no singularity and a finite four-dimensional Planck mass. **Self-tuning** would mean that this works for a whole interval of c without adjusting anything else in the action. S is the set of all c that can be hidden.
+
+| Scalars | Potential V | Result | Status |
+|---|---|---|---|
+| 1 | any C² | S has length zero | **Lean 4** |
+| any number | convex; T convex and f constant | at most one c | paper proof, read by a second AI system |
+| 2 | any C², for solutions with φ bounded (T = 0, f = 1) | length zero | paper proof by an AI system, read by a separate session of the same system |
+| any number | C^∞, for solutions with φ bounded; or all derivatives of order ≥ 2 bounded (T and f any smooth functions) | length zero | the same |
+| 2 or more | derivatives bounded only up to a finite order m, as large as we like | **there is a V for which S contains an interval** | the same |
+| 2 or more | potentials of a simple form whose derivatives grow at infinity, for example sums of exponentials | open | |
+
+So, if these proofs are right, adding scalars does not give self-tuning for smooth potentials with all derivatives bounded: what can be hidden is at most a set of tensions of length zero. The result is new information only for solutions in which the scalars do not settle; if they settle at a point, older tools (centre-stable manifolds and Sard's theorem) are enough, and we include that proof too.
+
+**The example with an interval is not a working model of self-tuning.** Please read it with these eight points.
+1. It is built by hand. Infinitely many fine ripples of V are placed so that the wanted values of c appear.
+2. The tuning has moved, not disappeared: the value of φ on the brane has to be chosen for each c by an infinite sequence of finer and finer choices. No mechanism makes this choice.
+3. It is sensitive. If φ on the brane is changed a little, the solution leaves the part of V that we control. We did not study what happens then. This is not a statement about stability in time, which we did not study either.
+4. Flat solutions exist; nothing says that the universe would choose them.
+5. The interval may be extremely short. The proof gives no length.
+6. V is rough in a precise sense: its derivatives are bounded only up to order m, and its second derivatives grow with m. The theorem for smooth potentials shows that this cannot be avoided.
+7. The scalars never settle. They run slowly to infinity.
+8. We show nothing about what happens to this example when V is changed a little.
+
+**How it was checked.** One scalar: Lean 4 with Mathlib, no `sorry`, standard axioms only. Everything else is paper proof + AI review. For two scalars with φ bounded, for smooth potentials and for the example, writer and reader were separate sessions of the same AI system (Claude), which is weaker than a check by a different system. The reading of the example found one false step, which is repaired. The programs check identities, exponents and constants, not the estimates.
+
+**Not proved.** Potentials of a simple form whose derivatives grow at infinity, such as sums of exponentials (without some restriction on the form, the example above applies). Finite smoothness between C^{N−1}, where Whitney's example gives an interval, and our condition, for N ≥ 3. Branes that are only nearly flat, which is the case of the real universe. Anything that depends on time. Everything here assumes reflection symmetry about the brane, and everything beyond one scalar, except for solutions that settle, a flat metric on field space.
+
+**Closest earlier work.** C. Csáki, J. Erlich, C. Grojean, T. J. Hollowood (arXiv:hep-th/0004133) show that one scalar without singularities needs fine-tuning, for potentials and solutions in general position, and leave open whether an extra scalar helps. For one scalar, in the language of cosmology, close results are due to S. Foster (arXiv:gr-qc/9806098), R. Giambò, F. Giannoni, G. Magli (arXiv:0802.0992) and H. Ringström (arXiv:2505.00429). The method for smooth potentials applies a known principle: Y. Yomdin (1988); A. Lerario, L. Rizzi, D. Tiberio (arXiv:2407.02296, Theorem D); M.-C. Arnaud, J. Féjoz (arXiv:2110.05062) use Yomdin's theorem in a similar way for dynamical systems. We found neither the results for several scalars nor the example in what we searched. We could not read Yomdin (1988), M. Briskin and Y. Yomdin (Israel J. Math., 1992) and Chapter 10 of Y. Yomdin and G. Comte, *Tame Geometry* (2004); the second one may contain something close.
+
 ---
 
 ## Who did what
 
-- **Takumi Ishii** wrote the notes from which the questions came, chose which questions to pursue, directed the work and its order, and set the rules for checking (search the literature first, have proofs read by a second system, say what is not proved). In part 1 he pointed out that the case N = 1, m = 0 needs a separate treatment.
-- **Claude** (Anthropic) turned the notes into precise statements, found and wrote the proofs, the Lean code, the programs and this text.
-- **Gemini** (Google) rederived the paper proofs as a second reader. The gaps and errors it found are repaired. Its reports are summarised in the files, not reproduced.
-- **Antigravity** (Google) rederived `returning_vacuum.md` and `returning_large.md` and wrote the separate programs `verify_r4.py`, `verify_symbolic.py`, `check_floquet.py`, `prove_r2.cpp` and `check_r2_extra.py` in `03-periodic-closed-universe/checks/returning`.
+- **Takumi Ishii** wrote the notes from which the questions came, chose which questions to pursue, directed the work and its order, and set the rules for checking (search the literature first, have proofs read by a second system, say what is not proved). In part 1 he pointed out that the case N = 1, m = 0 needs a separate treatment. In part 5 he chose the question among the candidates, asked for a complete Lean proof of the one-scalar case, and set the rule that after each proof its conditions are removed one by one.
+- **Claude** (Anthropic) turned the notes into precise statements, found and wrote the proofs, the Lean code, the programs and this text. In part 5, separate Claude sessions also read `two_scalars.md`, `smooth_potentials.md` and part (i') of `convex_potentials.md`. This is weaker than a check by a different system.
+- **Gemini** (Google) rederived the paper proofs as a second reader (in part 5 only `one_scalar_and_convergent.md`). The gaps and errors it found are repaired. Its reports are summarised in the files, not reproduced.
+- **Antigravity** (Google) rederived `returning_vacuum.md` and `returning_large.md` and wrote the separate programs `verify_r4.py`, `verify_symbolic.py`, `check_floquet.py`, `prove_r2.cpp` and `check_r2_extra.py` in `03-periodic-closed-universe/checks/returning`. It also read `convex_potentials.md` in part 5.
 - The literature searches were made with AI systems with web search. "Read", "opened" and "we" in the files refer to this joint work: a paper marked as read was opened by an AI system at the places used, not necessarily by a person.
 
 An AI review is not a human review. Two AI systems can share the same blind spot. Please treat the paper proofs as unrefereed.
 
 ## How to run the checks
 
-Python 3 with numpy, scipy, sympy and mpmath; the programs `large_*.py` and `vacuum_proof.py` in part 3 also need python-flint. Run each program inside its `checks` folder; the expected output is stored next to it (`*output*.txt`), with the commands. `minima.cpp` and `prove_r2.cpp` need a C++ compiler; the second one needs an x86-64 processor and the options given in its first lines. Random searches stop after a fixed time, so their counts vary from one computer to another. For Lean see `01-lie-poisson-energy-density/lean/README.md`.
+Python 3 with numpy, scipy, sympy and mpmath; the programs `large_*.py` and `vacuum_proof.py` in part 3 also need python-flint. Run each program inside its `checks` folder; the expected output is stored next to it (`*output*.txt`), with the commands. `minima.cpp` and `prove_r2.cpp` need a C++ compiler; the second one needs an x86-64 processor and the options given in its first lines. Random searches stop after a fixed time, so their counts vary from one computer to another. For Lean see `lean/README.md` in parts 1 and 5.
 
 ## Licence and citation
 

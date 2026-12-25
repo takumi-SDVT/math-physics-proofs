@@ -1,0 +1,31 @@
+== A. symbolic identities, N=2, V,T,f arbitrary functions ==
+dE/dy = 0
+(6): d(theta)/dy - 4ku theta - 2 dE = 0
+theta(y=0) - f dc = 0
+== B. sup over h of |exp(A_h q)| / ((1+q) exp(Lambda q)), a=1, M+=2, h in [-50,2] ==
+1 0.6583688219386894
+3 0.33332304918302874
+10 0.12121212121213179
+30 0.04301075268838396
+100 0.013201320132076191
+== C. exponents: maximise under the stated constraints (a0=1, per unit nq) ==
+Step 7: zeta+(a0-3zeta)-(a0-zeta) = -z
+Step 9: d=1 beta=0.0500 m=21 exponents -0.1000 -0.2500 (both must be <0)
+Step 9: d=2 beta=0.0250 m=42 exponents -0.0750 -0.2250 (both must be <0)
+Step 9: d=3 beta=0.0167 m=63 exponents -0.0667 -0.2167 (both must be <0)
+Step 9: d=4 beta=0.0125 m=84 exponents -0.0625 -0.2125 (both must be <0)
+Step 9: d=5 beta=0.0100 m=105 exponents -0.0600 -0.2100 (both must be <0)
+Step 9: d=6 beta=0.0083 m=126 exponents -0.0583 -0.2083 (both must be <0)
+Step 9: d=7 beta=0.0071 m=147 exponents -0.0571 -0.2071 (both must be <0)
+== D. formula (7) against finite differences, off the constraint, N=2 ==
+largest relative error of (7) in 20 random tests: 2.671885072007563e-09
+== E. attempt to break G': complete integral, G vanishes identically ==
+V = |grad U_c|^2/8 - k U_c^2 = exp(4*sqrt(2)*sqrt(k)*x0)*Derivative(g(x1), x1)**2/8   dV/dc = 0
+== F. N=1, V=-1-0.3cos(phi), k=0.01: c-width of the set that is still near the limit at time y ==
+start phi0=3.6658755501 c=8.6040400847 u_inf=11.401754 a=0.4561 lambda+=0.8213 time to reach 1e-6: 44.72
+y=8  c-width=4.132e-05  bound e^{-ay}=2.603e-02
+y=12  c-width=1.547e-06  bound e^{-ay}=4.199e-03
+y=16  c-width=5.790e-08  bound e^{-ay}=6.775e-04
+y=20  c-width=2.167e-09  bound e^{-ay}=1.093e-04
+y=24  c-width=8.111e-11  bound e^{-ay}=1.763e-05
+fitted decay rate 0.8213; predicted lambda+=0.8213; needed at least about a=0.4561

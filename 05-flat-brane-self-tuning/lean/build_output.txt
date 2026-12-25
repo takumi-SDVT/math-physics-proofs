@@ -1,0 +1,9 @@
+$ lake build
+✔ [18459/18465] Built FlatBrane.Null
+✔ [18461/18465] Built FlatBrane.Metric
+✔ [18463/18465] Built FlatBrane
+Build completed successfully (18465 jobs).
+
+$ #print axioms
+'FlatBrane.hiddenG_null' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FlatBrane.hidden_randall_sundrum' depends on axioms: [propext, Classical.choice, Quot.sound]

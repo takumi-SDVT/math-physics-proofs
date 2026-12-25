@@ -1,0 +1,15 @@
+P max residual 8.09e-174
+g max residual 8.09e-174
+R max residual 1.62e-173
+ENTRY |P(xi=1)|<P* M/2 - 6 at M=13: 1/2
+P*^2 << A 4*M at M=13: 52
+z^2 << A 19*M/5 at M=13: 247/5
+e^{3.3T}A<<P* M/2 - 33/10 at M=13: 16/5
+ends leave [1,2] 7 at M=13: 7
+B>1 at xi=2 939/100 at M=13: 939/100
+P* term at xi=4 << A 9*M/2 - 1 at M=13: 115/2
+ends leave [3,4] M/2 at M=13: 13/2
+R initial << A 5*M - 1/10 at M=13: 649/10
+G' 1/2 at M=13: 1/2
+r' 43/10 at M=13: 43/10
+plateau AD 5*M - 183/10 at M=13: 467/10
