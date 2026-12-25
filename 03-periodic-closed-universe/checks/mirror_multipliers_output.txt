@@ -1,0 +1,11 @@
+1 phi -0.1j mu^2 phi -0.4j  i mu m_o (3.2-0j)  mu phi/m_o (0.125+0j)
+2 phi (-0-0.01589158j) mu^2 phi (-0-0.2543j)  i mu m_o (5.8605-0j)  mu phi/m_o (0.0434-0j)
+3 phi -0.0042177j mu^2 phi -0.1518j  i mu m_o (6.8338-0j)  mu phi/m_o (0.0222+0j)
+5 phi -0.00057393j mu^2 phi -0.0574j  i mu m_o (7.4559-0j)  mu phi/m_o (0.0077+0j)
+10 phi 6.14e-06j mu^2 phi 0.0025j  i mu m_o (7.7508-0j)  mu phi/m_o (-0.0003-0j)
+20 phi (-0+1.138e-05j) mu^2 phi (-0+0.0182j)  i mu m_o (7.8279-0j)  mu phi/m_o (-0.0023-0j)
+40 phi (-0+2.77e-06j) mu^2 phi (-0+0.0177j)  i mu m_o (7.8475-0j)  mu phi/m_o (-0.0023-0j)
+80 phi (-0+5.2e-07j) mu^2 phi (-0+0.0132j)  i mu m_o (7.8523-0j)  mu phi/m_o (-0.0017-0j)
+160 phi (-0+9e-08j) mu^2 phi (-0+0.0088j)  i mu m_o (7.8536-0j)  mu phi/m_o (-0.0011-0j)
+320 phi 1e-08j mu^2 phi 0.0055j  i mu m_o (7.8539-0j)  mu phi/m_o (-0.0007+0j)
+rho(0) -0.16205897751179363
