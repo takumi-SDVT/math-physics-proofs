@@ -42,7 +42,7 @@ For the second version move τ to Im τ = −2η; e^{−inτ} gives the same fac
  (a) Here ε_je^{2L_j} = e^{−2ω_j} → 0. If N_j grows so slowly that also B_m(2e^{−2ω_j})^m ≤ M for m ≤ N_j, then |b^{(j)}| ≤ Σ M2^{−m} ≤ M.
  (b) Here ε_je^{2L_j} = e^{−2C_0}. Let N_j grow so slowly that also Σ_{m≤N_j}B_me^{−2mC_0} ≤ M_j. ∎
 
-So Theorem A excludes neither smooth periodic solutions nor real-analytic ones, for instance with a strip of fixed width or of width ¼ log(1/ε). To exclude them one has to use the equations, for example by showing that a smooth solution close to the series must extend to a strip as in Theorem A, with bounds. The equations are quasilinear, and we do not know how to do this.
+So Theorem A excludes neither smooth periodic solutions nor real-analytic ones, for instance with a strip of fixed width or of width ¼ log(1/ε). To exclude them one has to use the equations, for example by showing that a smooth solution close to the series must extend to a strip as in Theorem A, with bounds. The equations are quasilinear, and we do not know how to do this. (Added 25 December 2026: under additional hypotheses this is done in `nonexistence_theorem.md`.)
 
 *Heuristic remark.* When x and τ are both complex, with |Im τ| + 2|Im x| close to log(1/ε) and both parts large, the terms εⁿ[b_n]Cⁿyⁿ dominate the series, and formally they are governed by the ordinary differential equation (4) of `divergence_theorem.md`. This is where the width comes from. In a strip where only one variable is complex, other terms of b_n are of the same size. The proof above does not use this picture.
 

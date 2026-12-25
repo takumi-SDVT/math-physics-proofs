@@ -1,0 +1,51 @@
+$ python3 null_equations.py
+22 0  01 0
+00 0
+
+$ python3 null_constraints.py
+C_u = 0
+(M-Mh)_v check 0
+C'_v+(rv/r)C' = 0
+M_u 0
+(5) 0
+
+$ python3 linear_mode.py
+[4*(A - B)]
+
+$ python3 null_ruuv.py
+r_uuv 0
+
+$ python3 orbit_sums.py
+k* 0.02 m 4 max (S-1) sqrt(m) kappa =0.270 max kappa_n/kappa_0=1.0000
+k* 0.02 m 16 max (S-1) sqrt(m) kappa =0.278 max kappa_n/kappa_0=1.0000
+k* 0.02 m 64 max (S-1) sqrt(m) kappa =0.462 max kappa_n/kappa_0=1.0000
+k* 0.005 m 4 max (S-1) sqrt(m) kappa =0.253 max kappa_n/kappa_0=1.0000
+k* 0.005 m 16 max (S-1) sqrt(m) kappa =0.220 max kappa_n/kappa_0=1.0000
+k* 0.005 m 64 max (S-1) sqrt(m) kappa =0.228 max kappa_n/kappa_0=1.0000
+
+$ python3 paths_lemma6.py
+L>0: violations new 0  max length outside S_L / rho 0.732  for comparison, with a disc in place of B: fraction of paths that leave the disc 0.9863515312916112
+L=0: violations start 0 end 0  max (level ratio-1)/eps -5.896  slope bound 0.0075
+
+$ python3 far_fields_local.py
+rho 0.40 max|var| 0.5215  /rho 1.304  /rho^.5 0.825
+rho 0.20 max|var| 0.3415  /rho 1.707  /rho^.5 0.764
+rho 0.10 max|var| 0.2092  /rho 2.092  /rho^.5 0.662
+rho 0.05 max|var| 0.1230  /rho 2.460  /rho^.5 0.550
+
+$ python3 reflection_equation.py 2
+baseline -1.2150714817190425e-05 -1.2243550549406734e-05
+baseline -1.2150716847369208e-05 -1.2235964978568603e-05
+ord 2 eps 0.004 u 0.100 E/eps^2=12.379 E/eps=0.0495  (f-u-pi)/eps=-6.4039 -2pi cos2u=-6.1579
+ord 2 eps 0.004 u 0.900 E/eps^2=0.430 E/eps=0.0017  (f-u-pi)/eps=1.0696 -2pi cos2u=1.4276
+ord 2 eps 0.002 u 0.100 E/eps^2=6.657 E/eps=0.0133  (f-u-pi)/eps=-6.2854 -2pi cos2u=-6.1579
+ord 2 eps 0.002 u 0.900 E/eps^2=-0.559 E/eps=-0.0011  (f-u-pi)/eps=1.2481 -2pi cos2u=1.4276
+
+$ python3 reflection_equation.py 3
+baseline -1.2150714817190425e-05 -1.2243550549406734e-05
+baseline -1.2150716847369208e-05 -1.2235964978568603e-05
+ord 3 eps 0.004 u 0.100 E/eps^2=0.189 E/eps=0.0008  (f-u-pi)/eps=-6.4322 -2pi cos2u=-6.1579
+ord 3 eps 0.004 u 0.900 E/eps^2=0.232 E/eps=0.0009  (f-u-pi)/eps=1.0560 -2pi cos2u=1.4276
+ord 3 eps 0.002 u 0.100 E/eps^2=0.251 E/eps=0.0005  (f-u-pi)/eps=-6.2926 -2pi cos2u=-6.1579
+ord 3 eps 0.002 u 0.900 E/eps^2=-0.740 E/eps=-0.0015  (f-u-pi)/eps=1.2447 -2pi cos2u=1.4276
+

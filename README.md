@@ -8,7 +8,7 @@ This repository fixes in public what has been proved so far, how each statement 
 |---|---|---|
 | `01-lie-poisson-energy-density` | What the energy densities of a lattice chain generate under Poisson brackets; and what a simple Lie algebra and the square of a highest root vector generate | Lean 4 for the chain; Lean 4 plus two textbook facts for the general theorem |
 | `02-three-masses-yukawa` | Three masses with a Newton + Yukawa force have at most four points of zero force if the Yukawa strength is at most 3175 | Paper proof, read by a second AI system; interval arithmetic for the numbers |
-| `03-periodic-closed-universe` | A formal power series for a closed universe that repeats in time and is not homogeneous exists to all orders, and it diverges | Paper proofs, read by a second AI system; numerical approximate solutions |
+| `03-periodic-closed-universe` | A formal power series for a closed universe that repeats in time and is not homogeneous exists to all orders, and it diverges; and no family of true solutions with bounded derivatives (up to order about 100) follows it | Paper proofs, read by other AI systems; numerical approximate solutions |
 | `04-yang-mills-outside-a-ball` | A spherically symmetric SU(2) Yang–Mills field outside a ball that repeats in time is static | Paper proof, read by a second AI system |
 
 Levels of checking used below: **Lean** (the proof is checked by the Lean 4 kernel); **paper + AI review** (a written proof, rederived by an AI system of another developer); **numerical** (evidence, not proof).
@@ -48,16 +48,17 @@ Files: `proof.md`, `six_points_and_threshold.md`, `checks/`.
 
 ## 3. A closed universe that repeats in time
 
-Files: `formal_series_theorem.md`, `divergence_theorem.md`, `strip_theorem.md`, `constraint_and_numerics.md`, `checks/`.
+Files: `formal_series_theorem.md`, `divergence_theorem.md`, `strip_theorem.md`, `nonexistence_theorem.md`, `constraint_and_numerics.md`, `checks/`.
 
 **Proved.** Take Einstein's equations with Λ > 0 and a massless scalar field on closed spherical slices, near the static universe.
 - There is a unique formal power series in an amplitude ε for a spherically symmetric, inhomogeneous solution whose metric is periodic in time at every order (with the normalisation stated there). Its frequency is ω = 2 − (1991/25)ε² − … (Λ = 2, radius 1).
 - This series does not converge for any ε ≠ 0. Its terms do not even stay bounded.
 - A partial statement about true solutions: if they exist for a sequence ε → 0 and follow the series, then their extension to complex x cannot stay bounded in strips of width ½ log(1/ε) − const.
+- (Added 25 December 2026, `nonexistence_theorem.md`.) There is no family of smooth, spherically symmetric, reflection symmetric solutions with a periodic metric that starts at the static universe, follows this series (up to an error of order ε² in the sup norm) and has bounded derivatives up to order about 100.
 
-**Not proved.** **Whether such a universe exists.** A divergent series does not exclude it. Numerical experiments point towards an exponentially small obstruction, that is, towards no smooth solution of this kind. We do not know the answer.
+**Not proved.** Whether such a universe exists without these conditions: with derivatives that grow without bound as ε → 0, without the reflection symmetry, with very short waves, or with a large amplitude. Nothing is said about universes that are not spherically symmetric; numerically, homogeneous universes that expand differently in different directions can return exactly (not included here).
 
-**How it was checked.** All three statements: paper + AI review; the first nine orders in exact arithmetic. Numerical approximate solutions agree with the series to 12 digits at ε = 0.002, and all Einstein equations, computed separately from the four-dimensional metric, hold there up to 1.4·10⁻¹².
+**How it was checked.** All four statements: paper + AI review (the last one was rederived by two AI systems, Gemini and Claude, in several rounds; no human expert has read it); the first nine orders in exact arithmetic. Numerical approximate solutions agree with the series to 12 digits at ε = 0.002, and all Einstein equations, computed separately from the four-dimensional metric, hold there up to 1.4·10⁻¹².
 
 **Closest earlier work.** B. Losic, W. G. Unruh (arXiv:gr-qc/0408011) state that an inhomogeneous perturbation must be accompanied by the growing homogeneous one, which would exclude such series; H. Noh, J. Hwang, J. D. Barrow (arXiv:2003.14108) dispute this. We explain in `constraint_and_numerics.md` why the statement fails for a scalar field: a second-order shift of the conserved scalar charge satisfies the constraint, and, as we read it, eq. (38) of the earlier paper leaves out a term that is there because the momentum is a density. Periodic Einstein–scalar solutions were known, perturbatively and numerically, for Λ < 0. For Λ > 0 or closed slices we found none.
 
