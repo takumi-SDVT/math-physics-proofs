@@ -8,7 +8,7 @@ This repository fixes in public what has been proved so far, how each statement 
 |---|---|---|
 | `01-lie-poisson-energy-density` | What the energy densities of a lattice chain generate under Poisson brackets; and what a simple Lie algebra and the square of a highest root vector generate | Lean 4 for the chain; Lean 4 plus two textbook facts for the general theorem |
 | `02-three-masses-yukawa` | Three masses with a Newton + Yukawa force have at most four points of zero force if the Yukawa strength is at most 3175 | Paper proof, read by a second AI system; interval arithmetic for the numbers |
-| `03-periodic-closed-universe` | When can a closed universe with Λ > 0 return exactly to its initial state? Near the static universe, a spherically symmetric one with frequency near that of its first oscillation and without arbitrarily short waves cannot, although a formal power series for it exists to all orders. One that expands differently in three directions can, even without matter | Paper proofs, read by other AI systems; computer-assisted proofs with interval arithmetic |
+| `03-periodic-closed-universe` | When can a closed universe with Λ > 0 return exactly to its initial state? Near the static universe, a spherically symmetric one cannot if the first oscillation, with a frequency near its own, carries a fixed part of the amplitude, although a formal power series for it exists to all orders. One that expands differently in three directions can, even without matter | Paper proofs, read by other AI systems; computer-assisted proofs with interval arithmetic |
 | `04-yang-mills-outside-a-ball` | A spherically symmetric SU(2) Yang–Mills field outside a ball that repeats in time is static | Paper proof, read by a second AI system |
 
 Levels of checking used below: **Lean** (the proof is checked by the Lean 4 kernel); **paper + AI review** (a written proof, rederived by an AI system of another developer); **numerical** (evidence, not proof).
@@ -48,18 +48,19 @@ Files: `proof.md`, `six_points_and_threshold.md`, `checks/`.
 
 ## 3. When does a closed universe return?
 
-Files: `formal_series_theorem.md`, `divergence_theorem.md`, `strip_theorem.md`, `nonexistence_theorem.md`, `nonexistence_without_derivative_bound.md`, `nonexistence_without_mirror_symmetry.md`, `circle_map_lemma.md`, `returning_small.md`, `returning_large.md`, `returning_vacuum.md`, `constraint_and_numerics.md`, `checks/`.
+Files: `formal_series_theorem.md`, `divergence_theorem.md`, `strip_theorem.md`, `nonexistence_theorem.md`, `nonexistence_without_derivative_bound.md`, `nonexistence_without_mirror_symmetry.md`, `circle_map_lemma.md`, `nonexistence_with_short_waves.md`, `returning_small.md`, `returning_large.md`, `returning_vacuum.md`, `constraint_and_numerics.md`, `checks/`.
 
 Einstein's equations with Λ > 0 on ℝ×S³, with a massless scalar field or without matter. "Returns" means: the metric is periodic in time and not static. If there is a scalar field, only the metric returns; the field itself keeps growing.
 
 | Universe | Returns? | Status |
 |---|---|---|
 | Spherically symmetric, near the static universe, frequency near that of the first inhomogeneous oscillation (N = 3), waves not arbitrarily short | no | proved, read by two AI systems |
+| The same with short waves of any length, if the first oscillation carries a fixed part of the amplitude | no | proved, read by one AI system |
 | Homogeneous, small deviation from the static universe, scalar field | yes, three families | proved, read by one AI system; close to earlier work |
 | Homogeneous, large deviation, scalar field | yes, two families | computer-assisted proof, done twice with separate programs |
 | Homogeneous, no matter, two axes equal | no, for any size | proved, read by one AI system |
 | Homogeneous, no matter, three different axes | yes, at least two solutions | computer-assisted proof, done twice with separate programs |
-| Spherically symmetric with arbitrarily short waves; with another frequency; with a large amplitude | open | |
+| Spherically symmetric, short waves alone; with another frequency; with a large amplitude | open | |
 | Neither homogeneous nor spherically symmetric | open | |
 
 **Proved: spherical symmetry (no return).** Scalar field, near the static universe.
@@ -69,6 +70,7 @@ Einstein's equations with Λ > 0 on ℝ×S³, with a massless scalar field or wi
 - `nonexistence_theorem.md`: there is no family of smooth, spherically symmetric, reflection symmetric solutions with a periodic metric that starts at the static universe, follows this series (up to an error of order ε² in the sup norm) and has bounded derivatives up to order about 100.
 - `nonexistence_without_derivative_bound.md` (new, 25 December 2026): the bound on derivatives is not needed. A smooth, periodic, reflection symmetric solution close to the static universe in the sup norm, with frequency close to 2, is static, unless arbitrarily short waves or steep fronts carry a fixed part of the amplitude at the centre. In particular no family of smooth solutions follows the series, not even at leading order.
 - `nonexistence_without_mirror_symmetry.md` (new, 25 December 2026): the mirror symmetry is not needed either, if the condition on short waves holds at both centres. The difference between the two halves of the universe satisfies a linear equation over a circle map close to the identity; `circle_map_lemma.md` bounds its solutions with a loss of ε^{−1/2}, which is still small enough.
+- `nonexistence_with_short_waves.md` (new, 25 December 2026): instead of excluding short waves it is enough that the first oscillation carries a fixed part of the amplitude at one of the centres. Short waves may be present with any wave length and in any amount up to that. What stays open near this frequency are oscillations made of short waves alone.
 
 **Proved: different expansion in different directions (return).** New on 25 December 2026. Metrics −dτ² + ¼Σa_i(τ)²σ_i² (Bianchi type IX).
 - `returning_small.md`: three families of returning universes with a scalar field start at the static universe. For small amplitude they are unstable.

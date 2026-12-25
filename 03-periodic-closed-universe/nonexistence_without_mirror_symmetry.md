@@ -94,7 +94,7 @@ By parts ∫κ_1H = (κ′(T)−κ′(0))𝓗(u) + O(sup|𝓗_2|+|H̄|+εη) = O
 For s = ¾ (any s > ½ would do) the factor tends to 0. So η = 0 for large j, a contradiction. ∎
 
 ## Remarks
-1. What is left as hypothesis: no arbitrarily short waves or steep fronts at the centres that carry a fixed part of the amplitude, frequency near 2, small amplitude, spherical symmetry.
+1. What is left as hypothesis: no arbitrarily short waves or steep fronts at the centres that carry a fixed part of the amplitude, frequency near 2, small amplitude, spherical symmetry. The first of these is weakened in `nonexistence_with_short_waves.md`: it is enough that the first oscillation carries a fixed part of the amplitude.
 2. The weight d^s with s > ½ is what makes the loss ε^{−1/2} of Lemma D harmless.
 3. Lemma D is used three times, always as an estimate for a function that is given: Δ_A′, Δ_B^S′ and H. No equation is solved, so it plays no role that (1) of Lemma D is not solvable for all right sides.
 4. The hypothesis is made at both centres. Whether it is enough at one of them is not known.
