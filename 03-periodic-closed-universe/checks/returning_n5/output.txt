@@ -1,0 +1,137 @@
+$ python3 modes_N.py 5
+N=5: b1=(c**4 - 1/4*c**2 - 1/48)cos, a1=(5*c**4 - 19/4*c**2 + 23/48)cos
+  N=5 order 2: unknowns 21, rank 21, solvable: True
+  N=5 order 3: unknowns 29, rank 29, solvable: True
+  q2=-35/384  W2=110063/229824  omega2/omega0=0.0119725  slope L2=0.0281753  rotation shift=0.0401478  b1(pole)=0.729167  shift/b1(pole)^2=0.0755106
+
+$ python3 stage8.py
+  N=5 order 2: unknowns 21, rank 21, solvable: True
+  N=5 order 3: unknowns 29, rank 29, solvable: True
+points where the formula holds: 320 of 320 []
+X_19 = -4893925443942564732923965/4328352455859101189621088
+W2 = 110063/229824
+coefficients of (p-W2 q)(361+u): [-1, -1, -1, -1, -1, -1, -1, -1]  q: [1, 1, 1, 1, 1, 1, 1, 1]
+limit K->inf: -6167/5472 = -2 W0 L2, L2 = 6167/218880  W2-limit = 369077/229824
+361 K*(X-limit) = -1.3201057111093963
+116281 K*(X-limit) = -1.3022800648400583
+37442161 K*(X-limit) = -1.30222513457016
+zeros among k=1..1000: []
+
+$ python3 stage8_cert.py
+  N=5 order 2: unknowns 21, rank 21, solvable: True
+  N=5 order 3: unknowns 29, rank 29, solvable: True
+points 320 distinct slopes 320 X=R: 320
+(order, rows, unknowns, rank[, rank without X]) with counts: Counter({('order1', 23, 14, 14): 640, ('order2', 31, 23, 22, 21): 320})
+resonance k 19 True [('order1', 23, 14, 14), ('order1', 23, 14, 14), ('order2', 31, 23, 22, 21)]
+resonance k 341 True [('order1', 23, 14, 14), ('order1', 23, 14, 14), ('order2', 31, 23, 22, 21)]
+resonance k 6119 True [('order1', 23, 14, 14), ('order1', 23, 14, 14), ('order2', 31, 23, 22, 21)]
+
+$ python3 stage8_L2.py
+  N=5 order 2: unknowns 21, rank 21, solvable: True
+  N=5 order 3: unknowns 29, rank 29, solvable: True
+L2 exact 6167/218880 True 0.028175255847953218 float formula 0.028175255847952035
+S = 369077/9192960 0.04014778700222779
+b1 c**4 - 1/4*c**2 - 1/48 q2 -35/384
+a2 275*C**2*c**8 - 1487/3*C**2*c**6 + 38869/144*C**2*c**4 - 77309/1710*C**2*c**2 + 81019/72960*C**2 - 2662/19*c**8 + 14296/57*c**6 - 185717/1368*c**4 + 153787/6840*c**2 - 55747/109440
+b2 33*C**2*c**8 - 467/12*C**2*c**6 + 4199/360*C**2*c**4 - 31297/54720*C**2*c**2 - 3899/218880*C**2 - 319/19*c**8 + 1087/57*c**6 - 25153/4560*c**4 + 67/360*c**2 - 3611/109440
+
+$ python3 exponents.py
+{'a': (0.275, 1), 'b': (1.775, 1), 'c': (0.525, 1), 'd': (2.175, 1), 'e': (1.9, 1), 'f': (1.65, 1), 'g': (0.04, 0), 'h': (9, 0)}
+sum rho/Lambda 0.12485049567378037 <1/8
+l_n bound <= x_n at n=61: 81591.67541673954 <= 815663.0584998155
+
+$ python3 verify_A.py
+=== ITEM A ===
+Box(phi) = 0
+S_tx / E1 = -2*omega/sx  (sx=sin(x), ea=e^a, eb=e^b)
+S_tx - ratio_tx * E1 = 0
+S_xx / E3 = -ea**2/(eb**2*sx**2)
+S_xx - ratio_xx * E3 = 0
+
+$ python3 verify_B.py
+=== ITEM B ===
+beta normalization check: -4 * coeff(c^2 cos(tau) in b1) = 1
+Order beta^0: E1=0, E3=0, E2=0
+Order beta^1: E1=0, E3=0, E2=0
+Order beta^2: E1=0, E3=0, E2=0
+beta^3 cos(tau) polynomial system: #solution families = 1
+W2 computed: 110063/229824
+W2 given:    110063/229824
+W2 matches? True
+beta^3 cos(3*tau) polynomial system: #solution families = 1
+
+$ python3 verify_CEF.py
+=== ITEM C ===
+sign=+1: E1_lin/(i*m*e^(+-i*nu*x))=0, E3_lin/e^(+-i*nu*x)=0, E2_lin/e^(+-i*nu*x)=0
+sign=-1: E1_lin/(i*m*e^(+-i*nu*x))=0, E3_lin/e^(+-i*nu*x)=0, E2_lin/e^(+-i*nu*x)=0
+
+=== ITEM E ===
+D(361+u) coefficients (u^7 down to u^0):
+  u^7: 5603328000000
+  u^6: 14138177126400000
+  u^5: 15288455118044160000
+  u^4: 9184613341836538368000
+  u^3: 3310617442678021657036800
+  u^2: 715991662275328841783235840
+  u^1: 86026849828427610899841157920
+  u^0: 4429787395662159225999858197280
+All D(361+u) coeffs > 0? True
+-P(361+u) - W2*D(361+u) coefficients (u^7 down to u^0):
+  u^7: -188967424000000/21
+  u^6: -476951112716800000/21
+  u^5: -171974029028643600000/7
+  u^4: -14763954296926052816000
+  u^3: -5323434632649344606038800
+  u^2: -8061773033053880070188006160/7
+  u^1: -1937888461969679530929215936853/14
+  u^0: -14260090581552960364145099846895/2
+All (-P - W2*D)(361+u) coeffs < 0? True
+
+=== ITEM F ===
+B(x) - (11/48 + 3/8 cos(2x) + 1/8 cos(4x)) = 0
+<b_2> = -76087/437760 given: -76087/437760, match? True
+<b_1^2> = 301/4608 given: 301/4608, match? True
+<q_2 - 2b_2 + 2b_1^2> = 7061/18240 given: 7061/18240, match? True
+PDE check (d_x + sqrt(20) d_tau) u_1 - h_1 = 0
+<u_1 sqrt(20) d_tau h_1> = -827/2304 given: -827/2304, match? True
+Sum = 6167/218880 given: 6167/218880, match? True
+W_2/40 + sum = 369077/9192960 given: 369077/9192960, match? True
+
+$ python3 verify_D.py
+=== ITEM D (24 points: 22 chosen rational + 2 specified) ===
+[01] (    t=1/2) j=     5/2, k=   -1/4 | d*b(+1): compat=True, rank=14 | d*b(-1): compat=True, rank=14 | d*b^2(0): compat=True, rank=22 | xi==R(k^2): True
+[02] (    t=1/3) j=   25/11, k=   1/11 | d*b(+1): compat=True, rank=14 | d*b(-1): compat=True, rank=14 | d*b^2(0): compat=True, rank=22 | xi==R(k^2): True
+[03] (    t=2/3) j=  205/71, k= -29/71 | d*b(+1): compat=True, rank=14 | d*b(-1): compat=True, rank=14 | d*b^2(0): compat=True, rank=22 | xi==R(k^2): True
+[04] (    t=3/4) j=  125/41, k= -19/41 | d*b(+1): compat=True, rank=14 | d*b(-1): compat=True, rank=14 | d*b^2(0): compat=True, rank=22 | xi==R(k^2): True
+[05] (    t=3/5) j=   85/31, k= -11/31 | d*b(+1): compat=True, rank=14 | d*b(-1): compat=True, rank=14 | d*b^2(0): compat=True, rank=22 | xi==R(k^2): True
+[06] (    t=4/5) j=  185/59, k= -29/59 | d*b(+1): compat=True, rank=14 | d*b(-1): compat=True, rank=14 | d*b^2(0): compat=True, rank=22 | xi==R(k^2): True
+[07] (    t=5/6) j=  185/58, k=-59/116 | d*b(+1): compat=True, rank=14 | d*b(-1): compat=True, rank=14 | d*b^2(0): compat=True, rank=22 | xi==R(k^2): True
+[08] (    t=1/7) j=  -65/29, k=  -1/29 | d*b(+1): compat=True, rank=14 | d*b(-1): compat=True, rank=14 | d*b^2(0): compat=True, rank=22 | xi==R(k^2): True
+[09] (    t=3/7) j= 305/131, k=-19/131 | d*b(+1): compat=True, rank=14 | d*b(-1): compat=True, rank=14 | d*b^2(0): compat=True, rank=22 | xi==R(k^2): True
+[10] (    t=4/7) j= 725/271, k=-89/271 | d*b(+1): compat=True, rank=14 | d*b(-1): compat=True, rank=14 | d*b^2(0): compat=True, rank=22 | xi==R(k^2): True
+[11] (    t=5/7) j=1345/451, k=-199/451 | d*b(+1): compat=True, rank=14 | d*b(-1): compat=True, rank=14 | d*b^2(0): compat=True, rank=22 | xi==R(k^2): True
+[12] (    t=6/7) j=2165/671, k=-349/671 | d*b(+1): compat=True, rank=14 | d*b(-1): compat=True, rank=14 | d*b^2(0): compat=True, rank=22 | xi==R(k^2): True
+[13] (    t=5/8) j= 305/109, k=-41/109 | d*b(+1): compat=True, rank=14 | d*b(-1): compat=True, rank=14 | d*b^2(0): compat=True, rank=22 | xi==R(k^2): True
+[14] (    t=7/8) j= 745/229, k=-121/229 | d*b(+1): compat=True, rank=14 | d*b(-1): compat=True, rank=14 | d*b^2(0): compat=True, rank=22 | xi==R(k^2): True
+[15] (    t=1/9) j= -145/61, k=  11/61 | d*b(+1): compat=True, rank=14 | d*b(-1): compat=True, rank=14 | d*b^2(0): compat=True, rank=22 | xi==R(k^2): True
+[16] (    t=4/9) j= 565/239, k=-41/239 | d*b(+1): compat=True, rank=14 | d*b(-1): compat=True, rank=14 | d*b^2(0): compat=True, rank=22 | xi==R(k^2): True
+[17] (    t=5/9) j=1105/419, k=-131/419 | d*b(+1): compat=True, rank=14 | d*b(-1): compat=True, rank=14 | d*b^2(0): compat=True, rank=22 | xi==R(k^2): True
+[18] (   t=-1/2) j=    25/2, k=  -11/4 | d*b(+1): compat=True, rank=14 | d*b(-1): compat=True, rank=14 | d*b^2(0): compat=True, rank=22 | xi==R(k^2): True
+[19] (   t=-1/3) j=  265/11, k= -59/11 | d*b(+1): compat=True, rank=14 | d*b(-1): compat=True, rank=14 | d*b^2(0): compat=True, rank=22 | xi==R(k^2): True
+[20] (   t=-2/3) j=  685/71, k=-149/71 | d*b(+1): compat=True, rank=14 | d*b(-1): compat=True, rank=14 | d*b^2(0): compat=True, rank=22 | xi==R(k^2): True
+[21] (    t=3/2) j=   85/22, k= -31/44 | d*b(+1): compat=True, rank=14 | d*b(-1): compat=True, rank=14 | d*b^2(0): compat=True, rank=22 | xi==R(k^2): True
+[22] (    t=5/2) j=  265/62, k=-101/124 | d*b(+1): compat=True, rank=14 | d*b(-1): compat=True, rank=14 | d*b^2(0): compat=True, rank=22 | xi==R(k^2): True
+[23] (specified) j=      85, k=     19 | d*b(+1): compat=True, rank=14 | d*b(-1): compat=True, rank=14 | d*b^2(0): compat=True, rank=22 | xi==R(k^2): True
+     xi = -4893925443942564732923965/4328352455859101189621088
+     R  = -4893925443942564732923965/4328352455859101189621088
+[24] (specified) j=    1525, k=    341 | d*b(+1): compat=True, rank=14 | d*b(-1): compat=True, rank=14 | d*b^2(0): compat=True, rank=22 | xi==R(k^2): True
+     xi = -14658164972015963434458479760650698013269/13006110210846180949435509377571975439968
+     R  = -14658164972015963434458479760650698013269/13006110210846180949435509377571975439968
+
+All 24 points passed (compatible, ranks 14/14/22, xi==R(k^2))? True
+
+$ python3 verify_D_320.py
+points 320 distinct slopes 320
+(solvable,rank)x3, xi=R(k^2): Counter({(True, 14, True, 14, True, 22, True): 320})
+k=19,341,6119: [(-1, (True, 14, True, 14, True, 22, True)), (-2, (True, 14, True, 14, True, 22, True)), (-3, (True, 14, True, 14, True, 22, True))]
+
