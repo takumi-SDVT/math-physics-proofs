@@ -58,15 +58,22 @@ analytic/             the analytic part (five-prime representation for k ≥ 2·
 generators/           programs that generate the certificate modules (R7, R8, F5, seed) and their fixed inputs
 manifests/            SHA-256 lists: generated sources, F5 input chunks, the compiled files of the final environment
 evidence/             the transcripts of the two final runs
+data/                 the F5 production inputs (in two parts) and the generated R7 and R8 sources, as archives
 ```
 
-Three archives are attached to the release rather than kept in the repository:
+Three archives are kept in `data/`. The F5 input archive is split into two parts because of GitHub's limit of 100 MB per file; join them with
+
+```sh
+cat data/f5-production-input.tar.part0 data/f5-production-input.tar.part1 > f5-production-input.tar
+```
 
 | file | bytes | SHA-256 |
 |---|---:|---|
-| `f5-production-input.tar` | 172,462,080 | fa2f236b2d9cffa28831ae700d10df24ddaf3289252c78602114ade7f047f9b7 |
-| `r7-generated-sources.tar.xz` | 24,484,268 | 34f48febae7e8b9dace6e57aed4608e04dd66588568ffd527de637da12a60bcb |
-| `r8-generated-sources.tar.xz` | 87,696,328 | df89cdef9d2dad498a5a79594d9eeca6100806634575a3c59b6df3f152a61f24 |
+| `f5-production-input.tar` (joined) | 172,462,080 | fa2f236b2d9cffa28831ae700d10df24ddaf3289252c78602114ade7f047f9b7 |
+| `data/f5-production-input.tar.part0` | 86,231,040 | f7732ce0469f75ef46ee04995e7631a3eccefdf4be77f75a198355965162e0a4 |
+| `data/f5-production-input.tar.part1` | 86,231,040 | fed5f18448afe36a22b8efc92bc17ea0b16a2eb67094297e3ea1adbd5d9b4766 |
+| `data/r7-generated-sources.tar.xz` | 24,484,268 | 34f48febae7e8b9dace6e57aed4608e04dd66588568ffd527de637da12a60bcb |
+| `data/r8-generated-sources.tar.xz` | 87,696,328 | df89cdef9d2dad498a5a79594d9eeca6100806634575a3c59b6df3f152a61f24 |
 
 ## Generated certificate modules
 
@@ -76,9 +83,9 @@ Most of the development consists of generated certificate modules. The table say
 |---|---:|---|---|
 | hand-written modules, R4 seeds and ladder (`lean/`) | 265 | included | not needed (these are the checked sources, SHA-256 in `SHA256SUMS`) |
 | analytic part (`analytic/`) | 319 | included | not needed |
-| R7 prime ladders and seed shards | 619 | generator (`generators/r7`), also attached as `r7-generated-sources.tar.xz` | all 619 match `generators/r7/full-generated/*.json` |
-| R8 weighted-forest certificates | 794 | generator (`generators/r8`), also attached as `r8-generated-sources.tar.xz` | all 396 joins and the top module match the build records; 11 of 396 range modules checked by sample, all match |
-| F5 bridge offers (prime certificates and offers) | 23,694 | generator (`generators/f5`) from the production inputs, attached as `f5-production-input.tar` (1,397 chunks with 3,410,948 Pocklington certificates, the 11 lane configurations and results, `final.json`) | all 1,397 input chunks match `manifests/f5-input-chunks-SHA256SUMS.txt`; 4 chunks regenerated (36 source files, four lanes in all three stages), all match |
+| R7 prime ladders and seed shards | 619 | generator (`generators/r7`), also given as `data/r7-generated-sources.tar.xz` | all 619 match `generators/r7/full-generated/*.json` |
+| R8 weighted-forest certificates | 794 | generator (`generators/r8`), also given as `data/r8-generated-sources.tar.xz` | all 396 joins and the top module match the build records; 11 of 396 range modules checked by sample, all match |
+| F5 bridge offers (prime certificates and offers) | 23,694 | generator (`generators/f5`) from the production inputs in `data/f5-production-input.tar.part0` and `.part1` (1,397 chunks with 3,410,948 Pocklington certificates, the 11 lane configurations and results, `final.json`) | all 1,397 input chunks match `manifests/f5-input-chunks-SHA256SUMS.txt`; 4 chunks regenerated (36 source files, four lanes in all three stages), all match |
 | seed residual intervals | 1,008 | generator (`generators/seed`); indices 0–264 use `seed_production_residual.py`, 265–1007 the same producer restricted to `subset-all1008.jsonl` | 9 of 1,008, all match `manifests/seed-residual-sources-SHA256.tsv` |
 | seed base (p² and p³ prime certificates, bitmaps, super-blocks) | 3,787 | generator (`generators/seed`) | 21 sampled files with a recorded SHA-256, all match; source SHA-256 are recorded for 1,775 of the base files (`manifests/seed-base-sources-SHA256.tsv`) |
 
@@ -88,7 +95,7 @@ A sampled match means that the regenerated file is byte-for-byte the file that w
 
 The final environment needs Lean 4.35.0 (`lean-toolchain`), Mathlib 56a00585 with PrimeCert 5c55752a (`lean/lake-manifest.json`), calr3/ternary-goldbach 2301f04 and lsernau/grh-lean 72fead1.
 
-1. Regenerate the certificate sources, from the folder that holds `lean/`. Unpack `f5-production-input.tar` into `data/f5-run` first (`mkdir -p data/f5-run && tar -xf f5-production-input.tar -C data/f5-run`).
+1. Regenerate the certificate sources, from the folder that holds `lean/`. Join the two parts of the F5 input archive as above and unpack it into `data/f5-run` first (`mkdir -p data/f5-run && tar -xf f5-production-input.tar -C data/f5-run`).
    - R7: in `generators/r7`, run `bash regenerate.sh` (about 2 minutes; it rebuilds its own inputs and checks both manifests), then copy `Kourovka/R7*` into `lean/Kourovka/`.
    - R8: in `generators/r8`, run `g++ -O2 -std=c++17 r8_dag_pilot.cpp -o r8_dag_pilot && ./r8_dag_pilot 1621131` (about 30 s; the table `r8-pilot.tsv` must have SHA-256 e25fe328…), then `python3 -I r8_sources_only.py . ../../lean` (794 files, 765 MB; it also writes `r8-sources-manifest.json` next to `lean/`).
    - F5: from `lean/`, for each of the 11 lanes, `python3 ../generators/f5/production_lean_lane.py ../data/f5-run/stage<s>/lane<r> --stage <s>` (without `--build` it only writes the sources); `f5_chunk_regen.py` regenerates a single chunk.

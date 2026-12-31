@@ -1,5 +1,5 @@
 cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30  ./LICENSE
-9c513f29bc5c2ec833fadb76947a74f01872a958ff21eb0891e182b2ace399b2  ./README.md
+364951700ae112a43bdbbd7929896793af4b890dc1880f463c158ea4cc2ae818  ./README.md
 239fbc10e501ca3a01f9b87416cd9543090dead9c349fe1cdebcabb99c77a641  ./analytic/A18APBase.lean
 cee1c9680b5788603b6ff628766bc9efeb9f4a962987bdc7f70ee1d8fb4c1766  ./analytic/A18Continuous.lean
 f0ad4cc67c72a2d8463821a4c94a7f02c1458bc5d640627dc9e84f4d712d4cf3  ./analytic/A18Final.lean
@@ -321,6 +321,10 @@ fe1c106a7545a547deaa49f2106539b446c610c4052d8317091e267a71dc8a9e  ./analytic/Wei
 5c6a5803081adf2ab293e7d02c507237f9bd55527371d9a134351281586bf378  ./analytic/lake-manifest.json
 ca46e270e3dd94e2f6a26109a7eca3b93a61a24f608af24abd3330c26420ba6f  ./analytic/lakefile.lean
 ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c  ./analytic/lean-toolchain
+f7732ce0469f75ef46ee04995e7631a3eccefdf4be77f75a198355965162e0a4  ./data/f5-production-input.tar.part0
+fed5f18448afe36a22b8efc92bc17ea0b16a2eb67094297e3ea1adbd5d9b4766  ./data/f5-production-input.tar.part1
+34f48febae7e8b9dace6e57aed4608e04dd66588568ffd527de637da12a60bcb  ./data/r7-generated-sources.tar.xz
+df89cdef9d2dad498a5a79594d9eeca6100806634575a3c59b6df3f152a61f24  ./data/r8-generated-sources.tar.xz
 3b9151e8ca4bbae958b9a351487445ae12a147c92f3624a104b627bd8ca84faa  ./evidence/final-runs.md
 5615d215ec34d323e73443e43ce6078cc80724ad329e9569ea7a91708c6c590b  ./generators/f5/f5_chunk_regen.py
 7bbcb105349626dd74e88a14eacefdef9a218219f4ecfeb29c7b6aa50b1cf0fb  ./generators/f5/primecert_adapter.py
@@ -640,7 +644,7 @@ b0581b66ec2cb853b15c077fa52ab9752c3692a0629df26da1ab8cb8e38bd03a  ./manifests/fi
 0a066da64982b876f5cb6783c58f9db8ed640dc1bc90479ced7bccfc2d0d91b1  ./manifests/r8-sources-manifest.json
 ad8deb84d4efa65b8e51b1c5c666a4d08014095ca2d316937e967f18791369f3  ./manifests/seed-base-sources-SHA256.tsv
 00114a737b0b2ddbc2f027df2a1c46f429f53df48a8346f3b288387d1217d53e  ./manifests/seed-residual-sources-SHA256.tsv
-73ce45c7fe615af0b47f369a23b55e7397de062946ef5254cf8659ac162a04d9  ./paper/kourovka1599.md
+946b1bb3169b052217599867a85dd59ed6b337dddcebb18b74e69e4d01c949db  ./paper/kourovka1599.md
 cd38badaa0dd1b427fac90c5b68a0d9fe686e6e5768e41ca91928636b9651528  ./programs/R12b/FINAL/R12b-consolidated-proof.md
 9a6760067adce49f72fdc56fdf929d628ace762cc162727fd0e6316de8d12341  ./programs/R12b/FINAL/R12b-major-Lean-addendum.md
 5d69e27a4bdb3fa24624d65c53c0fe8c361fe98fb0d118468a224c8d5eed6712  ./programs/R12b/FINAL/combined.final.log
