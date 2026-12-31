@@ -406,7 +406,7 @@ Stage 1 gives classes 0 and 19 (323a₁ ≡ 0 or 19 mod 38 by parity). Stage 2 a
 
 ### 5.3. The certificate
 
-The production run (26 December 2026) uses the parameters above. It consists of 1397 gzip chunks (143 964 336 bytes) in 11 lanes, with 3 410 948 primes, each with a recursive Pocklington certificate (20 206 025 proof nodes in total).
+The production run (26 December 2026) uses the parameters above. It consists of 1397 gzip chunks (171 352 278 bytes) in 11 lanes, with 3 410 948 primes, each with a recursive Pocklington certificate (20 206 025 proof nodes in total).
 
 | stage | lower bound on y | upper bound on y | prime witnesses |
 |---|---:|---:|---:|
