@@ -1,0 +1,279 @@
+⚠ [2293/2300] Replayed P3Group.Defs
+warning: P3Group/Defs.lean: imports `Mathlib.GroupTheory.PGroup` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: P3Group/Defs.lean: imports `Mathlib.GroupTheory.Sylow` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: P3Group/Defs.lean: imports `Mathlib.GroupTheory.FiniteAbelian.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: P3Group/Defs.lean: imports `Mathlib.GroupTheory.SemidirectProduct` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: P3Group/Defs.lean: imports `Mathlib.GroupTheory.SpecificGroups.Dihedral` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: P3Group/Defs.lean: imports `Mathlib.GroupTheory.SpecificGroups.Quaternion` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: P3Group/Defs.lean: imports `Mathlib.GroupTheory.SpecificGroups.Cyclic.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: P3Group/Defs.lean: imports `Mathlib.GroupTheory.Subgroup.Center` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: P3Group/Defs.lean: imports `Mathlib.GroupTheory.Nilpotent` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: P3Group/Defs.lean: imports `Mathlib.GroupTheory.Commutator.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: P3Group/Defs.lean: imports `Mathlib.GroupTheory.OrderOfElement` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: P3Group/Defs.lean: imports `Mathlib.GroupTheory.Exponent` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: P3Group/Defs.lean: imports `Mathlib.GroupTheory.ClassEquation` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: P3Group/Defs.lean: imports `Mathlib.Data.ZMod.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: P3Group/Defs.lean: imports `Mathlib.GroupTheory.QuotientGroup.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: P3Group/Defs.lean: imports `Mathlib.GroupTheory.Index` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+⚠ [2294/2300] Replayed P3Group.Structural
+warning: P3Group/Structural.lean: imports `Mathlib.GroupTheory.PGroup` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: P3Group/Structural.lean: imports `Mathlib.GroupTheory.Sylow` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: P3Group/Structural.lean: imports `Mathlib.GroupTheory.Subgroup.Center` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: P3Group/Structural.lean: imports `Mathlib.GroupTheory.Nilpotent` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: P3Group/Structural.lean: imports `Mathlib.GroupTheory.SpecificGroups.Cyclic.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: P3Group/Structural.lean: imports `Mathlib.GroupTheory.SpecificGroups.Cyclic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: P3Group/Structural.lean: imports `Mathlib.GroupTheory.QuotientGroup.Defs` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: P3Group/Structural.lean: imports `Mathlib.GroupTheory.Index` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: P3Group/Structural.lean: imports `Mathlib.GroupTheory.Exponent` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: P3Group/Structural.lean: imports `Mathlib.GroupTheory.OrderOfElement` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: P3Group/Structural.lean: imports `Mathlib.Data.ZMod.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: P3Group/Structural.lean: imports `Mathlib.GroupTheory.ClassEquation` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: P3Group/Structural.lean: imports `Mathlib.Data.Nat.Prime.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: P3Group/Structural.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: P3Group/Structural.lean: imports `Mathlib.GroupTheory.Commutator.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: P3Group/Structural.lean: imports `Mathlib.GroupTheory.FiniteAbelian.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: P3Group/Structural.lean: imports `Mathlib.Logic.Equiv.Fin.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: P3Group/Structural.lean:71:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: P3Group/Structural.lean:119:4: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: P3Group/Structural.lean:148:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: P3Group/Structural.lean:150:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: P3Group/Structural.lean:161:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: P3Group/Structural.lean:169:6: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: P3Group/Structural.lean:170:6: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: P3Group/Structural.lean:171:6: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: P3Group/Structural.lean:224:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: P3Group/Structural.lean:225:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: P3Group/Structural.lean:269:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: P3Group/Structural.lean:297:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: P3Group/Structural.lean:298:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [2296/2300] Replayed P3Group.NonAbelianCase
+warning: P3Group/NonAbelianCase.lean: imports `Mathlib.GroupTheory.SemidirectProduct` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: P3Group/NonAbelianCase.lean: imports `Mathlib.GroupTheory.SpecificGroups.Dihedral` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: P3Group/NonAbelianCase.lean: imports `Mathlib.GroupTheory.SpecificGroups.Quaternion` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: P3Group/NonAbelianCase.lean: imports `Mathlib.GroupTheory.Exponent` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: P3Group/NonAbelianCase.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: P3Group/NonAbelianCase.lean: imports `Mathlib.Tactic.NormNum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: P3Group/NonAbelianCase.lean: imports `Mathlib.Data.Nat.Choose.Dvd` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: P3Group/NonAbelianCase.lean: imports `Mathlib.GroupTheory.IndexNormal` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: P3Group/NonAbelianCase.lean: imports `Mathlib.Data.Nat.ModEq` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: P3Group/NonAbelianCase.lean:480:6: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: P3Group/NonAbelianCase.lean:594:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: P3Group/NonAbelianCase.lean:1055:4: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: P3Group/NonAbelianCase.lean:1467:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: P3Group/NonAbelianCase.lean:1575:8: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: P3Group/NonAbelianCase.lean:1577:10: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: P3Group/NonAbelianCase.lean:1765:8: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: P3Group/NonAbelianCase.lean:1820:8: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: P3Group/NonAbelianCase.lean:1971:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: P3Group/NonAbelianCase.lean:2000:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: P3Group/NonAbelianCase.lean:2107:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [2297/2300] Built P3Group.AbelianCase (4.8s)
+warning: P3Group/AbelianCase.lean: imports `Mathlib.GroupTheory.FiniteAbelian.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: P3Group/AbelianCase.lean: imports `Mathlib.GroupTheory.SpecificGroups.Cyclic.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: P3Group/AbelianCase.lean: imports `Mathlib.GroupTheory.SpecificGroups.Cyclic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: P3Group/AbelianCase.lean: imports `Mathlib.Data.ZMod.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: P3Group/AbelianCase.lean: imports `Mathlib.GroupTheory.Exponent` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: P3Group/AbelianCase.lean: imports `Mathlib.GroupTheory.OrderOfElement` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: P3Group/AbelianCase.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: P3Group/AbelianCase.lean: imports `Mathlib.Data.Fintype.BigOperators` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: P3Group/AbelianCase.lean: imports `Mathlib.Logic.Equiv.Fin.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: P3Group/AbelianCase.lean:143:8: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: P3Group/AbelianCase.lean:149:8: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: P3Group/AbelianCase.lean:173:12: `Finset.prod_le_prod'` has been deprecated: Use `Finset.prod_le_prod` instead
+
+Hint: Replace the deprecated name:
+  Finset.prod_le_prod'̵
+⚠ [2298/2300] Built P3Group.Classification (1.9s)
+warning: P3Group/Classification.lean:55:4: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+✔ [2299/2300] Built P3Group (1.5s)
+Build completed successfully (2300 jobs).
+exit 0

@@ -1,0 +1,38 @@
+side_all (<=24) count = 19, non-empty side_list count = 18
+side_list order: (1,2) (2,4) (2,3) (3,5) (4,6) (6,10) (5,9) (5,8) (8,14) (10,18) (10,16) (9,14) (14,24) (8,13) (13,23) (14,22) (14,23) (13,21)
+Bucket enumeration done in 3.58965 s
+total_add_calls = 634678261
+valid_bound_adds = 108481438
+retained_states = 31733913
+nonempty_buckets = 3125528, full_buckets = 2179247
+discarded_dup = 15501208, discarded_full = 61246317
+marked_before_special = 1621054 (missing = 77)
+Special witness state = (1642,2109), terminal w=15 -> 25097 (was already marked? 0)
+Product closure done in 0.0184592 s
+Original missing count = 21
+Original missing list: 96911 189929 262433 320339 504323 764149 803659 993121 997043 1074377 1170641 1243807 1254607 1293319 1524071 1536373 1541297 1560371 1570117 1572803 1576357
+side256 (<=256, incl empty) count = 156
+REPAIR n=96911 : base=(25905,35503) * side=(1,2) -> prod=(25905,71006) w=2 check=96911
+REPAIR n=189929 : base=(49351,70289) * side=(1,2) -> prod=(49351,140578) w=2 check=189929
+REPAIR n=262433 : base=(46415,108009) * side=(1,2) -> prod=(46415,216018) w=2 check=262433
+REPAIR n=320339 : base=(3937,6383) * side=(23,36) -> prod=(90551,229788) w=2 check=320339
+REPAIR n=504323 : base=(124861,189731) * side=(1,2) -> prod=(124861,379462) w=2 check=504323
+REPAIR n=764149 : base=(26585,78903) * side=(5,8) -> prod=(132925,631224) w=2 check=764149
+REPAIR n=803659 : base=(124037,185195) * side=(2,3) -> prod=(248074,555585) w=2 check=803659
+REPAIR n=993121 : base=(241011,376055) * side=(1,2) -> prod=(241011,752110) w=2 check=993121
+REPAIR n=997043 : base=(172653,412195) * side=(1,2) -> prod=(172653,824390) w=2 check=997043
+REPAIR n=1074377 : base=(81049,141995) * side=(2,3) -> prod=(162098,425985) w=5 check=1074377
+REPAIR n=1170641 : base=(196423,259265) * side=(2,3) -> prod=(392846,777795) w=2 check=1170641
+REPAIR n=1243807 : base=(9590,24957) * side=(23,41) -> prod=(220570,1023237) w=2 check=1243807
+REPAIR n=1254607 : base=(316817,468895) * side=(1,2) -> prod=(316817,937790) w=2 check=1254607
+REPAIR n=1293319 : base=(352673,470323) * side=(1,2) -> prod=(352673,940646) w=2 check=1293319
+REPAIR n=1524071 : base=(409353,557359) * side=(1,2) -> prod=(409353,1114718) w=2 check=1524071
+REPAIR n=1536373 : base=(343343,596515) * side=(1,2) -> prod=(343343,1193030) w=2 check=1536373
+REPAIR n=1541297 : base=(16621,29435) * side=(13,23) -> prod=(216073,677005) w=5 check=1541297
+REPAIR n=1560371 : base=(396813,581779) * side=(1,2) -> prod=(396813,1163558) w=2 check=1560371
+REPAIR n=1570117 : base=(439323,565397) * side=(1,2) -> prod=(439323,1130794) w=2 check=1570117
+REPAIR n=1572803 : base=(383321,594741) * side=(1,2) -> prod=(383321,1189482) w=2 check=1572803
+REPAIR n=1576357 : base=(38223,88025) * side=(9,14) -> prod=(344007,1232350) w=2 check=1576357
+Repair phase done in 0.77754 s
+Total wall time = 4.38565 s
+Repaired missing count = 0

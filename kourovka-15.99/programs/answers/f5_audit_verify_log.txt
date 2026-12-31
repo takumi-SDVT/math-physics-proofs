@@ -1,0 +1,26 @@
+=== 1. SYMBOLIC FORMULA CHECK ===
+Expanded total : 323*a1 + 76*a2 + 38*a3 + 136*a4 + 68*a5 + 9410
+Expected       : 323*a1 + 76*a2 + 38*a3 + 136*a4 + 68*a5 + 9410
+Symbolic match : OK
+
+=== 2. VALID PRIME TUPLES, AUXILIARY u, AND ALL 165 SUPPORT TRIPLES ===
+Tuple 1: (p1..p5)=(29,31,37,61,41), a=(7, 5, 3, 5, 10), u=2911676707, A=242224606864657441
+  CRT choice  0: 165 support triples summed = 13525 == formula 13525 (OK)
+  CRT choice -1: 165 support triples summed = 13525 == formula 13525 (OK)
+Tuple 2: (p1..p5)=(29,31,37,61,53), a=(7, 5, 3, 5, 13), u=1182932071, A=127211662021316809
+  CRT choice  0: 165 support triples summed = 13729 == formula 13729 (OK)
+  CRT choice -1: 165 support triples summed = 13729 == formula 13729 (OK)
+Tuple 3: (p1..p5)=(29,31,37,61,73), a=(7, 5, 3, 5, 18), u=3703003477, A=548489389730723303
+  CRT choice  0: 165 support triples summed = 14069 == formula 14069 (OK)
+  CRT choice -1: 165 support triples summed = 14069 == formula 14069 (OK)
+Tuple 4: (p1..p5)=(29,31,37,61,89), a=(7, 5, 3, 5, 22), u=14988540643, A=2706703018998623761
+  CRT choice  0: 165 support triples summed = 14341 == formula 14341 (OK)
+  CRT choice -1: 165 support triples summed = 14341 == formula 14341 (OK)
+
+=== 3. CONCRETE PRIME R1 > A CHECK ===
+Concrete R1 = 1716821350199203733 > A = 242224606864657441: all modular orders verified.
+
+=== 4. DEGREE-3 EXTERIOR SQUARE EIGENVALUE CHECK ===
+Verified Hom_{C_p}(Lambda^2(U), T) = 0 and Hom_{C_p}(Lambda^2(U), U) = 0 for 42 (p, R mod p) pairs.
+
+ALL CHECKS PASSED.

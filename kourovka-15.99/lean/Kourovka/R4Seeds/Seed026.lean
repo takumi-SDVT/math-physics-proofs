@@ -1,0 +1,523 @@
+import Kourovka.R4Seeds.Primes
+import Kourovka.LowSeedCompact
+namespace Kourovka1599.R4Seeds.Seed026
+open LowSeedPairs LowSeedCompact Kourovka1599.R4Seeds
+set_option maxRecDepth 100000
+set_option maxHeartbeats 4000000
+def row3328 : Seed 100000 51328 :=
+  ofGood 100000 51328 ![106531, 107251, 109609] ![134293, 133813, 132241]
+    (primes3 106531 107251 109609 pilot_prime_106531 pilot_prime_107251 pilot_prime_109609) (primes3 134293 133813 132241 pilot_prime_134293 pilot_prime_133813 pilot_prime_132241) (by decide)
+def row3329 : Seed 100000 51329 :=
+  ofGood 100000 51329 ![100741, 104677, 106861] ![138157, 135533, 134077]
+    (primes3 100741 104677 106861 pilot_prime_100741 pilot_prime_104677 pilot_prime_106861) (primes3 138157 135533 134077 pilot_prime_138157 pilot_prime_135533 pilot_prime_134077) (by decide)
+def row3330 : Seed 100000 51330 :=
+  ofGood 100000 51330 ![101209, 101533, 106861] ![137849, 137633, 134081]
+    (primes3 101209 101533 106861 pilot_prime_101209 pilot_prime_101533 pilot_prime_106861) (primes3 137849 137633 134081 pilot_prime_137849 pilot_prime_137633 pilot_prime_134081) (by decide)
+def row3331 : Seed 100000 51331 :=
+  ofGood 100000 51331 ![101977, 102259, 103903] ![137341, 137153, 136057]
+    (primes3 101977 102259 103903 pilot_prime_101977 pilot_prime_102259 pilot_prime_103903) (primes3 137341 137153 136057 pilot_prime_137341 pilot_prime_137153 pilot_prime_136057) (by decide)
+def row3332 : Seed 100000 51332 :=
+  ofGood 100000 51332 ![100003, 104971, 105379] ![138661, 135349, 135077]
+    (primes3 100003 104971 105379 pilot_prime_100003 pilot_prime_104971 pilot_prime_105379) (primes3 138661 135349 135077 pilot_prime_138661 pilot_prime_135349 pilot_prime_135077) (by decide)
+def row3333 : Seed 100000 51333 :=
+  ofGood 100000 51333 ![103099, 104971, 106861] ![136601, 135353, 134093]
+    (primes3 103099 104971 106861 pilot_prime_103099 pilot_prime_104971 pilot_prime_106861) (primes3 136601 135353 134093 pilot_prime_136601 pilot_prime_135353 pilot_prime_134093) (by decide)
+def row3334 : Seed 100000 51334 :=
+  ofGood 100000 51334 ![101977, 102673, 103903] ![137353, 136889, 136069]
+    (primes3 101977 102673 103903 pilot_prime_101977 pilot_prime_102673 pilot_prime_103903) (primes3 137353 136889 136069 pilot_prime_137353 pilot_prime_136889 pilot_prime_136069) (by decide)
+def row3335 : Seed 100000 51335 :=
+  ofGood 100000 51335 ![100363, 100741, 101209] ![138433, 138181, 137869]
+    (primes3 100363 100741 101209 pilot_prime_100363 pilot_prime_100741 pilot_prime_101209) (primes3 138433 138181 137869 pilot_prime_138433 pilot_prime_138181 pilot_prime_137869) (by decide)
+def row3336 : Seed 100000 51336 :=
+  ofGood 100000 51336 ![101209, 102673, 104179] ![137873, 136897, 135893]
+    (primes3 101209 102673 104179 pilot_prime_101209 pilot_prime_102673 pilot_prime_104179) (primes3 137873 136897 135893 pilot_prime_137873 pilot_prime_136897 pilot_prime_135893) (by decide)
+def row3337 : Seed 100000 51337 :=
+  ofGood 100000 51337 ![102259, 105769, 112501] ![137177, 134837, 130349]
+    (primes3 102259 105769 112501 pilot_prime_102259 pilot_prime_105769 pilot_prime_112501) (primes3 137177 134837 130349 pilot_prime_137177 pilot_prime_134837 pilot_prime_130349) (by decide)
+def row3338 : Seed 100000 51338 :=
+  ofGood 100000 51338 ![101977, 103099, 105379] ![137369, 136621, 135101]
+    (primes3 101977 103099 105379 pilot_prime_101977 pilot_prime_103099 pilot_prime_105379) (primes3 137369 136621 135101 pilot_prime_137369 pilot_prime_136621 pilot_prime_135101) (by decide)
+def row3339 : Seed 100000 51339 :=
+  ofGood 100000 51339 ![100363, 100741, 110821] ![138449, 138197, 131477]
+    (primes3 100363 100741 110821 pilot_prime_100363 pilot_prime_100741 pilot_prime_110821) (primes3 138449 138197 131477 pilot_prime_138449 pilot_prime_138197 pilot_prime_131477) (by decide)
+def row3340 : Seed 100000 51340 :=
+  ofGood 100000 51340 ![103903, 106531, 108127] ![136093, 134341, 133277]
+    (primes3 103903 106531 108127 pilot_prime_103903 pilot_prime_106531 pilot_prime_108127) (primes3 136093 134341 133277 pilot_prime_136093 pilot_prime_134341 pilot_prime_133277) (by decide)
+def row3341 : Seed 100000 51341 :=
+  ofGood 100000 51341 ![103549, 104179, 104677] ![136333, 135913, 135581]
+    (primes3 103549 104179 104677 pilot_prime_103549 pilot_prime_104179 pilot_prime_104677) (primes3 136333 135913 135581 pilot_prime_136333 pilot_prime_135913 pilot_prime_135581) (by decide)
+def row3342 : Seed 100000 51342 :=
+  ofGood 100000 51342 ![100363, 100741, 102259] ![138461, 138209, 137197]
+    (primes3 100363 100741 102259 pilot_prime_100363 pilot_prime_100741 pilot_prime_102259) (primes3 138461 138209 137197 pilot_prime_138461 pilot_prime_138209 pilot_prime_137197) (by decide)
+def row3343 : Seed 100000 51343 :=
+  ofGood 100000 51343 ![102259, 104677, 106531] ![137201, 135589, 134353]
+    (primes3 102259 104677 106531 pilot_prime_102259 pilot_prime_104677 pilot_prime_106531) (primes3 137201 135589 134353 pilot_prime_137201 pilot_prime_135589 pilot_prime_134353) (by decide)
+def row3344 : Seed 100000 51344 :=
+  ofGood 100000 51344 ![100363, 101977, 104677] ![138469, 137393, 135593]
+    (primes3 100363 101977 104677 pilot_prime_100363 pilot_prime_101977 pilot_prime_104677) (primes3 138469 137393 135593 pilot_prime_138469 pilot_prime_137393 pilot_prime_135593) (by decide)
+def row3345 : Seed 100000 51345 :=
+  ofGood 100000 51345 ![101209, 102259, 103099] ![137909, 137209, 136649]
+    (primes3 101209 102259 103099 pilot_prime_101209 pilot_prime_102259 pilot_prime_103099) (primes3 137909 137209 136649 pilot_prime_137909 pilot_prime_137209 pilot_prime_136649) (by decide)
+def row3346 : Seed 100000 51346 :=
+  ofGood 100000 51346 ![104677, 105769, 109279] ![135601, 134873, 132533]
+    (primes3 104677 105769 109279 pilot_prime_104677 pilot_prime_105769 pilot_prime_109279) (primes3 135601 134873 132533 pilot_prime_135601 pilot_prime_134873 pilot_prime_132533) (by decide)
+def row3347 : Seed 100000 51347 :=
+  ofGood 100000 51347 ![103099, 104179, 104971] ![136657, 135937, 135409]
+    (primes3 103099 104179 104971 pilot_prime_103099 pilot_prime_104179 pilot_prime_104971) (primes3 136657 135937 135409 pilot_prime_136657 pilot_prime_135937 pilot_prime_135409) (by decide)
+def row3348 : Seed 100000 51348 :=
+  ofGood 100000 51348 ![103549, 106219, 106861] ![136361, 134581, 134153]
+    (primes3 103549 106219 106861 pilot_prime_103549 pilot_prime_106219 pilot_prime_106861) (primes3 136361 134581 134153 pilot_prime_136361 pilot_prime_134581 pilot_prime_134153) (by decide)
+def row3349 : Seed 100000 51349 :=
+  ofGood 100000 51349 ![101977, 102673, 104677] ![137413, 136949, 135613]
+    (primes3 101977 102673 104677 pilot_prime_101977 pilot_prime_102673 pilot_prime_104677) (primes3 137413 136949 135613 pilot_prime_137413 pilot_prime_136949 pilot_prime_135613) (by decide)
+def row3350 : Seed 100000 51350 :=
+  ofGood 100000 51350 ![100363, 100741, 101533] ![138493, 138241, 137713]
+    (primes3 100363 100741 101533 pilot_prime_100363 pilot_prime_100741 pilot_prime_101533) (primes3 138493 138241 137713 pilot_prime_138493 pilot_prime_138241 pilot_prime_137713) (by decide)
+def row3351 : Seed 100000 51351 :=
+  ofGood 100000 51351 ![100363, 101209, 103549] ![138497, 137933, 136373]
+    (primes3 100363 101209 103549 pilot_prime_100363 pilot_prime_101209 pilot_prime_103549) (primes3 138497 137933 136373 pilot_prime_138497 pilot_prime_137933 pilot_prime_136373) (by decide)
+def row3352 : Seed 100000 51352 :=
+  ofGood 100000 51352 ![106219, 112501, 113731] ![134597, 130409, 129589]
+    (primes3 106219 112501 113731 pilot_prime_106219 pilot_prime_112501 pilot_prime_113731) (primes3 134597 130409 129589 pilot_prime_134597 pilot_prime_130409 pilot_prime_129589) (by decide)
+def row3353 : Seed 100000 51353 :=
+  ofGood 100000 51353 ![101209, 104971, 113731] ![137941, 135433, 129593]
+    (primes3 101209 104971 113731 pilot_prime_101209 pilot_prime_104971 pilot_prime_113731) (primes3 137941 135433 129593 pilot_prime_137941 pilot_prime_135433 pilot_prime_129593) (by decide)
+def row3354 : Seed 100000 51354 :=
+  ofGood 100000 51354 ![106861, 108877, 111187] ![134177, 132833, 131293]
+    (primes3 106861 108877 111187 pilot_prime_106861 pilot_prime_108877 pilot_prime_111187) (primes3 134177 132833 131293 pilot_prime_134177 pilot_prime_132833 pilot_prime_131293) (by decide)
+def row3355 : Seed 100000 51355 :=
+  ofGood 100000 51355 ![101977, 102673, 104677] ![137437, 136973, 135637]
+    (primes3 101977 102673 104677 pilot_prime_101977 pilot_prime_102673 pilot_prime_104677) (primes3 137437 136973 135637 pilot_prime_137437 pilot_prime_136973 pilot_prime_135637) (by decide)
+def row3356 : Seed 100000 51356 :=
+  ofGood 100000 51356 ![100363, 101533, 103099] ![138517, 137737, 136693]
+    (primes3 100363 101533 103099 pilot_prime_100363 pilot_prime_101533 pilot_prime_103099) (primes3 138517 137737 136693 pilot_prime_138517 pilot_prime_137737 pilot_prime_136693) (by decide)
+def row3357 : Seed 100000 51357 :=
+  ofGood 100000 51357 ![101209, 103549, 104179] ![137957, 136397, 135977]
+    (primes3 101209 103549 104179 pilot_prime_101209 pilot_prime_103549 pilot_prime_104179) (primes3 137957 136397 135977 pilot_prime_137957 pilot_prime_136397 pilot_prime_135977) (by decide)
+def row3358 : Seed 100000 51358 :=
+  ofGood 100000 51358 ![104677, 105379, 105769] ![135649, 135181, 134921]
+    (primes3 104677 105379 105769 pilot_prime_104677 pilot_prime_105379 pilot_prime_105769) (primes3 135649 135181 134921 pilot_prime_135649 pilot_prime_135181 pilot_prime_134921) (by decide)
+def row3359 : Seed 100000 51359 :=
+  ofGood 100000 51359 ![101977, 106531, 107761] ![137453, 134417, 133597]
+    (primes3 101977 106531 107761 pilot_prime_101977 pilot_prime_106531 pilot_prime_107761) (primes3 137453 134417 133597 pilot_prime_137453 pilot_prime_134417 pilot_prime_133597) (by decide)
+def row3360 : Seed 100000 51360 :=
+  ofGood 100000 51360 ![102673, 103099, 104971] ![136993, 136709, 135461]
+    (primes3 102673 103099 104971 pilot_prime_102673 pilot_prime_103099 pilot_prime_104971) (primes3 136993 136709 135461 pilot_prime_136993 pilot_prime_136709 pilot_prime_135461) (by decide)
+def row3361 : Seed 100000 51361 :=
+  ofGood 100000 51361 ![102259, 103903, 104677] ![137273, 136177, 135661]
+    (primes3 102259 103903 104677 pilot_prime_102259 pilot_prime_103903 pilot_prime_104677) (primes3 137273 136177 135661 pilot_prime_137273 pilot_prime_136177 pilot_prime_135661) (by decide)
+def row3362 : Seed 100000 51362 :=
+  ofGood 100000 51362 ![100741, 103549, 104971] ![138289, 136417, 135469]
+    (primes3 100741 103549 104971 pilot_prime_100741 pilot_prime_103549 pilot_prime_104971) (primes3 138289 136417 135469 pilot_prime_138289 pilot_prime_136417 pilot_prime_135469) (by decide)
+def row3363 : Seed 100000 51363 :=
+  ofGood 100000 51363 ![103549, 106861, 108499] ![136421, 134213, 133121]
+    (primes3 103549 106861 108499 pilot_prime_103549 pilot_prime_106861 pilot_prime_108499) (primes3 136421 134213 133121 pilot_prime_136421 pilot_prime_134213 pilot_prime_133121) (by decide)
+def row3364 : Seed 100000 51364 :=
+  ofGood 100000 51364 ![103903, 106531, 110017] ![136189, 134437, 132113]
+    (primes3 103903 106531 110017 pilot_prime_103903 pilot_prime_106531 pilot_prime_110017) (primes3 136189 134437 132113 pilot_prime_136189 pilot_prime_134437 pilot_prime_132113) (by decide)
+def row3365 : Seed 100000 51365 :=
+  ofGood 100000 51365 ![100003, 101977, 103549] ![138793, 137477, 136429]
+    (primes3 100003 101977 103549 pilot_prime_100003 pilot_prime_101977 pilot_prime_103549) (primes3 138793 137477 136429 pilot_prime_138793 pilot_prime_137477 pilot_prime_136429) (by decide)
+def row3366 : Seed 100000 51366 :=
+  ofGood 100000 51366 ![100003, 101209, 101533] ![138797, 137993, 137777]
+    (primes3 100003 101209 101533 pilot_prime_100003 pilot_prime_101209 pilot_prime_101533) (primes3 138797 137993 137777 pilot_prime_138797 pilot_prime_137993 pilot_prime_137777) (by decide)
+def row3367 : Seed 100000 51367 :=
+  ofGood 100000 51367 ![112111, 112501, 114193] ![130729, 130469, 129341]
+    (primes3 112111 112501 114193 pilot_prime_112111 pilot_prime_112501 pilot_prime_114193) (primes3 130729 130469 129341 pilot_prime_130729 pilot_prime_130469 pilot_prime_129341) (by decide)
+def row3368 : Seed 100000 51368 :=
+  ofGood 100000 51368 ![105379, 107761, 110437] ![135221, 133633, 131849]
+    (primes3 105379 107761 110437 pilot_prime_105379 pilot_prime_107761 pilot_prime_110437) (primes3 135221 133633 131849 pilot_prime_135221 pilot_prime_133633 pilot_prime_131849) (by decide)
+def row3369 : Seed 100000 51369 :=
+  ofGood 100000 51369 ![100363, 102673, 104971] ![138569, 137029, 135497]
+    (primes3 100363 102673 104971 pilot_prime_100363 pilot_prime_102673 pilot_prime_104971) (primes3 138569 137029 135497 pilot_prime_138569 pilot_prime_137029 pilot_prime_135497) (by decide)
+def row3370 : Seed 100000 51370 :=
+  ofGood 100000 51370 ![104677, 106219, 107251] ![135697, 134669, 133981]
+    (primes3 104677 106219 107251 pilot_prime_104677 pilot_prime_106219 pilot_prime_107251) (primes3 135697 134669 133981 pilot_prime_135697 pilot_prime_134669 pilot_prime_133981) (by decide)
+def row3371 : Seed 100000 51371 :=
+  ofGood 100000 51371 ![100363, 103099, 103549] ![138577, 136753, 136453]
+    (primes3 100363 103099 103549 pilot_prime_100363 pilot_prime_103099 pilot_prime_103549) (primes3 138577 136753 136453 pilot_prime_138577 pilot_prime_136753 pilot_prime_136453) (by decide)
+def row3372 : Seed 100000 51372 :=
+  ofGood 100000 51372 ![100003, 100363, 106219] ![138821, 138581, 134677]
+    (primes3 100003 100363 106219 pilot_prime_100003 pilot_prime_100363 pilot_prime_106219) (primes3 138821 138581 134677 pilot_prime_138821 pilot_prime_138581 pilot_prime_134677) (by decide)
+def row3373 : Seed 100000 51373 :=
+  ofGood 100000 51373 ![102259, 105379, 106219] ![137321, 135241, 134681]
+    (primes3 102259 105379 106219 pilot_prime_102259 pilot_prime_105379 pilot_prime_106219) (primes3 137321 135241 134681 pilot_prime_137321 pilot_prime_135241 pilot_prime_134681) (by decide)
+def row3374 : Seed 100000 51374 :=
+  ofGood 100000 51374 ![100003, 100741, 106861] ![138829, 138337, 134257]
+    (primes3 100003 100741 106861 pilot_prime_100003 pilot_prime_100741 pilot_prime_106861) (primes3 138829 138337 134257 pilot_prime_138829 pilot_prime_138337 pilot_prime_134257) (by decide)
+def row3375 : Seed 100000 51375 :=
+  ofGood 100000 51375 ![103099, 105769, 108127] ![136769, 134989, 133417]
+    (primes3 103099 105769 108127 pilot_prime_103099 pilot_prime_105769 pilot_prime_108127) (primes3 136769 134989 133417 pilot_prime_136769 pilot_prime_134989 pilot_prime_133417) (by decide)
+def row3376 : Seed 100000 51376 :=
+  ofGood 100000 51376 ![103903, 104677, 111187] ![136237, 135721, 131381]
+    (primes3 103903 104677 111187 pilot_prime_103903 pilot_prime_104677 pilot_prime_111187) (primes3 136237 135721 131381 pilot_prime_136237 pilot_prime_135721 pilot_prime_131381) (by decide)
+def row3377 : Seed 100000 51377 :=
+  ofGood 100000 51377 ![100003, 100741, 103099] ![138841, 138349, 136777]
+    (primes3 100003 100741 103099 pilot_prime_100003 pilot_prime_100741 pilot_prime_103099) (primes3 138841 138349 136777 pilot_prime_138841 pilot_prime_138349 pilot_prime_136777) (by decide)
+def row3378 : Seed 100000 51378 :=
+  ofGood 100000 51378 ![101209, 102259, 103549] ![138041, 137341, 136481]
+    (primes3 101209 102259 103549 pilot_prime_101209 pilot_prime_102259 pilot_prime_103549) (primes3 138041 137341 136481 pilot_prime_138041 pilot_prime_137341 pilot_prime_136481) (by decide)
+def row3379 : Seed 100000 51379 :=
+  ofGood 100000 51379 ![110017, 110437, 112501] ![132173, 131893, 130517]
+    (primes3 110017 110437 112501 pilot_prime_110017 pilot_prime_110437 pilot_prime_112501) (primes3 132173 131893 130517 pilot_prime_132173 pilot_prime_131893 pilot_prime_130517) (by decide)
+def row3380 : Seed 100000 51380 :=
+  ofGood 100000 51380 ![101977, 104179, 110821] ![137537, 136069, 131641]
+    (primes3 101977 104179 110821 pilot_prime_101977 pilot_prime_104179 pilot_prime_110821) (primes3 137537 136069 131641 pilot_prime_137537 pilot_prime_136069 pilot_prime_131641) (by decide)
+def row3381 : Seed 100000 51381 :=
+  ofGood 100000 51381 ![100363, 101209, 102259] ![138617, 138053, 137353]
+    (primes3 100363 101209 102259 pilot_prime_100363 pilot_prime_101209 pilot_prime_102259) (primes3 138617 138053 137353 pilot_prime_138617 pilot_prime_138053 pilot_prime_137353) (by decide)
+def row3382 : Seed 100000 51382 :=
+  ofGood 100000 51382 ![103903, 105379, 105769] ![136261, 135277, 135017]
+    (primes3 103903 105379 105769 pilot_prime_103903 pilot_prime_105379 pilot_prime_105769) (primes3 136261 135277 135017 pilot_prime_136261 pilot_prime_135277 pilot_prime_135017) (by decide)
+def row3383 : Seed 100000 51383 :=
+  ofGood 100000 51383 ![100741, 103549, 105379] ![138373, 136501, 135281]
+    (primes3 100741 103549 105379 pilot_prime_100741 pilot_prime_103549 pilot_prime_105379) (primes3 138373 136501 135281 pilot_prime_138373 pilot_prime_136501 pilot_prime_135281) (by decide)
+def row3384 : Seed 100000 51384 :=
+  ofGood 100000 51384 ![100003, 100363, 101533] ![138869, 138629, 137849]
+    (primes3 100003 100363 101533 pilot_prime_100003 pilot_prime_100363 pilot_prime_101533) (primes3 138869 138629 137849 pilot_prime_138869 pilot_prime_138629 pilot_prime_137849) (by decide)
+def row3385 : Seed 100000 51385 :=
+  ofGood 100000 51385 ![102259, 103903, 104677] ![137369, 136273, 135757]
+    (primes3 102259 103903 104677 pilot_prime_102259 pilot_prime_103903 pilot_prime_104677) (primes3 137369 136273 135757 pilot_prime_137369 pilot_prime_136273 pilot_prime_135757) (by decide)
+def row3386 : Seed 100000 51386 :=
+  ofGood 100000 51386 ![100363, 103099, 103903] ![138637, 136813, 136277]
+    (primes3 100363 103099 103903 pilot_prime_100363 pilot_prime_103099 pilot_prime_103903) (primes3 138637 136813 136277 pilot_prime_138637 pilot_prime_136813 pilot_prime_136277) (by decide)
+def row3387 : Seed 100000 51387 :=
+  ofGood 100000 51387 ![100363, 100741, 101209] ![138641, 138389, 138077]
+    (primes3 100363 100741 101209 pilot_prime_100363 pilot_prime_100741 pilot_prime_101209) (primes3 138641 138389 138077 pilot_prime_138641 pilot_prime_138389 pilot_prime_138077) (by decide)
+def row3388 : Seed 100000 51388 :=
+  ofGood 100000 51388 ![105379, 106219, 107251] ![135301, 134741, 134053]
+    (primes3 105379 106219 107251 pilot_prime_105379 pilot_prime_106219 pilot_prime_107251) (primes3 135301 134741 134053 pilot_prime_135301 pilot_prime_134741 pilot_prime_134053) (by decide)
+def row3389 : Seed 100000 51389 :=
+  ofGood 100000 51389 ![100003, 101533, 101977] ![138889, 137869, 137573]
+    (primes3 100003 101533 101977 pilot_prime_100003 pilot_prime_101533 pilot_prime_101977) (primes3 138889 137869 137573 pilot_prime_138889 pilot_prime_137869 pilot_prime_137573) (by decide)
+def row3390 : Seed 100000 51390 :=
+  ofGood 100000 51390 ![100003, 100741, 101533] ![138893, 138401, 137873]
+    (primes3 100003 100741 101533 pilot_prime_100003 pilot_prime_100741 pilot_prime_101533) (primes3 138893 138401 137873 pilot_prime_138893 pilot_prime_138401 pilot_prime_137873) (by decide)
+def row3391 : Seed 100000 51391 :=
+  ofGood 100000 51391 ![102259, 102673, 104677] ![137393, 137117, 135781]
+    (primes3 102259 102673 104677 pilot_prime_102259 pilot_prime_102673 pilot_prime_104677) (primes3 137393 137117 135781 pilot_prime_137393 pilot_prime_137117 pilot_prime_135781) (by decide)
+def row3392 : Seed 100000 51392 :=
+  ofGood 100000 51392 ![100363, 103549, 104971] ![138661, 136537, 135589]
+    (primes3 100363 103549 104971 pilot_prime_100363 pilot_prime_103549 pilot_prime_104971) (primes3 138661 136537 135589 pilot_prime_138661 pilot_prime_136537 pilot_prime_135589) (by decide)
+def row3393 : Seed 100000 51393 :=
+  ofGood 100000 51393 ![101209, 103099, 103549] ![138101, 136841, 136541]
+    (primes3 101209 103099 103549 pilot_prime_101209 pilot_prime_103099 pilot_prime_103549) (primes3 138101 136841 136541 pilot_prime_138101 pilot_prime_136841 pilot_prime_136541) (by decide)
+def row3394 : Seed 100000 51394 :=
+  ofGood 100000 51394 ![101977, 103903, 107251] ![137593, 136309, 134077]
+    (primes3 101977 103903 107251 pilot_prime_101977 pilot_prime_103903 pilot_prime_107251) (primes3 137593 136309 134077 pilot_prime_137593 pilot_prime_136309 pilot_prime_134077) (by decide)
+def row3395 : Seed 100000 51395 :=
+  ofGood 100000 51395 ![101977, 103099, 104971] ![137597, 136849, 135601]
+    (primes3 101977 103099 104971 pilot_prime_101977 pilot_prime_103099 pilot_prime_104971) (primes3 137597 136849 135601 pilot_prime_137597 pilot_prime_136849 pilot_prime_135601) (by decide)
+def row3396 : Seed 100000 51396 :=
+  ofGood 100000 51396 ![100003, 101209, 102259] ![138917, 138113, 137413]
+    (primes3 100003 101209 102259 pilot_prime_100003 pilot_prime_101209 pilot_prime_102259) (primes3 138917 138113 137413 pilot_prime_138917 pilot_prime_138113 pilot_prime_137413) (by decide)
+def row3397 : Seed 100000 51397 :=
+  ofGood 100000 51397 ![105769, 106219, 107251] ![135077, 134777, 134089]
+    (primes3 105769 106219 107251 pilot_prime_105769 pilot_prime_106219 pilot_prime_107251) (primes3 135077 134777 134089 pilot_prime_135077 pilot_prime_134777 pilot_prime_134089) (by decide)
+def row3398 : Seed 100000 51398 :=
+  ofGood 100000 51398 ![100741, 103099, 104971] ![138433, 136861, 135613]
+    (primes3 100741 103099 104971 pilot_prime_100741 pilot_prime_103099 pilot_prime_104971) (primes3 138433 136861 135613 pilot_prime_138433 pilot_prime_136861 pilot_prime_135613) (by decide)
+def row3399 : Seed 100000 51399 :=
+  ofGood 100000 51399 ![101533, 104971, 108877] ![137909, 135617, 133013]
+    (primes3 101533 104971 108877 pilot_prime_101533 pilot_prime_104971 pilot_prime_108877) (primes3 137909 135617 133013 pilot_prime_137909 pilot_prime_135617 pilot_prime_133013) (by decide)
+def row3400 : Seed 100000 51400 :=
+  ofGood 100000 51400 ![102673, 103903, 105379] ![137153, 136333, 135349]
+    (primes3 102673 103903 105379 pilot_prime_102673 pilot_prime_103903 pilot_prime_105379) (primes3 137153 136333 135349 pilot_prime_137153 pilot_prime_136333 pilot_prime_135349) (by decide)
+def row3401 : Seed 100000 51401 :=
+  ofGood 100000 51401 ![100003, 103549, 103903] ![138937, 136573, 136337]
+    (primes3 100003 103549 103903 pilot_prime_100003 pilot_prime_103549 pilot_prime_103903) (primes3 138937 136573 136337 pilot_prime_138937 pilot_prime_136573 pilot_prime_136337) (by decide)
+def row3402 : Seed 100000 51402 :=
+  ofGood 100000 51402 ![100741, 102259, 106861] ![138449, 137437, 134369]
+    (primes3 100741 102259 106861 pilot_prime_100741 pilot_prime_102259 pilot_prime_106861) (primes3 138449 137437 134369 pilot_prime_138449 pilot_prime_137437 pilot_prime_134369) (by decide)
+def row3403 : Seed 100000 51403 :=
+  ofGood 100000 51403 ![104677, 105769, 106531] ![135829, 135101, 134593]
+    (primes3 104677 105769 106531 pilot_prime_104677 pilot_prime_105769 pilot_prime_106531) (primes3 135829 135101 134593 pilot_prime_135829 pilot_prime_135101 pilot_prime_134593) (by decide)
+def row3404 : Seed 100000 51404 :=
+  ofGood 100000 51404 ![101977, 104971, 106531] ![137633, 135637, 134597]
+    (primes3 101977 104971 106531 pilot_prime_101977 pilot_prime_104971 pilot_prime_106531) (primes3 137633 135637 134597 pilot_prime_137633 pilot_prime_135637 pilot_prime_134597) (by decide)
+def row3405 : Seed 100000 51405 :=
+  ofGood 100000 51405 ![100741, 101533, 103099] ![138461, 137933, 136889]
+    (primes3 100741 101533 103099 pilot_prime_100741 pilot_prime_101533 pilot_prime_103099) (primes3 138461 137933 136889 pilot_prime_138461 pilot_prime_137933 pilot_prime_136889) (by decide)
+def row3406 : Seed 100000 51406 :=
+  ofGood 100000 51406 ![102259, 102673, 104677] ![137453, 137177, 135841]
+    (primes3 102259 102673 104677 pilot_prime_102259 pilot_prime_102673 pilot_prime_104677) (primes3 137453 137177 135841 pilot_prime_137453 pilot_prime_137177 pilot_prime_135841) (by decide)
+def row3407 : Seed 100000 51407 :=
+  ofGood 100000 51407 ![100741, 101209, 101533] ![138469, 138157, 137941]
+    (primes3 100741 101209 101533 pilot_prime_100741 pilot_prime_101209 pilot_prime_101533) (primes3 138469 138157 137941 pilot_prime_138469 pilot_prime_138157 pilot_prime_137941) (by decide)
+def row3408 : Seed 100000 51408 :=
+  ofGood 100000 51408 ![103549, 112501, 112927] ![136601, 130633, 130349]
+    (primes3 103549 112501 112927 pilot_prime_103549 pilot_prime_112501 pilot_prime_112927) (primes3 136601 130633 130349 pilot_prime_136601 pilot_prime_130633 pilot_prime_130349) (by decide)
+def row3409 : Seed 100000 51409 :=
+  ofGood 100000 51409 ![101977, 114193, 114613] ![137653, 129509, 129229]
+    (primes3 101977 114193 114613 pilot_prime_101977 pilot_prime_114193 pilot_prime_114613) (primes3 137653 129509 129229 pilot_prime_137653 pilot_prime_129509 pilot_prime_129229) (by decide)
+def row3410 : Seed 100000 51410 :=
+  ofGood 100000 51410 ![103903, 104179, 104971] ![136373, 136189, 135661]
+    (primes3 103903 104179 104971 pilot_prime_103903 pilot_prime_104179 pilot_prime_104971) (primes3 136373 136189 135661 pilot_prime_136373 pilot_prime_136189 pilot_prime_135661) (by decide)
+def row3411 : Seed 100000 51411 :=
+  ofGood 100000 51411 ![100003, 101533, 102673] ![138977, 137957, 137197]
+    (primes3 100003 101533 102673 pilot_prime_100003 pilot_prime_101533 pilot_prime_102673) (primes3 138977 137957 137197 pilot_prime_138977 pilot_prime_137957 pilot_prime_137197) (by decide)
+def row3412 : Seed 100000 51412 :=
+  ofGood 100000 51412 ![102259, 102673, 106219] ![137477, 137201, 134837]
+    (primes3 102259 102673 106219 pilot_prime_102259 pilot_prime_102673 pilot_prime_106219) (primes3 137477 137201 134837 pilot_prime_137477 pilot_prime_137201 pilot_prime_134837) (by decide)
+def row3413 : Seed 100000 51413 :=
+  ofGood 100000 51413 ![100741, 101209, 103549] ![138493, 138181, 136621]
+    (primes3 100741 101209 103549 pilot_prime_100741 pilot_prime_101209 pilot_prime_103549) (primes3 138493 138181 136621 pilot_prime_138493 pilot_prime_138181 pilot_prime_136621) (by decide)
+def row3414 : Seed 100000 51414 :=
+  ofGood 100000 51414 ![100741, 102673, 106861] ![138497, 137209, 134417]
+    (primes3 100741 102673 106861 pilot_prime_100741 pilot_prime_102673 pilot_prime_106861) (primes3 138497 137209 134417 pilot_prime_138497 pilot_prime_137209 pilot_prime_134417) (by decide)
+def row3415 : Seed 100000 51415 :=
+  ofGood 100000 51415 ![103903, 105379, 107251] ![136393, 135409, 134161]
+    (primes3 103903 105379 107251 pilot_prime_103903 pilot_prime_105379 pilot_prime_107251) (primes3 136393 135409 134161 pilot_prime_136393 pilot_prime_135409 pilot_prime_134161) (by decide)
+def row3416 : Seed 100000 51416 :=
+  ofGood 100000 51416 ![103903, 120067, 120829] ![136397, 125621, 125113]
+    (primes3 103903 120067 120829 pilot_prime_103903 pilot_prime_120067 pilot_prime_120829) (primes3 136397 125621 125113 pilot_prime_136397 pilot_prime_125621 pilot_prime_125113) (by decide)
+def row3417 : Seed 100000 51417 :=
+  ofGood 100000 51417 ![101209, 104179, 106219] ![138197, 136217, 134857]
+    (primes3 101209 104179 106219 pilot_prime_101209 pilot_prime_104179 pilot_prime_106219) (primes3 138197 136217 134857 pilot_prime_138197 pilot_prime_136217 pilot_prime_134857) (by decide)
+def row3418 : Seed 100000 51418 :=
+  ofGood 100000 51418 ![110017, 110437, 113731] ![132329, 132049, 129853]
+    (primes3 110017 110437 113731 pilot_prime_110017 pilot_prime_110437 pilot_prime_113731) (primes3 132329 132049 129853 pilot_prime_132329 pilot_prime_132049 pilot_prime_129853) (by decide)
+def row3419 : Seed 100000 51419 :=
+  ofGood 100000 51419 ![100741, 104677, 104971] ![138517, 135893, 135697]
+    (primes3 100741 104677 104971 pilot_prime_100741 pilot_prime_104677 pilot_prime_104971) (primes3 138517 135893 135697 pilot_prime_138517 pilot_prime_135893 pilot_prime_135697) (by decide)
+def row3420 : Seed 100000 51420 :=
+  ofGood 100000 51420 ![101209, 101533, 103099] ![138209, 137993, 136949]
+    (primes3 101209 101533 103099 pilot_prime_101209 pilot_prime_101533 pilot_prime_103099) (primes3 138209 137993 136949 pilot_prime_138209 pilot_prime_137993 pilot_prime_136949) (by decide)
+def row3421 : Seed 100000 51421 :=
+  ofGood 100000 51421 ![103903, 105379, 105769] ![136417, 135433, 135173]
+    (primes3 103903 105379 105769 pilot_prime_103903 pilot_prime_105379 pilot_prime_105769) (primes3 136417 135433 135173 pilot_prime_136417 pilot_prime_135433 pilot_prime_135173) (by decide)
+def row3422 : Seed 100000 51422 :=
+  ofGood 100000 51422 ![100003, 103549, 103903] ![139021, 136657, 136421]
+    (primes3 100003 103549 103903 pilot_prime_100003 pilot_prime_103549 pilot_prime_103903) (primes3 139021 136657 136421 pilot_prime_139021 pilot_prime_136657 pilot_prime_136421) (by decide)
+def row3423 : Seed 100000 51423 :=
+  ofGood 100000 51423 ![105769, 107761, 108877] ![135181, 133853, 133109]
+    (primes3 105769 107761 108877 pilot_prime_105769 pilot_prime_107761 pilot_prime_108877) (primes3 135181 133853 133109 pilot_prime_135181 pilot_prime_133853 pilot_prime_133109) (by decide)
+def row3424 : Seed 100000 51424 :=
+  ofGood 100000 51424 ![101977, 103903, 104677] ![137713, 136429, 135913]
+    (primes3 101977 103903 104677 pilot_prime_101977 pilot_prime_103903 pilot_prime_104677) (primes3 137713 136429 135913 pilot_prime_137713 pilot_prime_136429 pilot_prime_135913) (by decide)
+def row3425 : Seed 100000 51425 :=
+  ofGood 100000 51425 ![100003, 100363, 104971] ![139033, 138793, 135721]
+    (primes3 100003 100363 104971 pilot_prime_100003 pilot_prime_100363 pilot_prime_104971) (primes3 139033 138793 135721 pilot_prime_139033 pilot_prime_138793 pilot_prime_135721) (by decide)
+def row3426 : Seed 100000 51426 :=
+  ofGood 100000 51426 ![100363, 103099, 105769] ![138797, 136973, 135193]
+    (primes3 100363 103099 105769 pilot_prime_100363 pilot_prime_103099 pilot_prime_105769) (primes3 138797 136973 135193 pilot_prime_138797 pilot_prime_136973 pilot_prime_135193) (by decide)
+def row3427 : Seed 100000 51427 :=
+  ofGood 100000 51427 ![102259, 105769, 109279] ![137537, 135197, 132857]
+    (primes3 102259 105769 109279 pilot_prime_102259 pilot_prime_105769 pilot_prime_109279) (primes3 137537 135197 132857 pilot_prime_137537 pilot_prime_135197 pilot_prime_132857) (by decide)
+def row3428 : Seed 100000 51428 :=
+  ofGood 100000 51428 ![101209, 104179, 104677] ![138241, 136261, 135929]
+    (primes3 101209 104179 104677 pilot_prime_101209 pilot_prime_104179 pilot_prime_104677) (primes3 138241 136261 135929 pilot_prime_138241 pilot_prime_136261 pilot_prime_135929) (by decide)
+def row3429 : Seed 100000 51429 :=
+  ofGood 100000 51429 ![107761, 108127, 110821] ![133877, 133633, 131837]
+    (primes3 107761 108127 110821 pilot_prime_107761 pilot_prime_108127 pilot_prime_110821) (primes3 133877 133633 131837 pilot_prime_133877 pilot_prime_133633 pilot_prime_131837) (by decide)
+def row3430 : Seed 100000 51430 :=
+  ofGood 100000 51430 ![101977, 102673, 103903] ![137737, 137273, 136453]
+    (primes3 101977 102673 103903 pilot_prime_101977 pilot_prime_102673 pilot_prime_103903) (primes3 137737 137273 136453 pilot_prime_137737 pilot_prime_137273 pilot_prime_136453) (by decide)
+def row3431 : Seed 100000 51431 :=
+  ofGood 100000 51431 ![103099, 103549, 104179] ![136993, 136693, 136273]
+    (primes3 103099 103549 104179 pilot_prime_103099 pilot_prime_103549 pilot_prime_104179) (primes3 136993 136693 136273 pilot_prime_136993 pilot_prime_136693 pilot_prime_136273) (by decide)
+def row3432 : Seed 100000 51432 :=
+  ofGood 100000 51432 ![100363, 100741, 101533] ![138821, 138569, 138041]
+    (primes3 100363 100741 101533 pilot_prime_100363 pilot_prime_100741 pilot_prime_101533) (primes3 138821 138569 138041 pilot_prime_138821 pilot_prime_138569 pilot_prime_138041) (by decide)
+def row3433 : Seed 100000 51433 :=
+  ofGood 100000 51433 ![105769, 106219, 108127] ![135221, 134921, 133649]
+    (primes3 105769 106219 108127 pilot_prime_105769 pilot_prime_106219 pilot_prime_108127) (primes3 135221 134921 133649 pilot_prime_135221 pilot_prime_134921 pilot_prime_133649) (by decide)
+def row3434 : Seed 100000 51434 :=
+  ofGood 100000 51434 ![100363, 100741, 104971] ![138829, 138577, 135757]
+    (primes3 100363 100741 104971 pilot_prime_100363 pilot_prime_100741 pilot_prime_104971) (primes3 138829 138577 135757 pilot_prime_138829 pilot_prime_138577 pilot_prime_135757) (by decide)
+def row3435 : Seed 100000 51435 :=
+  ofGood 100000 51435 ![100741, 101533, 103549] ![138581, 138053, 136709]
+    (primes3 100741 101533 103549 pilot_prime_100741 pilot_prime_101533 pilot_prime_103549) (primes3 138581 138053 136709 pilot_prime_138581 pilot_prime_138053 pilot_prime_136709) (by decide)
+def row3436 : Seed 100000 51436 :=
+  ofGood 100000 51436 ![102259, 109279, 113227] ![137573, 132893, 130261]
+    (primes3 102259 109279 113227 pilot_prime_102259 pilot_prime_109279 pilot_prime_113227) (primes3 137573 132893 130261 pilot_prime_137573 pilot_prime_132893 pilot_prime_130261) (by decide)
+def row3437 : Seed 100000 51437 :=
+  ofGood 100000 51437 ![100363, 103903, 105379] ![138841, 136481, 135497]
+    (primes3 100363 103903 105379 pilot_prime_100363 pilot_prime_103903 pilot_prime_105379) (primes3 138841 136481 135497 pilot_prime_138841 pilot_prime_136481 pilot_prime_135497) (by decide)
+def row3438 : Seed 100000 51438 :=
+  ofGood 100000 51438 ![105769, 106861, 108127] ![135241, 134513, 133669]
+    (primes3 105769 106861 108127 pilot_prime_105769 pilot_prime_106861 pilot_prime_108127) (primes3 135241 134513 133669 pilot_prime_135241 pilot_prime_134513 pilot_prime_133669) (by decide)
+def row3439 : Seed 100000 51439 :=
+  ofGood 100000 51439 ![107251, 108127, 111697] ![134257, 133673, 131293]
+    (primes3 107251 108127 111697 pilot_prime_107251 pilot_prime_108127 pilot_prime_111697) (primes3 134257 133673 131293 pilot_prime_134257 pilot_prime_133673 pilot_prime_131293) (by decide)
+def row3440 : Seed 100000 51440 :=
+  ofGood 100000 51440 ![101209, 101977, 103099] ![138289, 137777, 137029]
+    (primes3 101209 101977 103099 pilot_prime_101209 pilot_prime_101977 pilot_prime_103099) (primes3 138289 137777 137029 pilot_prime_138289 pilot_prime_137777 pilot_prime_137029) (by decide)
+def row3441 : Seed 100000 51441 :=
+  ofGood 100000 51441 ![101533, 102259, 103549] ![138077, 137593, 136733]
+    (primes3 101533 102259 103549 pilot_prime_101533 pilot_prime_102259 pilot_prime_103549) (primes3 138077 137593 136733 pilot_prime_138077 pilot_prime_137593 pilot_prime_136733) (by decide)
+def row3442 : Seed 100000 51442 :=
+  ofGood 100000 51442 ![102259, 102673, 103903] ![137597, 137321, 136501]
+    (primes3 102259 102673 103903 pilot_prime_102259 pilot_prime_102673 pilot_prime_103903) (primes3 137597 137321 136501 pilot_prime_137597 pilot_prime_137321 pilot_prime_136501) (by decide)
+def row3443 : Seed 100000 51443 :=
+  ofGood 100000 51443 ![106531, 109609, 110821] ![134753, 132701, 131893]
+    (primes3 106531 109609 110821 pilot_prime_106531 pilot_prime_109609 pilot_prime_110821) (primes3 134753 132701 131893 pilot_prime_134753 pilot_prime_132701 pilot_prime_131893) (by decide)
+def row3444 : Seed 100000 51444 :=
+  ofGood 100000 51444 ![100003, 100363, 100741] ![139109, 138869, 138617]
+    (primes3 100003 100363 100741 pilot_prime_100003 pilot_prime_100363 pilot_prime_100741) (primes3 139109 138869 138617 pilot_prime_139109 pilot_prime_138869 pilot_prime_138617) (by decide)
+def row3445 : Seed 100000 51445 :=
+  ofGood 100000 51445 ![108127, 109279, 109609] ![133697, 132929, 132709]
+    (primes3 108127 109279 109609 pilot_prime_108127 pilot_prime_109279 pilot_prime_109609) (primes3 133697 132929 132709 pilot_prime_133697 pilot_prime_132929 pilot_prime_132709) (by decide)
+def row3446 : Seed 100000 51446 :=
+  ofGood 100000 51446 ![103549, 104179, 105379] ![136753, 136333, 135533]
+    (primes3 103549 104179 105379 pilot_prime_103549 pilot_prime_104179 pilot_prime_105379) (primes3 136753 136333 135533 pilot_prime_136753 pilot_prime_136333 pilot_prime_135533) (by decide)
+def row3447 : Seed 100000 51447 :=
+  ofGood 100000 51447 ![100003, 100741, 101533] ![139121, 138629, 138101]
+    (primes3 100003 100741 101533 pilot_prime_100003 pilot_prime_100741 pilot_prime_101533) (primes3 139121 138629 138101 pilot_prime_139121 pilot_prime_138629 pilot_prime_138101) (by decide)
+def row3448 : Seed 100000 51448 :=
+  ofGood 100000 51448 ![105769, 107251, 108127] ![135281, 134293, 133709]
+    (primes3 105769 107251 108127 pilot_prime_105769 pilot_prime_107251 pilot_prime_108127) (primes3 135281 134293 133709 pilot_prime_135281 pilot_prime_134293 pilot_prime_133709) (by decide)
+def row3449 : Seed 100000 51449 :=
+  ofGood 100000 51449 ![100363, 100741, 104677] ![138889, 138637, 136013]
+    (primes3 100363 100741 104677 pilot_prime_100363 pilot_prime_100741 pilot_prime_104677) (primes3 138889 138637 136013 pilot_prime_138889 pilot_prime_138637 pilot_prime_136013) (by decide)
+def row3450 : Seed 100000 51450 :=
+  ofGood 100000 51450 ![100003, 100363, 100741] ![139133, 138893, 138641]
+    (primes3 100003 100363 100741 pilot_prime_100003 pilot_prime_100363 pilot_prime_100741) (primes3 139133 138893 138641 pilot_prime_139133 pilot_prime_138893 pilot_prime_138641) (by decide)
+def row3451 : Seed 100000 51451 :=
+  ofGood 100000 51451 ![102259, 103903, 109279] ![137633, 136537, 132953]
+    (primes3 102259 103903 109279 pilot_prime_102259 pilot_prime_103903 pilot_prime_109279) (primes3 137633 136537 132953 pilot_prime_137633 pilot_prime_136537 pilot_prime_132953) (by decide)
+def row3452 : Seed 100000 51452 :=
+  ofGood 100000 51452 ![101209, 103099, 103549] ![138337, 137077, 136777]
+    (primes3 101209 103099 103549 pilot_prime_101209 pilot_prime_103099 pilot_prime_103549) (primes3 138337 137077 136777 pilot_prime_138337 pilot_prime_137077 pilot_prime_136777) (by decide)
+def row3453 : Seed 100000 51453 :=
+  ofGood 100000 51453 ![104179, 105769, 108499] ![136361, 135301, 133481]
+    (primes3 104179 105769 108499 pilot_prime_104179 pilot_prime_105769 pilot_prime_108499) (primes3 136361 135301 133481 pilot_prime_136361 pilot_prime_135301 pilot_prime_133481) (by decide)
+def row3454 : Seed 100000 51454 :=
+  ofGood 100000 51454 ![102673, 104677, 108127] ![137369, 136033, 133733]
+    (primes3 102673 104677 108127 pilot_prime_102673 pilot_prime_104677 pilot_prime_108127) (primes3 137369 136033 133733 pilot_prime_137369 pilot_prime_136033 pilot_prime_133733) (by decide)
+def row3455 : Seed 100000 51455 :=
+  ofGood 100000 51455 ![100741, 101209, 103099] ![138661, 138349, 137089]
+    (primes3 100741 101209 103099 pilot_prime_100741 pilot_prime_101209 pilot_prime_103099) (primes3 138661 138349 137089 pilot_prime_138661 pilot_prime_138349 pilot_prime_137089) (by decide)
+def rows : List (Σ R : Nat, Seed 100000 R) := [
+⟨51328,row3328⟩,
+⟨51329,row3329⟩,
+⟨51330,row3330⟩,
+⟨51331,row3331⟩,
+⟨51332,row3332⟩,
+⟨51333,row3333⟩,
+⟨51334,row3334⟩,
+⟨51335,row3335⟩,
+⟨51336,row3336⟩,
+⟨51337,row3337⟩,
+⟨51338,row3338⟩,
+⟨51339,row3339⟩,
+⟨51340,row3340⟩,
+⟨51341,row3341⟩,
+⟨51342,row3342⟩,
+⟨51343,row3343⟩,
+⟨51344,row3344⟩,
+⟨51345,row3345⟩,
+⟨51346,row3346⟩,
+⟨51347,row3347⟩,
+⟨51348,row3348⟩,
+⟨51349,row3349⟩,
+⟨51350,row3350⟩,
+⟨51351,row3351⟩,
+⟨51352,row3352⟩,
+⟨51353,row3353⟩,
+⟨51354,row3354⟩,
+⟨51355,row3355⟩,
+⟨51356,row3356⟩,
+⟨51357,row3357⟩,
+⟨51358,row3358⟩,
+⟨51359,row3359⟩,
+⟨51360,row3360⟩,
+⟨51361,row3361⟩,
+⟨51362,row3362⟩,
+⟨51363,row3363⟩,
+⟨51364,row3364⟩,
+⟨51365,row3365⟩,
+⟨51366,row3366⟩,
+⟨51367,row3367⟩,
+⟨51368,row3368⟩,
+⟨51369,row3369⟩,
+⟨51370,row3370⟩,
+⟨51371,row3371⟩,
+⟨51372,row3372⟩,
+⟨51373,row3373⟩,
+⟨51374,row3374⟩,
+⟨51375,row3375⟩,
+⟨51376,row3376⟩,
+⟨51377,row3377⟩,
+⟨51378,row3378⟩,
+⟨51379,row3379⟩,
+⟨51380,row3380⟩,
+⟨51381,row3381⟩,
+⟨51382,row3382⟩,
+⟨51383,row3383⟩,
+⟨51384,row3384⟩,
+⟨51385,row3385⟩,
+⟨51386,row3386⟩,
+⟨51387,row3387⟩,
+⟨51388,row3388⟩,
+⟨51389,row3389⟩,
+⟨51390,row3390⟩,
+⟨51391,row3391⟩,
+⟨51392,row3392⟩,
+⟨51393,row3393⟩,
+⟨51394,row3394⟩,
+⟨51395,row3395⟩,
+⟨51396,row3396⟩,
+⟨51397,row3397⟩,
+⟨51398,row3398⟩,
+⟨51399,row3399⟩,
+⟨51400,row3400⟩,
+⟨51401,row3401⟩,
+⟨51402,row3402⟩,
+⟨51403,row3403⟩,
+⟨51404,row3404⟩,
+⟨51405,row3405⟩,
+⟨51406,row3406⟩,
+⟨51407,row3407⟩,
+⟨51408,row3408⟩,
+⟨51409,row3409⟩,
+⟨51410,row3410⟩,
+⟨51411,row3411⟩,
+⟨51412,row3412⟩,
+⟨51413,row3413⟩,
+⟨51414,row3414⟩,
+⟨51415,row3415⟩,
+⟨51416,row3416⟩,
+⟨51417,row3417⟩,
+⟨51418,row3418⟩,
+⟨51419,row3419⟩,
+⟨51420,row3420⟩,
+⟨51421,row3421⟩,
+⟨51422,row3422⟩,
+⟨51423,row3423⟩,
+⟨51424,row3424⟩,
+⟨51425,row3425⟩,
+⟨51426,row3426⟩,
+⟨51427,row3427⟩,
+⟨51428,row3428⟩,
+⟨51429,row3429⟩,
+⟨51430,row3430⟩,
+⟨51431,row3431⟩,
+⟨51432,row3432⟩,
+⟨51433,row3433⟩,
+⟨51434,row3434⟩,
+⟨51435,row3435⟩,
+⟨51436,row3436⟩,
+⟨51437,row3437⟩,
+⟨51438,row3438⟩,
+⟨51439,row3439⟩,
+⟨51440,row3440⟩,
+⟨51441,row3441⟩,
+⟨51442,row3442⟩,
+⟨51443,row3443⟩,
+⟨51444,row3444⟩,
+⟨51445,row3445⟩,
+⟨51446,row3446⟩,
+⟨51447,row3447⟩,
+⟨51448,row3448⟩,
+⟨51449,row3449⟩,
+⟨51450,row3450⟩,
+⟨51451,row3451⟩,
+⟨51452,row3452⟩,
+⟨51453,row3453⟩,
+⟨51454,row3454⟩,
+⟨51455,row3455⟩]
+theorem covered : ∀ R, 51328 ≤ R → R < 51328+128 → Nonempty (Seed 100000 R) :=
+  certified_seed_range rows (by decide)
+#print axioms covered
+end Kourovka1599.R4Seeds.Seed026

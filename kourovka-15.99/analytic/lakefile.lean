@@ -1,0 +1,12 @@
+import Lake
+open Lake DSL
+
+package G44Audit where
+
+
+require mathlib from git
+  "https://github.com/leanprover-community/mathlib4" @ "56a005855ea17e0b0958f73ec801ae140b0a1679"
+
+@[default_target]
+lean_lib G44Roots where
+  roots := #[`A18APBase, `A18Continuous, `A18Exact, `A18Final, `A18Fourier, `A18Kernel, `A18Major, `A18Mellin, `A18Phase, `A18Powers, `A18Projection, `A18Verify, `AP, `ActualMinorL2, `ActualMinorL2Join, `Allowance, `Application, `Audit, `BadPowerMass, `BadProgressionGrid, `BadRowComplete, `BadTotalMass, `Base, `Budget, `Combine, `Correction, `Decay, `Dilation, `Envelope, `ErrorBound, `Errors, `EtaBoxExact, `Exponential, `Final, `Finite, `FiniteG40, `FiniteMinorEndpoints, `FiniteMinorRatioJoin, `G34OrdinaryPrimitiveGauss, `Gaussian, `GaussianGrid, `GridSampling, `Growth, `InfiniteAdditive, `InfiniteCap, `InfiniteCumulative, `InfiniteDensity, `InfiniteEnvelopeIntegral, `InfiniteEnvelopePoint, `InfiniteEps, `InfiniteFloor, `InfiniteLayerJoin, `InfiniteLevel, `InfiniteMeasure, `InfiniteMellin, `InfiniteMinorJoin, `InfiniteMinorMass, `InfiniteMoments, `InfiniteNumericSeam, `InfiniteOmission, `InfiniteOmitNumeric, `InfinitePointwise, `InfiniteProjection, `InfiniteRow, `InfiniteSieveConstants, `InfiniteSieveJoin, `InfiniteUniform, `Interface, `Kernel, `Line, `Local, `MainScale, `MajorMainGlue, `MajorNumericGlue, `MajorRawBounds, `MajorRawHelpers, `Mass, `MellinGrid, `MinorCapCalculus, `MinorCapJoin, `MinorCauchy, `MinorDecayUniform, `MinorEnvelopeCalculus, `MinorEnvelopeDecay, `MinorNUniformity, `MinorOutsideJoin, `MinorRatio, `MinorThreeJoin, `Norm, `Onset, `Parseval, `Point, `Polynomial, `Powers, `PrimePowerDyadic, `PrimePowerMellin, `Primitive, `Project, `R12AllMinor, `R12AnalyticComplete, `R12FinalJoin, `R12FiniteComplete, `Ratio, `Reduction, `Rescale, `Scale, `Schar, `Series, `Shape, `Shift, `Sparse, `SumTailGeneric, `Support, `Tail, `Tool1Actual, `Tool1Cap, `Tool1Geometry, `Tool1Join, `Tool1Mellin, `Tool1RawHelpers, `Tool1RawUniform, `Tool1Slack, `Tool1Slices, `Tool2ApproxExact, `Tool2BinGeometry, `Tool2BinIntegrate, `Tool2FiniteBin, `Tool2FiniteJoin, `Tool2FinitePointLink, `Tool2GaussianMass, `Tool2Geometry, `Tool2MellinSum, `Tool2MellinSwap, `Tool2PointMonotone, `Tool2Pointwise, `Tool2RangeJoin, `Tool2Trivial, `Transfer, `Twist, `Verify, `Vertical, `Weighted, `Windows, `Zeros, `Kourovka, `A18Pinned, `JProof, `A22Packed, `G31, `G39, `G40, `G42]

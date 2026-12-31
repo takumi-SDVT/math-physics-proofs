@@ -1,0 +1,54 @@
+R7 executable regeneration:
+ g++ -O3 -std=c++17 r7_sparse_ladder.cpp -o r7
+ ./r7 20000000000 ladder.tsv
+ sha256sum ladder.tsv
+ Expected exact file size 9547014 bytes, lines 710091, SHA256 1fcf0081ff3ccb01d6ce7cfb0bccd2ce04b1a394eda1fac019cb7995700c9e7b.
+Code in same directory, optional final empty line used in local source as reported by sha256. Pilot command ./r7 200000000 pilot.tsv. No /usr/bin/time in cloud; used shell time; compile warning misleading indentation only, successful compile. First attempt did not execute due missing time command. No change to model permissions.
+
+Pilot:
+pair_counts 17780 17847 min 1629 at 480008 max 4689
+class 0 first 1500241 last 199836193 gap 225600 nodes 881 L 16182399 H 1141366127
+class 1 first 1500007 last 199839271 gap 225600 nodes 881 L 16181073 H 1141383569
+class 2 first 1500061 last 199834573 gap 225600 nodes 881 L 16181379 H 1141356947
+class 3 first 1500019 last 199836211 gap 225600 nodes 881 L 16181141 H 1141366229
+class 4 first 1500073 last 199837849 gap 225600 nodes 881 L 16181447 H 1141375511
+class 5 first 1500127 last 199832527 gap 225600 nodes 881 L 16181753 H 1141345353
+class 6 first 1500133 last 199824661 gap 225600 nodes 881 L 16181787 H 1141300779
+class 7 first 1500043 last 199834939 gap 225600 nodes 881 L 16181277 H 1141359021
+coverage 16182384 1141300785 nodes 7048
+
+real	0m0.050s
+user	0m0.047s
+sys	0m0.003s
+cdcb01e1b82803d3abfa3db54cff39d777dbd7c518ca3b9f3b3ed0a943b1d9d0  pilot.tsv
+
+Full:
+pair_counts 17780 17847 min 1629 at 480008 max 4689
+class 0 first 1500241 last 19999930033 gap 225600 nodes 88762 L 16182399 H 113341897887
+class 1 first 1500007 last 19999786999 gap 225600 nodes 88761 L 16181073 H 113341087361
+class 2 first 1500061 last 19999978333 gap 225600 nodes 88762 L 16181379 H 113342171587
+class 3 first 1500019 last 19999952227 gap 225600 nodes 88761 L 16181141 H 113342023653
+class 4 first 1500073 last 19999791529 gap 225600 nodes 88761 L 16181447 H 113341113031
+class 5 first 1500127 last 19999834783 gap 225600 nodes 88761 L 16181753 H 113341358137
+class 6 first 1500133 last 19999774693 gap 225600 nodes 88761 L 16181787 H 113341017627
+class 7 first 1500043 last 19999987243 gap 225600 nodes 88762 L 16181277 H 113342222077
+coverage 16182384 113341017633 nodes 710091
+
+real	0m1.571s
+user	0m1.511s
+sys	0m0.059s
+exit=0
+ 710091 9547014 ladder.tsv
+1fcf0081ff3ccb01d6ce7cfb0bccd2ce04b1a394eda1fac019cb7995700c9e7b  ladder.tsv
+368161305729f2e1d0d87d246240697f0162b528c953222d0933141897e49c5e  r7-full.log
+
+Independent integer endpoint (not separate model) and sample checks:
+2cd1ac79f3753560c2463f53552e9fbb17c49de5e26e4ff99aa9489c7cd7b9bc  r7_sparse_ladder.cpp
+0	1500241
+0	1725697
+0	1951249
+7	19999536331
+7	19999761883
+7	19999987243
+integer endpoint check 16182384 113341017633 710091 gap status PASS
+

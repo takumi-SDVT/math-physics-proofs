@@ -1,0 +1,688 @@
+{
+  "source_sha256": "c6b516383237f86921edfafb846633892d352334317356c4df7e4fc8c5424345",
+  "width": 512,
+  "prime_width": 1024,
+  "full_rows": 80001,
+  "generated_rows": 80001,
+  "full_shards": 157,
+  "generated_shards": 157,
+  "primes": 10748,
+  "files": {
+    "Kourovka/R7SeedShards/Primes000.lean": {
+      "bytes": 157833,
+      "sha256": "02c741bd64ae90890559d1ded173a13f3a6df6d1bf91cd1feb7efe5706ba01a8"
+    },
+    "Kourovka/R7SeedShards/Primes001.lean": {
+      "bytes": 157960,
+      "sha256": "ac8f31cdd1e163ec455a17fe7a2e41f1a9157bed751eb2eeee99d4c476ea2a2a"
+    },
+    "Kourovka/R7SeedShards/Primes002.lean": {
+      "bytes": 159207,
+      "sha256": "ef310b5c79fe5d5390da44dba37cbf06299fcbd086b7ad097e6707a8edc0a02d"
+    },
+    "Kourovka/R7SeedShards/Primes003.lean": {
+      "bytes": 158630,
+      "sha256": "fd87afedb50cc472711136e2a2ab50a0132f3834cd196886df7532723f61e247"
+    },
+    "Kourovka/R7SeedShards/Primes004.lean": {
+      "bytes": 159260,
+      "sha256": "07e2066e8bd930645dfb870d212a763b953b4c684389244393ce6bd9d08b1140"
+    },
+    "Kourovka/R7SeedShards/Primes005.lean": {
+      "bytes": 160295,
+      "sha256": "5b45b2d0aad1cebb70705f8ff82ad4397cb68d83b54cc723e9322c2031057211"
+    },
+    "Kourovka/R7SeedShards/Primes006.lean": {
+      "bytes": 159282,
+      "sha256": "0e5c351629070726e71fc3fe67c37ee98906c11f28c4dd7eb9491ca33dccab55"
+    },
+    "Kourovka/R7SeedShards/Primes007.lean": {
+      "bytes": 158898,
+      "sha256": "64d1e234f400fa752069e990866242cf55734b4a5699f5555c1c7ea4c744917f"
+    },
+    "Kourovka/R7SeedShards/Primes008.lean": {
+      "bytes": 159791,
+      "sha256": "784b3650fb8bdb1169aa1a64f59d1784476522f06345de16f147f9d087d21351"
+    },
+    "Kourovka/R7SeedShards/Primes009.lean": {
+      "bytes": 160159,
+      "sha256": "a392f73706b91e2f7ed939d4793f21c9767d9f80ebde29b7b56211a382d24ca6"
+    },
+    "Kourovka/R7SeedShards/Primes010.lean": {
+      "bytes": 79498,
+      "sha256": "99af2e6e8df8324644a82fd5841a2cc42726a88eff7b146aa6579eb9cfb8892d"
+    },
+    "Kourovka/R7SeedShards/Seed000.lean": {
+      "bytes": 228863,
+      "sha256": "5da658771c9f35494323e446ae2f40ddf33df81a2d09bc2172f33c47a5b349d5"
+    },
+    "Kourovka/R7SeedShards/Seed001.lean": {
+      "bytes": 228863,
+      "sha256": "0bcb2e0b75a262215603eb83ae59be8495e586ad11725382ad983a11f38e6d58"
+    },
+    "Kourovka/R7SeedShards/Seed002.lean": {
+      "bytes": 228863,
+      "sha256": "40dc825c8cab7d8d4fcff8453ce7cc73e912429e07756df74697545be9582645"
+    },
+    "Kourovka/R7SeedShards/Seed003.lean": {
+      "bytes": 228863,
+      "sha256": "afcd049e444a4bc426c4f164d85f16aabaaed1390ca7c434f0a135831085fef8"
+    },
+    "Kourovka/R7SeedShards/Seed004.lean": {
+      "bytes": 228863,
+      "sha256": "03ceb878a60f3c4621fba2ed7a5e866c460c8185b1e2f23b095fea3beeaeebc9"
+    },
+    "Kourovka/R7SeedShards/Seed005.lean": {
+      "bytes": 228863,
+      "sha256": "c200f03360051211a3b9453aadaf2f235b30ae525999890841b143589bf57d1e"
+    },
+    "Kourovka/R7SeedShards/Seed006.lean": {
+      "bytes": 228863,
+      "sha256": "6b3c84cf58ef442f9fcb3a603737f22add1abc1562470a757ed2278929c7111b"
+    },
+    "Kourovka/R7SeedShards/Seed007.lean": {
+      "bytes": 228863,
+      "sha256": "f38f02cf1d27346ae5d105aa01b6bb5ad636c80584359151920efe4a325e24ce"
+    },
+    "Kourovka/R7SeedShards/Seed008.lean": {
+      "bytes": 228863,
+      "sha256": "58b01ef01e169ff6c7b0fe3d4a7c437e10bd8a04c36d970328e80420109da8fd"
+    },
+    "Kourovka/R7SeedShards/Seed009.lean": {
+      "bytes": 228863,
+      "sha256": "021d87a2583459559cd6a181c11ce4333a1a6bce15875516c29ca9e609a9bf24"
+    },
+    "Kourovka/R7SeedShards/Seed010.lean": {
+      "bytes": 228863,
+      "sha256": "57e57eb865d95003abd452cf85064e53763b570276869f9825aab8e9fddea218"
+    },
+    "Kourovka/R7SeedShards/Seed011.lean": {
+      "bytes": 228863,
+      "sha256": "079bc445783a46e714250476239070b3e207100444579ef88deb4f464a1a5532"
+    },
+    "Kourovka/R7SeedShards/Seed012.lean": {
+      "bytes": 228863,
+      "sha256": "378db1bcf13e54e70d10b990bf14f105b775ab7078316cff372a00f2317f67aa"
+    },
+    "Kourovka/R7SeedShards/Seed013.lean": {
+      "bytes": 228863,
+      "sha256": "9211444dfadab72c5c46dffef67bef8921d7818810e516b879f36ec3ac77f609"
+    },
+    "Kourovka/R7SeedShards/Seed014.lean": {
+      "bytes": 228902,
+      "sha256": "0cec914c25735a7a4c8f2c97673080995e5394665165198ad165fdfad0f7b59e"
+    },
+    "Kourovka/R7SeedShards/Seed015.lean": {
+      "bytes": 228902,
+      "sha256": "f5981c721a0a18ed955ef5ff670564b0c345ed05537d1284f2d0ad2fd461d92d"
+    },
+    "Kourovka/R7SeedShards/Seed016.lean": {
+      "bytes": 228902,
+      "sha256": "70591d251f0624d528946220dca2198c8b09aac3e4da8a36f4683ec352a40d50"
+    },
+    "Kourovka/R7SeedShards/Seed017.lean": {
+      "bytes": 228902,
+      "sha256": "8fcd6c872839d42afc2a711b9c16a0fc882c32c7168a5abb683858f14bcc2e87"
+    },
+    "Kourovka/R7SeedShards/Seed018.lean": {
+      "bytes": 228902,
+      "sha256": "7674f6a14d0b99cc84f8410c77d8d2276b1c8f03525a3f61061892d067128eee"
+    },
+    "Kourovka/R7SeedShards/Seed019.lean": {
+      "bytes": 228902,
+      "sha256": "1c3e3f5569147c28cb55f66d3e112e92e133eff88cbbed5320129e532afd340b"
+    },
+    "Kourovka/R7SeedShards/Seed020.lean": {
+      "bytes": 228902,
+      "sha256": "54820378e98cb10b43693b8d8fd2fa40648497b7bb6a8171d22f0c7c26022a3e"
+    },
+    "Kourovka/R7SeedShards/Seed021.lean": {
+      "bytes": 228902,
+      "sha256": "04121c1950bcd313f4f374f0408fd5442b16e67747979714604865d15f8cd850"
+    },
+    "Kourovka/R7SeedShards/Seed022.lean": {
+      "bytes": 228902,
+      "sha256": "7c3faeeeabffcfd301076559b11a1f53cfdf4e368735858c393f7ba35fdeac15"
+    },
+    "Kourovka/R7SeedShards/Seed023.lean": {
+      "bytes": 228902,
+      "sha256": "b6d66e0b0cfc10c78a1ca1c1f8107820f146c95db77a144ab886662af77ab006"
+    },
+    "Kourovka/R7SeedShards/Seed024.lean": {
+      "bytes": 228902,
+      "sha256": "ea63a284287055258163e25753822863a1347311c1916dd7b24f4f514953cfb7"
+    },
+    "Kourovka/R7SeedShards/Seed025.lean": {
+      "bytes": 228902,
+      "sha256": "2f64abb26e3539047c2c628e111d53fd52875f87db182260b50b2d66fd282711"
+    },
+    "Kourovka/R7SeedShards/Seed026.lean": {
+      "bytes": 228902,
+      "sha256": "093ef41a4dead414be8bed84d3649cfe467b7d43e95ca1cb1ff18475340fd3de"
+    },
+    "Kourovka/R7SeedShards/Seed027.lean": {
+      "bytes": 228902,
+      "sha256": "63b5555e297e8dfeab70fc9e2d37e9e207aee90045458c6b7be7d4d8bfbc2006"
+    },
+    "Kourovka/R7SeedShards/Seed028.lean": {
+      "bytes": 228941,
+      "sha256": "4fe15684d5235a1ce5044a4fb12550864dd699f99844d9c0526f207e9396c796"
+    },
+    "Kourovka/R7SeedShards/Seed029.lean": {
+      "bytes": 228941,
+      "sha256": "7a596eb701a4abd654c8e1bc6d3a1ded279bc1fd7fd8f62f68fa19946d34fb90"
+    },
+    "Kourovka/R7SeedShards/Seed030.lean": {
+      "bytes": 228941,
+      "sha256": "761b8f4e41353f4ffc0108dfafab982481e6968d3fb4fdf956615fa97e049f4b"
+    },
+    "Kourovka/R7SeedShards/Seed031.lean": {
+      "bytes": 228941,
+      "sha256": "fb60f2ffb5e462bb4569eb2303af15d9e096b26d9113eb05ac4cc186ae589798"
+    },
+    "Kourovka/R7SeedShards/Seed032.lean": {
+      "bytes": 228941,
+      "sha256": "70e24aac30dc851438f4c36c47ce2f74e312d69f5b4f1af378075f9c89186718"
+    },
+    "Kourovka/R7SeedShards/Seed033.lean": {
+      "bytes": 228941,
+      "sha256": "6098997637c25340b49dfd5da65c5172de7791f67b7dba8f0ac936444af45029"
+    },
+    "Kourovka/R7SeedShards/Seed034.lean": {
+      "bytes": 228941,
+      "sha256": "b46305cc4b4a87a9c63e6bee9358fe94049654cf70d257a91e0d973847def572"
+    },
+    "Kourovka/R7SeedShards/Seed035.lean": {
+      "bytes": 228941,
+      "sha256": "13f88b91519d0e7a8bb9e3f79ec5d97f0175271c28ab8dceb0955cb8d5a3229f"
+    },
+    "Kourovka/R7SeedShards/Seed036.lean": {
+      "bytes": 228941,
+      "sha256": "ce240576ddd8b8056a2d7b4cb89ba0a3f7c8060c4aad3e36286258ca443d33fd"
+    },
+    "Kourovka/R7SeedShards/Seed037.lean": {
+      "bytes": 228941,
+      "sha256": "2bab047f52524832900cf3015db9fe7a368779791693bc8662d907fc88fd00a0"
+    },
+    "Kourovka/R7SeedShards/Seed038.lean": {
+      "bytes": 228941,
+      "sha256": "00728d0fc0fe073aa782b79b4cbb066e0a6d70236a9308fe86748e58faffdfe7"
+    },
+    "Kourovka/R7SeedShards/Seed039.lean": {
+      "bytes": 228941,
+      "sha256": "63d6013263901a42e9116daafe899c15f64cdc4d572a94deea66d78afc3a9b6b"
+    },
+    "Kourovka/R7SeedShards/Seed040.lean": {
+      "bytes": 228941,
+      "sha256": "00f4857ebbba8e9eea3f4ebc8407eb42671aab31d511fbebdd99a99e4da9d3d3"
+    },
+    "Kourovka/R7SeedShards/Seed041.lean": {
+      "bytes": 228941,
+      "sha256": "d20c1e2248b4cd9839bc745eedf33bbd757b31c94a14814b1fe588c98be2bd11"
+    },
+    "Kourovka/R7SeedShards/Seed042.lean": {
+      "bytes": 228980,
+      "sha256": "affa8e8176ab609f3b55efe76fe39d46eee7c986233c9015e2761daab6fe9aab"
+    },
+    "Kourovka/R7SeedShards/Seed043.lean": {
+      "bytes": 228980,
+      "sha256": "381a9668fb645d0262a04cc26eef13ac5d8c7c4ea49beabce5b00c1387a950de"
+    },
+    "Kourovka/R7SeedShards/Seed044.lean": {
+      "bytes": 228980,
+      "sha256": "8dd67955e3348d8aced83965f3908bef650b4e1f18d96920a1ea25fdc389f997"
+    },
+    "Kourovka/R7SeedShards/Seed045.lean": {
+      "bytes": 228941,
+      "sha256": "9895e3cf10b2ea19db57683bb50ae8c639ddba85795e8c7597ec46cdb15b8889"
+    },
+    "Kourovka/R7SeedShards/Seed046.lean": {
+      "bytes": 228980,
+      "sha256": "d7be0a6b2609eb3132cc3a08464815d13c549e34c2ef3cded1facaa3bd1297b8"
+    },
+    "Kourovka/R7SeedShards/Seed047.lean": {
+      "bytes": 228980,
+      "sha256": "ad759d900fbf2bb258842b26ef94cfc92d1a35eb8a8a201da13ac1ccee8f985c"
+    },
+    "Kourovka/R7SeedShards/Seed048.lean": {
+      "bytes": 228980,
+      "sha256": "5f05a947aaa46f0e5fb78fe6941bb1b3ef07246b742d3773b2c9f50438e35981"
+    },
+    "Kourovka/R7SeedShards/Seed049.lean": {
+      "bytes": 228980,
+      "sha256": "e71919e4e68d3711b88ebe64a5d784a01f024f0208d7fc289e497ce203eef058"
+    },
+    "Kourovka/R7SeedShards/Seed050.lean": {
+      "bytes": 228980,
+      "sha256": "32655714b54d994907991f576aa832edf15f45824039e98aa0bf811e4cdcaa52"
+    },
+    "Kourovka/R7SeedShards/Seed051.lean": {
+      "bytes": 228980,
+      "sha256": "11b249f9d8847a804740665e10d0934ec4269d067afe562b7bdc6b90fa58c8d7"
+    },
+    "Kourovka/R7SeedShards/Seed052.lean": {
+      "bytes": 228980,
+      "sha256": "12e94f88c24f7e0b6d444b633c86228f84bf6c13e81ac49ec2c7ca4145a63631"
+    },
+    "Kourovka/R7SeedShards/Seed053.lean": {
+      "bytes": 228980,
+      "sha256": "ac25c8c4384efbd52768b7c0e530baf44ba5f3221331fa71d64abfc4204a8362"
+    },
+    "Kourovka/R7SeedShards/Seed054.lean": {
+      "bytes": 228980,
+      "sha256": "b1581fe0f4e3cd18d8b7f0acdd4cafe327ec9689ad6a1cd5cef4e21b4b4f436b"
+    },
+    "Kourovka/R7SeedShards/Seed055.lean": {
+      "bytes": 228980,
+      "sha256": "bfaf2c7e16aedb0f23e53d47cbd994b5e0b76d1e6ad650038d92ef228dfcaa29"
+    },
+    "Kourovka/R7SeedShards/Seed056.lean": {
+      "bytes": 228980,
+      "sha256": "14a500456d61d9a125d920a88b7328aca5fecc03eb390329b376f30d3fb20fe0"
+    },
+    "Kourovka/R7SeedShards/Seed057.lean": {
+      "bytes": 228980,
+      "sha256": "a399b38aafa6a7d99ebf06989285d4079786880335c259013831136e96fd93cf"
+    },
+    "Kourovka/R7SeedShards/Seed058.lean": {
+      "bytes": 228980,
+      "sha256": "5ec0117af44b8e3341850bf41866868eb4200997f950d946824010e7a75a3782"
+    },
+    "Kourovka/R7SeedShards/Seed059.lean": {
+      "bytes": 228941,
+      "sha256": "85d9f3d44f1073c6a9f1d75a9074c35f1718043a0f48cb420ff7dc6e4bd8df2e"
+    },
+    "Kourovka/R7SeedShards/Seed060.lean": {
+      "bytes": 228941,
+      "sha256": "44f50bafd4e13ed50907c6b1f1dc40a5b01eb6476b4ebdaf4cc2b109ecfad772"
+    },
+    "Kourovka/R7SeedShards/Seed061.lean": {
+      "bytes": 228980,
+      "sha256": "d33c67b376359e5a908466e8367ad60de15bce98e439da90216f5b6e82a6a55b"
+    },
+    "Kourovka/R7SeedShards/Seed062.lean": {
+      "bytes": 228941,
+      "sha256": "08ac8b0ac1fdd27a65a50b459efb6ae8d476a7c3940131e10fe41efd7f2ce89e"
+    },
+    "Kourovka/R7SeedShards/Seed063.lean": {
+      "bytes": 228941,
+      "sha256": "7c8f9dc1a5688a2d5bce8b21d40eadd176b0c91af2bb3c8e7b8fe7b977e11f86"
+    },
+    "Kourovka/R7SeedShards/Seed064.lean": {
+      "bytes": 228980,
+      "sha256": "e599107979ba34d328e3f7bc5e8d8921ebb8cd83e33562e81a0c44f47fd94957"
+    },
+    "Kourovka/R7SeedShards/Seed065.lean": {
+      "bytes": 228980,
+      "sha256": "7b625abc3f6b343062a1f82e87e83b26d5fc8501a0d4aaf098833a0274ba08da"
+    },
+    "Kourovka/R7SeedShards/Seed066.lean": {
+      "bytes": 228941,
+      "sha256": "92582359c48a42a410d01b6c3196e130d9a9fc2ad59f2c4fd0a5c8e2a350728a"
+    },
+    "Kourovka/R7SeedShards/Seed067.lean": {
+      "bytes": 228980,
+      "sha256": "a47d1f5b9e12d99c1d558762e18c43a481017ea52e8ef77d868c8b75e3379a1f"
+    },
+    "Kourovka/R7SeedShards/Seed068.lean": {
+      "bytes": 228941,
+      "sha256": "2d15127ca08db3db510d3311dfa779b31742981c074b262a3cef20c0b0f69b69"
+    },
+    "Kourovka/R7SeedShards/Seed069.lean": {
+      "bytes": 228980,
+      "sha256": "6ce1054235f3c3b002f0c44c44f3d9e4e584a5235cf3b11215b4828ae026a52c"
+    },
+    "Kourovka/R7SeedShards/Seed070.lean": {
+      "bytes": 228980,
+      "sha256": "b2e898f7836d9703df139f668ad21d05c5333c9ffbf972107c2f0705cb50d4e2"
+    },
+    "Kourovka/R7SeedShards/Seed071.lean": {
+      "bytes": 228980,
+      "sha256": "b45c6b6b3afe9789cff33774628a0f76de4135d26d1f209cf9613aa61d83cf1b"
+    },
+    "Kourovka/R7SeedShards/Seed072.lean": {
+      "bytes": 228941,
+      "sha256": "27e952cf9ef56c1d4251cb6f4fb4270afecc4de0e294cedceb50bde2894dd688"
+    },
+    "Kourovka/R7SeedShards/Seed073.lean": {
+      "bytes": 228941,
+      "sha256": "11f37d9256aa3ab8a6b8be8543b5090de150165816d3dd7dcfeae4e7771919a1"
+    },
+    "Kourovka/R7SeedShards/Seed074.lean": {
+      "bytes": 228980,
+      "sha256": "f4c58aa005adfb0898d222caa39a305a5be39219158a7e1dbc3f53b4428bd7e4"
+    },
+    "Kourovka/R7SeedShards/Seed075.lean": {
+      "bytes": 228980,
+      "sha256": "a167a34ec3dbaa1de6921e3712a29387caf706ae9dd8d4d122091ec600d0af03"
+    },
+    "Kourovka/R7SeedShards/Seed076.lean": {
+      "bytes": 228941,
+      "sha256": "247053f4d39c40019049f8f4ba6fa05b30bdbd862fe69ee6f51caa025a29a58f"
+    },
+    "Kourovka/R7SeedShards/Seed077.lean": {
+      "bytes": 228980,
+      "sha256": "bd94645b75778d6874d70146871c06c6e8ea486e9141a5f053c082d5ff519236"
+    },
+    "Kourovka/R7SeedShards/Seed078.lean": {
+      "bytes": 228980,
+      "sha256": "67e367de6ea3f934f9f73089d9fbf2e0deb458c648d64cf82383110578e72e48"
+    },
+    "Kourovka/R7SeedShards/Seed079.lean": {
+      "bytes": 228980,
+      "sha256": "b8b2a5033b3d240f301ae5f398dc921661c9593771eae2a3afbd48371c5dac0b"
+    },
+    "Kourovka/R7SeedShards/Seed080.lean": {
+      "bytes": 228941,
+      "sha256": "d604ef9c3a5a4dbb8e0cf7208b269f711951d54cb58c0be7e441696ca148e89e"
+    },
+    "Kourovka/R7SeedShards/Seed081.lean": {
+      "bytes": 228980,
+      "sha256": "5a1ae90840c41eb67da335ffa85fcf8d68e482fb355312ebabeed3661376e3f2"
+    },
+    "Kourovka/R7SeedShards/Seed082.lean": {
+      "bytes": 228941,
+      "sha256": "37a972bcc566e4c2217d9aca198cd0a5f99a3b7acdadcb7363fc033f9b7bc72d"
+    },
+    "Kourovka/R7SeedShards/Seed083.lean": {
+      "bytes": 228941,
+      "sha256": "4983a4b37d632c9ddb792cbad428796e11dc75aa9ad7e0957a19ff29655df667"
+    },
+    "Kourovka/R7SeedShards/Seed084.lean": {
+      "bytes": 228941,
+      "sha256": "514fff4dc1287fa55992d6f902b86710ddc357c5cee7329a6e1448d66e509e8e"
+    },
+    "Kourovka/R7SeedShards/Seed085.lean": {
+      "bytes": 228980,
+      "sha256": "ac7d8faca1e5b7271b4359a81bb9b196ec7e6b386b43b60c4a0faa1c43712b89"
+    },
+    "Kourovka/R7SeedShards/Seed086.lean": {
+      "bytes": 228980,
+      "sha256": "9031bb8c0e8381595402b83ac192b57c4e00827f07198d80fac3312ebfd96df3"
+    },
+    "Kourovka/R7SeedShards/Seed087.lean": {
+      "bytes": 228980,
+      "sha256": "b0ed83bc3c4b184a8993e7902735006202348ee937cb8237d9120812456a2947"
+    },
+    "Kourovka/R7SeedShards/Seed088.lean": {
+      "bytes": 228980,
+      "sha256": "53b6098ee2bc21b9825601087bcd813c57c64779c5f2552bca1aaf64756c134d"
+    },
+    "Kourovka/R7SeedShards/Seed089.lean": {
+      "bytes": 228980,
+      "sha256": "cc5d56130a2658d0a6a8b31c8304742299c192b83d07bec2778b0d7586708a38"
+    },
+    "Kourovka/R7SeedShards/Seed090.lean": {
+      "bytes": 229019,
+      "sha256": "d111866b04f86e0c1e15c88b23c714d6b3cc4c6d44817967c8be392a606b932a"
+    },
+    "Kourovka/R7SeedShards/Seed091.lean": {
+      "bytes": 229019,
+      "sha256": "e1096bfddc44a11e835a69c18623f79790fc1e5d0cd6d18dafcfa0b7121abe26"
+    },
+    "Kourovka/R7SeedShards/Seed092.lean": {
+      "bytes": 228980,
+      "sha256": "0be58530e66501cb9a7b62ba4c3ab2f83fe0f4aa12d912c360ded4b1bc1ad144"
+    },
+    "Kourovka/R7SeedShards/Seed093.lean": {
+      "bytes": 228941,
+      "sha256": "bc80a65706869d63faf898600783ba7c808770984b8a3939b20ad63329f43465"
+    },
+    "Kourovka/R7SeedShards/Seed094.lean": {
+      "bytes": 228980,
+      "sha256": "ddbadc68a4c7da30f2c2f6c7fa0022cd90f45047cc360acc95354d50a92f335e"
+    },
+    "Kourovka/R7SeedShards/Seed095.lean": {
+      "bytes": 228941,
+      "sha256": "88a7f3f4159631ce8002f4ffab721be4741bea4b044a184d0c2b732cd04dfbf4"
+    },
+    "Kourovka/R7SeedShards/Seed096.lean": {
+      "bytes": 228980,
+      "sha256": "21d52d44b9913f176b39ccde1d0686a40983eb0048a3fa870668ef499599c164"
+    },
+    "Kourovka/R7SeedShards/Seed097.lean": {
+      "bytes": 228941,
+      "sha256": "c5167173fb42b191e318deed63e570b20a5c14e30628a7e33ef6dbc1715a24cc"
+    },
+    "Kourovka/R7SeedShards/Seed098.lean": {
+      "bytes": 228980,
+      "sha256": "5f0b67f7081fdc284d8e503e5ceabcaff4015a0579a8705b5ce2f878a81f76e8"
+    },
+    "Kourovka/R7SeedShards/Seed099.lean": {
+      "bytes": 228980,
+      "sha256": "03f6e0f28dcf2a3056997e27b9aedcf45f4c00386f7dc1305d0d496217e82530"
+    },
+    "Kourovka/R7SeedShards/Seed100.lean": {
+      "bytes": 228980,
+      "sha256": "886c9f2018e191acf159a95c37a385964e17bed26d011757097554abe47e7fe5"
+    },
+    "Kourovka/R7SeedShards/Seed101.lean": {
+      "bytes": 228941,
+      "sha256": "8ee0de04665e25da51adcaeb5a6de8c7c809039be92a8bef390b7d9939f335a8"
+    },
+    "Kourovka/R7SeedShards/Seed102.lean": {
+      "bytes": 228980,
+      "sha256": "a56c3cb80520e4fd53f0122c46b086d492c2dd6bc4cb377114c94f6864949d8c"
+    },
+    "Kourovka/R7SeedShards/Seed103.lean": {
+      "bytes": 228941,
+      "sha256": "0d6438c643def742d808c0c532575c299f8c70c0fc2636f15cbd00580186aedd"
+    },
+    "Kourovka/R7SeedShards/Seed104.lean": {
+      "bytes": 228980,
+      "sha256": "a2eb393a99a1c3bdacfcaf5162f9485b536c6f2e7e3feec32c7428ece281c788"
+    },
+    "Kourovka/R7SeedShards/Seed105.lean": {
+      "bytes": 229019,
+      "sha256": "d769f2f5c99ced91f54d4ab6e81acfb5ac6d1044945536afabb454f41da49599"
+    },
+    "Kourovka/R7SeedShards/Seed106.lean": {
+      "bytes": 228941,
+      "sha256": "82bccb2620cdca5013dcf947c6d35296410226419cd5b5f019dc151879adbb9a"
+    },
+    "Kourovka/R7SeedShards/Seed107.lean": {
+      "bytes": 228941,
+      "sha256": "b16b1ba843435b592a2502269774d8a234c5ef5fded7981e7cf7e36a9c9a114b"
+    },
+    "Kourovka/R7SeedShards/Seed108.lean": {
+      "bytes": 228941,
+      "sha256": "dd5af28be3e384113cbc6e33a0545d91bbf6fa1593a111475e809fad6bdfed93"
+    },
+    "Kourovka/R7SeedShards/Seed109.lean": {
+      "bytes": 228941,
+      "sha256": "0fb97bff71bf67984dd00d3ac6b631d4145ff7df74caf8087ac4d2ebba79cfce"
+    },
+    "Kourovka/R7SeedShards/Seed110.lean": {
+      "bytes": 228941,
+      "sha256": "f639fbe97acecb327381d49d04b16b6ed5ec7eebbc96b4ed617984945f6b26f7"
+    },
+    "Kourovka/R7SeedShards/Seed111.lean": {
+      "bytes": 228941,
+      "sha256": "a6e1f2826ef98b43c5e4111e1bd6fc9f8e17824e60e96b5900918e13808d99e1"
+    },
+    "Kourovka/R7SeedShards/Seed112.lean": {
+      "bytes": 228941,
+      "sha256": "c9eaacb24ae0561f2d3b81890116e64eb6fc5f0208c1ecff6b468fd1e1cf14cd"
+    },
+    "Kourovka/R7SeedShards/Seed113.lean": {
+      "bytes": 228980,
+      "sha256": "5b5fa31a7bd185094a2aa09d12bd13f0a9c4df7d8f036a1bc15f7347b5c8d8af"
+    },
+    "Kourovka/R7SeedShards/Seed114.lean": {
+      "bytes": 228980,
+      "sha256": "1ff51afd4d5f825c1847259111d91b3323fd829bbcdcf8da954020b09aa20053"
+    },
+    "Kourovka/R7SeedShards/Seed115.lean": {
+      "bytes": 228980,
+      "sha256": "3f49d95aa4b5b3e37b21e21d9cfa0db9992e8eeedce865a120da6550dd975b0b"
+    },
+    "Kourovka/R7SeedShards/Seed116.lean": {
+      "bytes": 229019,
+      "sha256": "91199078e9264ba74ab36a085cfc0a736699899d68374a1b73707ab26b84a422"
+    },
+    "Kourovka/R7SeedShards/Seed117.lean": {
+      "bytes": 228941,
+      "sha256": "fde46a0e8a5f28657183a371116d867fc9163975d971323b77929454464e951b"
+    },
+    "Kourovka/R7SeedShards/Seed118.lean": {
+      "bytes": 228980,
+      "sha256": "dc819a1e6b51abbf9fb6f8f717bce97c1ca8012e2277c15d41507904696eb806"
+    },
+    "Kourovka/R7SeedShards/Seed119.lean": {
+      "bytes": 228980,
+      "sha256": "8f1eb3ee88f7ed534381dfb873a6e7510f73bb16c4f1c85d11babc66824d7ffd"
+    },
+    "Kourovka/R7SeedShards/Seed120.lean": {
+      "bytes": 228941,
+      "sha256": "ce149eba25a1a13f75a29decbafdccf19ff7b5f86d5989bd44709325ff06d076"
+    },
+    "Kourovka/R7SeedShards/Seed121.lean": {
+      "bytes": 228941,
+      "sha256": "948eee1a8154e5f42fdeb7f1e415bc5bb6e5d10fe4ccf28f258a4f53762d7aae"
+    },
+    "Kourovka/R7SeedShards/Seed122.lean": {
+      "bytes": 228941,
+      "sha256": "b351156c9a3f3e26a44967b9facad9d194622527b87cb3ff3e8355171025a7e0"
+    },
+    "Kourovka/R7SeedShards/Seed123.lean": {
+      "bytes": 228941,
+      "sha256": "353712ac54665fa32611b68259a1783da3930fb5ef862d2f9c544fed61f080c5"
+    },
+    "Kourovka/R7SeedShards/Seed124.lean": {
+      "bytes": 228980,
+      "sha256": "713519b09c86d47fc03a3e2136cd7638aa1a601dd2bbc0b74295d5cb8c412ed7"
+    },
+    "Kourovka/R7SeedShards/Seed125.lean": {
+      "bytes": 228941,
+      "sha256": "8af12c29bb6d74692a52c5e0c42a068395ef46cd3b73eace73691a3a339717ae"
+    },
+    "Kourovka/R7SeedShards/Seed126.lean": {
+      "bytes": 228941,
+      "sha256": "9cfb05da649cc2b68547375043cf9684453d347661787386a9baaf761ae40197"
+    },
+    "Kourovka/R7SeedShards/Seed127.lean": {
+      "bytes": 228941,
+      "sha256": "5144bb5ccad3650ff69cf06849bbdefead45a40aca18ee6700e61ba2bf77895e"
+    },
+    "Kourovka/R7SeedShards/Seed128.lean": {
+      "bytes": 228941,
+      "sha256": "50cd1afec99f0dbacdeafd005c65111f14c01577fa5d65c7e8ee394e42a7cf20"
+    },
+    "Kourovka/R7SeedShards/Seed129.lean": {
+      "bytes": 228980,
+      "sha256": "85595d45f654bb64d57ac1cae37c3f4ed0bcb9297dc4facc813f232558d44392"
+    },
+    "Kourovka/R7SeedShards/Seed130.lean": {
+      "bytes": 228941,
+      "sha256": "2fbdd4013feabdf8727b7e423257dd082b947f9de1222e6c1013162804075692"
+    },
+    "Kourovka/R7SeedShards/Seed131.lean": {
+      "bytes": 228941,
+      "sha256": "45aabb58bcc10600b35a60a38d1c3a271e9a75df388f038acadb6ad6f7a9d4df"
+    },
+    "Kourovka/R7SeedShards/Seed132.lean": {
+      "bytes": 228980,
+      "sha256": "5efdfb6ca5d90e67df1cd8a03e9eec5ce71c162b21bc3ee60b793ec43d68889d"
+    },
+    "Kourovka/R7SeedShards/Seed133.lean": {
+      "bytes": 228941,
+      "sha256": "819ee2f1f5dc70932b28fb57d30bfabcd5a2a19273442eebfe6de568386e86cd"
+    },
+    "Kourovka/R7SeedShards/Seed134.lean": {
+      "bytes": 228941,
+      "sha256": "7ef2ac8de3f0c70b4524f696b01e80303b0ee720d97c93f1e8beb1eb12fb1afd"
+    },
+    "Kourovka/R7SeedShards/Seed135.lean": {
+      "bytes": 228980,
+      "sha256": "5b761ac516151da1ef2600a824e81ef59aa0a8bf6c0a667553b7c382c16c4fc6"
+    },
+    "Kourovka/R7SeedShards/Seed136.lean": {
+      "bytes": 228941,
+      "sha256": "c8aeb95ab04062025298cedbfa9f5258da5d4f7c5bde6d4564d9f64d6034c854"
+    },
+    "Kourovka/R7SeedShards/Seed137.lean": {
+      "bytes": 229019,
+      "sha256": "c9955bb32411ddb45e0191aafeb9a82a63a000dc8217df1f7e7692e7ab78994b"
+    },
+    "Kourovka/R7SeedShards/Seed138.lean": {
+      "bytes": 228941,
+      "sha256": "994613e9853866763f53cb66e5212cef3aaf39fb8cde52c842cd91bc44555389"
+    },
+    "Kourovka/R7SeedShards/Seed139.lean": {
+      "bytes": 228941,
+      "sha256": "984cc4df89a85aafc1db42ffce121eda6a24e6dfcc71692f34efb9784b091011"
+    },
+    "Kourovka/R7SeedShards/Seed140.lean": {
+      "bytes": 228980,
+      "sha256": "83becf78437f2fb06517af630165983f272edd13ebe5cf76b866fc555a89f67a"
+    },
+    "Kourovka/R7SeedShards/Seed141.lean": {
+      "bytes": 228941,
+      "sha256": "435482439cc7998d009d647868eac7bb8fb2720f3f19103059566516666c1dbf"
+    },
+    "Kourovka/R7SeedShards/Seed142.lean": {
+      "bytes": 228941,
+      "sha256": "3bec50439ba285852fbc19fd836da658c60fb1292f8ab48992cb091d3f4ceec5"
+    },
+    "Kourovka/R7SeedShards/Seed143.lean": {
+      "bytes": 229019,
+      "sha256": "fcbedcb06424e41e770d0dc5737848b0adcbe9805059a6952be084d0b42a7f39"
+    },
+    "Kourovka/R7SeedShards/Seed144.lean": {
+      "bytes": 228941,
+      "sha256": "bc274aa7b81bf4c9be4048cb0b43eb7d73f0a8a3f50ab7fe14a0d1ba1ee2e021"
+    },
+    "Kourovka/R7SeedShards/Seed145.lean": {
+      "bytes": 228941,
+      "sha256": "07fb18c5994d1694881260e280b33cd339161691a7147873e2123707b0e794db"
+    },
+    "Kourovka/R7SeedShards/Seed146.lean": {
+      "bytes": 229019,
+      "sha256": "a3c3414cd0b33b80567b1ba9431aa0ce306cbb0767f6e8408c3af1a7df4cb55f"
+    },
+    "Kourovka/R7SeedShards/Seed147.lean": {
+      "bytes": 229058,
+      "sha256": "9f8a31fff56f133f9a4708d7af5a6014195f72fc09edd950198fbc44a10a95fa"
+    },
+    "Kourovka/R7SeedShards/Seed148.lean": {
+      "bytes": 228980,
+      "sha256": "b90f254b666f60f982066e2dca135edcd9e8fa0f02354ec96adc9a5c38e4cf07"
+    },
+    "Kourovka/R7SeedShards/Seed149.lean": {
+      "bytes": 229019,
+      "sha256": "35468cc1da5ce33b1a70f0560a427771a6bac452a7c01de2be8d4199a881dc60"
+    },
+    "Kourovka/R7SeedShards/Seed150.lean": {
+      "bytes": 228980,
+      "sha256": "df80330f5fa9bccbb826ec54f602aac8a8974ce65a20f59f1a6c913712bd2fbe"
+    },
+    "Kourovka/R7SeedShards/Seed151.lean": {
+      "bytes": 229058,
+      "sha256": "1a76560c0dc5fffc1976283f07c3e0561fa08da011cddf72860bde72ccb8f98e"
+    },
+    "Kourovka/R7SeedShards/Seed152.lean": {
+      "bytes": 229058,
+      "sha256": "c547bba2173441cd0239ae148c1c33197dd318d2cad74f2d2979a81a30c297bb"
+    },
+    "Kourovka/R7SeedShards/Seed153.lean": {
+      "bytes": 228980,
+      "sha256": "bb17bd77256ceb8871f9b3e7eecc7d65406b87c2df54f4de70f55b6da5438723"
+    },
+    "Kourovka/R7SeedShards/Seed154.lean": {
+      "bytes": 228980,
+      "sha256": "6a14ec43f1efbab28e496b4c3b4d1e9a4414d417bd8237374407479068c52a09"
+    },
+    "Kourovka/R7SeedShards/Seed155.lean": {
+      "bytes": 229058,
+      "sha256": "f406d6bd073c0ac1f50af2ffeb82b9f343c910e5520b8bfd9ddfb9f0f4b2d38a"
+    },
+    "Kourovka/R7SeedShards/Seed156.lean": {
+      "bytes": 58162,
+      "sha256": "851f873cbd6d89009d86fddb5e188671d72595b0de1a41038386529d54bfc121"
+    },
+    "Kourovka/R7SeedAll.lean": {
+      "bytes": 41116,
+      "sha256": "c14d74d7b0d589575b3fa76fc3295ef8ee4a57962ce84ba349ac8e6b2b1e78f3"
+    }
+  }
+}

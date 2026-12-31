@@ -1,0 +1,48 @@
+SHA256_SELFTEST: PASS
+
+=== PART 1: EXACT PAIR HISTOGRAM (CROSS-CHECKED WITH NTT) ===
+P_count (p=1 mod 6 in [1e6,1.5e6]): 17780  a in [166667, 249996]
+Q_count (q=1 mod 4 in [1e6,1.5e6]): 17847  b in [250008, 374994]
+Diagonal primes (p=q=1 mod 12): 8884
+NTT length: 262144 (max shifted sum=208315, mod=998244353, root=3)
+Direct vs NTT exact match on all 80001 values of R: PASS
+min_count: 1629 (first R=480008, last R=480008, occurrences=1)
+max_count: 4689 (first R=517600)
+total_ordered_pairs_in_window: 191507446
+Part 1 requirement (min >= 3): PASS
+Part 1 elapsed: 0.1698 s
+
+=== PART 2: SPARSE PRIME CHAINS (c = 0..7) ===
+c	first_t		last_t		min_gap	max_gap	count	L_c		H_c		mod16	ok
+0	1500241		19999930033	222096	225600	88762	16182399	113341897887	15/15	PASS
+1	1500007		19999786999	222144	225600	88761	16181073	113341087361	1/1	PASS
+2	1500061		19999978333	221424	225600	88762	16181379	113342171587	3/3	PASS
+3	1500019		19999952227	221856	225600	88761	16181141	113342023653	5/5	PASS
+4	1500073		19999791529	222336	225600	88761	16181447	113341113031	7/7	PASS
+5	1500127		19999834783	222384	225600	88761	16181753	113341358137	9/9	PASS
+6	1500133		19999774693	222432	225600	88761	16181787	113341017627	11/11	PASS
+7	1500043		19999987243	222096	225600	88762	16181277	113342222077	13/13	PASS
+All 8 classes succeeded: PASS
+Total certificate rows: 710091
+Total certificate bytes: 9547014
+Total deterministic primality calls: 5036970
+Certificate SHA256: 1fcf0081ff3ccb01d6ce7cfb0bccd2ce04b1a394eda1fac019cb7995700c9e7b
+Part 2 elapsed: 1.5005 s
+
+=== PART 3: ENDPOINT & COVERAGE AUDIT ===
+All 8 odd residues mod 16 covered (mask==0xff): PASS
+max_c(L_c): 16182399 (achieved at c=0)
+min_c(H_c): 113341017627 (achieved at c=6)
+Universal interval lower endpoint max_c(L_c - 15): 16182384
+Universal interval upper endpoint min_c(H_c + 15) - 9: 113341017633
+Lower endpoint sharp (U_low-1 uncovered, [U_low, U_low+64] all covered): PASS
+Upper endpoint sharp ([U_high-64, U_high] all covered, U_high+1 uncovered): PASS
+Universal interval count of integers: 113324835250
+
+TOTAL_ELAPSED_SEC: 1.6706
+OVERALL_VERDICT: CERTIFIED
+
+real	0m1.672s
+user	0m1.666s
+sys	0m0.003s
+EXIT_CODE=0

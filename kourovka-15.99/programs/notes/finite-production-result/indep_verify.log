@@ -1,0 +1,28 @@
+INDEP_VERIFY_START_JST=2026-12-26T11:25:10+09:00
+10569 <RUN_ROOT>/verify_ladder_indep.py
+260d0cde5911159ff7f40610899971b7d95de799bdd3438c36e624a52e59fdc8  <RUN_ROOT>/verify_ladder_indep.py
+INDEP_HASH_OK
+stage 1: residues 2, common [54036062985, 161506493353797]
+stage 2: residues 10, common [60836151385, 7706771649447389981]
+stage 3: residues 38, common [71036178721, 2040005559820223545005553]
+{
+ "verdict": "PASS",
+ "GNU_interval": [
+  "71036188131",
+  "2040005559820223545014963"
+ ],
+ "joins_reached": true,
+ "primes_proved": 3410948,
+ "seed_min": 44956,
+ "base_exclusions": 5,
+ "B": 4,
+ "pocklington_checked": true,
+ "seconds": 149.8,
+ "errors": [],
+ "n_errors": 0
+}
+
+real	2m29.877s
+user	12m31.385s
+sys	0m4.361s
+INDEP_VERIFY_EXIT=0 END_JST=2026-12-26T11:27:40+09:00

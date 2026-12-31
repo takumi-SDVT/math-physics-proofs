@@ -1,0 +1,284 @@
+{
+  "w": {
+    "p": 8,
+    "q": 16,
+    "t": 34,
+    "none": 1030
+  },
+  "den": {
+    "t": 6,
+    "p": 3,
+    "q": 4
+  },
+  "rows": [
+    {
+      "actors": [
+        0,
+        0,
+        0
+      ],
+      "weight": 375,
+      "repeat": "none"
+    },
+    {
+      "actors": [
+        0,
+        0,
+        "t"
+      ],
+      "weight": 150,
+      "repeat": "none"
+    },
+    {
+      "actors": [
+        0,
+        0,
+        "p"
+      ],
+      "weight": 75,
+      "repeat": "none"
+    },
+    {
+      "actors": [
+        0,
+        "q",
+        0
+      ],
+      "weight": 150,
+      "repeat": "none"
+    },
+    {
+      "actors": [
+        0,
+        "q",
+        "t"
+      ],
+      "weight": 60,
+      "repeat": "none"
+    },
+    {
+      "actors": [
+        0,
+        "q",
+        "p"
+      ],
+      "weight": 30,
+      "repeat": "none"
+    },
+    {
+      "actors": [
+        0,
+        "t",
+        0
+      ],
+      "weight": 75,
+      "repeat": "none"
+    },
+    {
+      "actors": [
+        0,
+        "t",
+        "t"
+      ],
+      "weight": 30,
+      "repeat": "t"
+    },
+    {
+      "actors": [
+        0,
+        "t",
+        "p"
+      ],
+      "weight": 15,
+      "repeat": "none"
+    },
+    {
+      "actors": [
+        "p",
+        0,
+        0
+      ],
+      "weight": 25,
+      "repeat": "none"
+    },
+    {
+      "actors": [
+        "p",
+        0,
+        "t"
+      ],
+      "weight": 10,
+      "repeat": "none"
+    },
+    {
+      "actors": [
+        "p",
+        0,
+        "p"
+      ],
+      "weight": 5,
+      "repeat": "p"
+    },
+    {
+      "actors": [
+        "p",
+        "q",
+        0
+      ],
+      "weight": 10,
+      "repeat": "none"
+    },
+    {
+      "actors": [
+        "p",
+        "q",
+        "t"
+      ],
+      "weight": 4,
+      "repeat": "none"
+    },
+    {
+      "actors": [
+        "p",
+        "q",
+        "p"
+      ],
+      "weight": 2,
+      "repeat": "p"
+    },
+    {
+      "actors": [
+        "p",
+        "t",
+        0
+      ],
+      "weight": 5,
+      "repeat": "none"
+    },
+    {
+      "actors": [
+        "p",
+        "t",
+        "t"
+      ],
+      "weight": 2,
+      "repeat": "t"
+    },
+    {
+      "actors": [
+        "p",
+        "t",
+        "p"
+      ],
+      "weight": 1,
+      "repeat": "p"
+    },
+    {
+      "actors": [
+        "q",
+        0,
+        0
+      ],
+      "weight": 25,
+      "repeat": "none"
+    },
+    {
+      "actors": [
+        "q",
+        0,
+        "t"
+      ],
+      "weight": 10,
+      "repeat": "none"
+    },
+    {
+      "actors": [
+        "q",
+        0,
+        "p"
+      ],
+      "weight": 5,
+      "repeat": "none"
+    },
+    {
+      "actors": [
+        "q",
+        "q",
+        0
+      ],
+      "weight": 10,
+      "repeat": "q"
+    },
+    {
+      "actors": [
+        "q",
+        "q",
+        "t"
+      ],
+      "weight": 4,
+      "repeat": "q"
+    },
+    {
+      "actors": [
+        "q",
+        "q",
+        "p"
+      ],
+      "weight": 2,
+      "repeat": "q"
+    },
+    {
+      "actors": [
+        "q",
+        "t",
+        0
+      ],
+      "weight": 5,
+      "repeat": "none"
+    },
+    {
+      "actors": [
+        "q",
+        "t",
+        "t"
+      ],
+      "weight": 2,
+      "repeat": "t"
+    },
+    {
+      "actors": [
+        "q",
+        "t",
+        "p"
+      ],
+      "weight": 1,
+      "repeat": "none"
+    }
+  ],
+  "examples": [
+    {
+      "p": 43,
+      "q": 41,
+      "t": 37,
+      "even": 1506,
+      "odd": 1515,
+      "difference": -9
+    },
+    {
+      "p": 103,
+      "q": 109,
+      "t": 97,
+      "even": 2278,
+      "odd": 2287,
+      "difference": -9
+    },
+    {
+      "p": 7,
+      "q": 13,
+      "t": 19,
+      "even": 1196,
+      "odd": 1205,
+      "difference": -9
+    }
+  ]
+}

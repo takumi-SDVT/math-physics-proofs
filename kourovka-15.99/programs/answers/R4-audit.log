@@ -1,0 +1,35 @@
+=== PART 1: P, Q AND PAIR COUNTS ===
+Base odd primes <= sqrt(10^9) (31622): 3400 (plus prime 2 => 3401)
+Sieve vs deterministic MR mismatches in [100000, 150000]: 0
+|P| (primes in [100000, 150000], p == 1 mod 6): 2122
+|Q| (primes in [100000, 150000], q == 1 mod 4): 2123
+Pairwise divisibility violations (p|q-1 or q|p-1, p!=q): 0
+R range: [48000, 56000] (8001 integers)
+Min distinct ordered (p,q) count: 216 (first attained at R = 55969, 12R+5 = 671633)
+Max distinct ordered (p,q) count: 632 (first attained at R = 52135, 12R+5 = 625625)
+Mean distinct ordered (p,q) count: 339.8888
+Excluded p == q hits in R range: 407
+Min usable pairs after excluding at most 2 pairs for t-1 divisor: 214
+
+=== PART 2: EIGHT GREEDY PRIME LADDERS (c = 0..7) ===
+Columns: c | start_t | end_t | ladder_primes | ladder_steps | max_ladder_gap | L_c | H_c | max_ap_gap (at p) | total_ap_primes | mr_mismatches | status
+0 | 150001 | 999999937 | 44807 | 44806 | 22560 | 1619039 | 5667563343 | 4128 (at 971272417) | 3176294 | 0 | OK
+1 | 150151 | 999999751 | 44803 | 44802 | 22560 | 1619889 | 5667562289 | 4080 (at 994575367) | 3177155 | 0 | OK
+2 | 150061 | 999999757 | 44802 | 44801 | 22560 | 1619379 | 5667562323 | 4944 (at 485390077) | 3176729 | 0 | OK
+3 | 150067 | 999999667 | 44803 | 44802 | 22560 | 1619413 | 5667561813 | 3984 (at 873949411) | 3177365 | 0 | OK
+4 | 150169 | 999999433 | 44805 | 44804 | 22560 | 1619991 | 5667560487 | 4032 (at 958746169) | 3176947 | 0 | OK
+5 | 150223 | 999999487 | 44805 | 44804 | 22560 | 1620297 | 5667560793 | 4128 (at 892333087) | 3176867 | 0 | OK
+6 | 150373 | 999999733 | 44808 | 44807 | 22560 | 1621147 | 5667562187 | 3840 (at 932345077) | 3177465 | 0 | OK
+7 | 150091 | 999999883 | 44803 | 44802 | 22560 | 1619549 | 5667563037 | 3552 (at 979432603) | 3176985 | 0 | OK
+
+=== PART 3: COVERAGE INTERVALS & SUMMARY ===
+Any ladder failure: NO
+Total ladder primes cross-checked by deterministic MR: 358436 (mismatches: 0)
+Conservative common odd interval [max_c L_c, min_c H_c]: [1621147, 5667560487]
+Conservative common all-integer interval [max_c L_c, min_c H_c - 9]: [1621147, 5667560478]
+Exact maximal contiguous odd interval (G): [1621133, 5667560501]
+  (largest uncovered odd below = 1621131, smallest uncovered odd above = 5667560503)
+Exact maximal contiguous even interval (G-9): [1621124, 5667560492]
+Exact maximal contiguous all-integer interval ({G, G-9}): [1621132, 5667560493]
+  (verified: 1621131 uncovered, 1621132..5667560493 all covered, 5667560494 uncovered)
+Elapsed wall time: 1.716 s
