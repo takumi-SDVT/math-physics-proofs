@@ -640,7 +640,7 @@ b0581b66ec2cb853b15c077fa52ab9752c3692a0629df26da1ab8cb8e38bd03a  ./manifests/fi
 0a066da64982b876f5cb6783c58f9db8ed640dc1bc90479ced7bccfc2d0d91b1  ./manifests/r8-sources-manifest.json
 ad8deb84d4efa65b8e51b1c5c666a4d08014095ca2d316937e967f18791369f3  ./manifests/seed-base-sources-SHA256.tsv
 00114a737b0b2ddbc2f027df2a1c46f429f53df48a8346f3b288387d1217d53e  ./manifests/seed-residual-sources-SHA256.tsv
-98e722950ddf495152ce23c9ba4c695f223af044b285907916a2a6c41e2afbba  ./paper/kourovka1599.md
+73ce45c7fe615af0b47f369a23b55e7397de062946ef5254cf8659ac162a04d9  ./paper/kourovka1599.md
 cd38badaa0dd1b427fac90c5b68a0d9fe686e6e5768e41ca91928636b9651528  ./programs/R12b/FINAL/R12b-consolidated-proof.md
 9a6760067adce49f72fdc56fdf929d628ace762cc162727fd0e6316de8d12341  ./programs/R12b/FINAL/R12b-major-Lean-addendum.md
 5d69e27a4bdb3fa24624d65c53c0fe8c361fe98fb0d118468a224c8d5eed6712  ./programs/R12b/FINAL/combined.final.log
