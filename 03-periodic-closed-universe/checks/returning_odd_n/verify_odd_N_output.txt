@@ -1,0 +1,8 @@
+N= 7 (  6.2s) | pts=306 (extra 287/287) | compat=True ranks=True uniq=True coprime=True | lim==-2W0L2:True | D: Q(u)>0:True (P-W2Q)(u)<0:True | k=[11, 409, 4379]
+N= 9 ( 11.4s) | pts=378 (extra 355/355) | compat=True ranks=True uniq=True coprime=True | lim==-2W0L2:True | D: Q(u)>0:True (P-W2Q)(u)<0:True | k=[1871, 117469, 216283859]
+N=11 ( 17.4s) | pts=450 (extra 423/423) | compat=True ranks=True uniq=True coprime=True | lim==-2W0L2:True | D: Q(u)>0:True (P-W2Q)(u)<0:True | k=[209, 19811, 4096819]
+N=13 ( 25.7s) | pts=522 (extra 491/491) | compat=True ranks=True uniq=True coprime=True | lim==-2W0L2:True | D: Q(u)>0:True (P-W2Q)(u)<0:True | k=[31, 4129, 127039]
+N=15 ( 38.1s) | pts=594 (extra 559/559) | compat=True ranks=True uniq=True coprime=True | lim==-2W0L2:True | D: Q(u)>0:True (P-W2Q)(u)<0:True | k=[179, 31861, 5671079]
+N=17 ( 52.5s) | pts=666 (extra 627/627) | compat=True ranks=True uniq=True coprime=True | lim==-2W0L2:True | D: Q(u)>0:True (P-W2Q)(u)<0:True | k=[212281, 48653879, 10283230865039]
+N=19 ( 71.1s) | pts=738 (extra 695/695) | compat=True ranks=True uniq=True coprime=True | lim==-2W0L2:True | D: Q(u)>0:True (P-W2Q)(u)<0:True | k=[3499, 1003501, 3499006999]
+ALL DONE in 222.56s

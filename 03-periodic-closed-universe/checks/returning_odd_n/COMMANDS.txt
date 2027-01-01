@@ -1,0 +1,3 @@
+table_N.py 5 7 9 11 13 15 17 19      -> table_N_output.txt (about 1 minute on 4 cores; lines "order 2/3: unknowns" of the background program are left out)
+                                       needs ../returning_n5/modes_N.py and python-flint
+verify_odd_N.py                      -> verify_odd_N_output.txt (about 2 to 4 minutes; standard library only; writes its details below ./artifacts)
