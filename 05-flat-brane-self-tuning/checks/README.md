@@ -13,5 +13,7 @@ Python 3 with numpy, scipy and sympy. Each program takes less than about two min
 | `check_H_two_sides.py` | the same for two different sides and a general U(φ,c) |
 | `check_H_curved.py` | the same for the hyperbolic plane as field space |
 | `check_H_numeric.py` | the table at the end of `nearly_flat.md`, one scalar (evidence, not proof) |
+| `check_M_graph.py` | the formula ϑ = −2J dE₀ of Proposition S in `valleys_and_ridges.md`, in an example with three scalars |
+| `check_MH_gemini.py` | written by Gemini in its reading: the same formula in another example, and for slices of negative curvature identity (7) and the trap in Step 4 of `nearly_flat.md` |
 
 These programs check identities, constants and exponents. They do not replace the proofs.

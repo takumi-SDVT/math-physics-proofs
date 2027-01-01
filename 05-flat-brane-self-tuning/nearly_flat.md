@@ -1,6 +1,6 @@
 # Theorem H: with a smooth potential, a small curvature needs as much tuning as in the simplest model
 
-**Status.** Paper proofs by Claude. Theorems H, H″ and H‴ were read line by line by an AI system of another developer (GPT, OpenAI): "correct after repairs", no counterexample, no further assumption and no change of the exponent. The repairs are made. The proposition on finite smoothness was read by Gemini (Google), which took the steps of Theorem H as given and checked the exponents also with a program: correct after small repairs, which are made. **No human has refereed any of it. Not in Lean.**
+**Status.** Paper proofs by Claude. Theorems H, H″ and H‴ were read line by line by an AI system of another developer (GPT, OpenAI): "correct after repairs", no counterexample, no further assumption and no change of the exponent. The repairs are made. The proposition on finite smoothness was read by Gemini (Google), which took the steps of Theorem H as given and checked the exponents also with a program: correct after small repairs, which are made. Theorem H± (slices of either sign, added later) was read by Gemini ("correct") and by a separate session of Claude ("correct after repairs" of two constants, which are made); both took the proof of Theorem H as given, and only Gemini commented on its last sentence (two sides, curved field space). **No human has refereed any of it. Not in Lean.**
 **Credit.** The relation d(c + h²I/k) = (2I/k)d(h²) for regular solutions, which (7) contains, and the example for δ = 0 come from a literature search made in a separate session of Claude. That the condition (2) can be replaced by an identity off the constraint is an idea from the first reading of `smooth_potentials.md`.
 **Novelty.** The same search found neither the statement (for U = c) nor a counterexample. The general brane function, H″, H‴ and the proposition were not searched for separately. The method is that of Yomdin and Gromov, as in `smooth_potentials.md`.
 
@@ -143,6 +143,36 @@ Let the scalars take values in a complete Riemannian manifold (M,G) of dimension
 *Step 9.* *Starting points.* Cover the compact set of starting parameters, d(o,φ₀) ≤ R etc., by finitely many boxes in fixed charts, and these by open cubes Q_i so small that the φ₀ in one cube have mutual distances less than r₀/8. For each set of Step 7 keep only the cubes that contain a starting point of a member. For ε small the φ₀ of such a cube lie within r₀/2 of φ*(0). So the whole cube can be read in X₀, and τ is defined on it. The derivatives of Z(0), read in X₀, are bounded uniformly in Z* before rescaling, by the bounds on changes of charts. So the size of the cubes can be fixed in advance, independently of h₀ and of Z*, such that |ε^{−1}Z(0)∘α_i|_r ≤ 1. The T_j are read in the charts X_j.
 *(i)* The first derivatives at a time between s_{j−1} and s_j are bounded by those at s_{j−1} and one partial flow map of Step 6. *(ii)* Here G = e^{2ℓ}(½G_{im}(φ)P^iP^m − k) − V(φ) + (νh₀²/k)e^{2ks_n} in the chart X_n (G_{im} is the metric). The partial derivatives of V of orders 1, …, r in X_n are at most C(1+S), so the derivatives of G of orders 1, …, r are again at most C(1+S)². *(iii)* uses dφ₀, dφ and P in single charts, where the metric is bounded. ∎
 
+## Theorem H±: small curvature of either sign
+
+Theorem H treats de Sitter slices, 0 ≤ h ≤ h₀. Now let the slices of the brane be de Sitter, flat or anti-de Sitter. Write μ ∈ ℝ for the curvature: μ = h² ≥ 0 for de Sitter with Hubble rate h, μ = −1/L² < 0 for anti-de Sitter of radius L. (The four-dimensional cosmological constant is 3μ.) With a(0) = 1, u = −a′/(ka),
+(1) φ′ = p,  p′ = 4kup + ∇V(φ),  u′ = 2|p|² + μ/(ka²),  (2) ½|p|² − V(φ) + μ/(ka²) = ku²,
+(3) u(0) = U(φ(0),c),  p(0) = ½∇U(φ(0),c).
+V and U as in Theorem H. For μ ≥ 0 "regular" is as there. For μ < 0 call a solution **regular** if it is smooth either for all y ≥ 0, or up to and including a point y₁ with a′(y₁) = 0 (there a has a minimum and begins to grow). No condition is put on what happens beyond y₁, and none on the Planck mass. So the set below is as large as possible.
+
+For R ≥ 1, h₀ > 0 let S^±(h₀,R) be the set of c ∈ [−R,R] that have a regular solution with |μ| ≤ h₀², |φ(0)| ≤ R, u(0) ≥ 1/R.
+
+**Theorem H±.** For every R ≥ 1 and δ > 0 there is C, independent of h₀, with |S^±(h₀,R)| ≤ C·h₀^{2−δ} for 0 < h₀ ≤ 1. The same holds without reflection symmetry (as in Theorem H″, with solutions that are regular and have u_±(0) ≥ 1/R on both sides) and for a curved field space of bounded geometry (as in Theorem H‴).
+
+**Proof.** Only μ < 0 is new. We go through the proof of Theorem H, with S = (1/2k)log(1/h₀), β = (μ/k)e^{2ks−2ℓ} ≤ 0, h₀ small, and list what changes.
+
+*Step 1.* The time s = ∫u dy needs u > 0. On [0,S], as long as u ≥ 1/(2R): |β| ≤ 4R²h₀/k and ∫|β|ds ≤ 2R²h₀/k². As ℓ_s = 2|P|² + β ≥ −|β|, ℓ ≥ −log R − 2R²h₀/k² > −log(2R). So u ≥ 1/(2R) persists, as long as the solution exists, up to s = S. In particular a′ < 0 there, so a regular solution with a point y₁ has not reached it. If y → ∞, then s → ∞. So a regular solution exists for 0 ≤ s ≤ S. Identity (7) was proved for every real μ. (8) becomes |β| ≤ 4R²h₀/k, ∫₀^S|β|ds ≤ 2R²h₀/k².
+
+*Step 2.* Assume ∫_J|β| ≤ η. Then ∫_J|ℓ_s| ≤ 3η, and the proof is unchanged, with e^{−ℓ} ≤ 2R.
+
+*Step 3.* In (9) there is the additional term 2|β||g|. Put γ(s) = |g(s)|exp(−2∫₀^s|β|). For small h₀, ½|g| ≤ γ ≤ |g| and γ_s ≤ −4|P|²γ + M′|P|, so the argument, with M′ = 4R²M₀ and the constants η, G₁ that belong to it, applies to γ. It gives γ ≤ 2G₁, so |g| ≤ 4G₁. (|P|_s ≤ (4k + |β| − 2|P|²)|P| + |g|.)
+
+*Step 4. Trap:* suppose |P|² ≥ k, X = (B+|φ|)²e^{−2ℓ} ≤ κ, |β| ≤ k/4 at some s₁ ≤ S. We claim that |P|² ≥ k from then on. As long as this holds, X_s ≤ X(2|P|/B − 4|P|² + 2|β|) ≤ X(−2|P|² + k/2) ≤ 0, because 1/B ≤ √k ≤ |P|; |β|_s = 2|β|(k − 2|P|² + |β|) ≤ 0; and |g| ≤ C_Vκ. If |P|² = k, then (|P|²)_s = 2|P|²(4k − 2|P|² + |β|) + 2P·g ≥ 4k² − 2√k·C_Vκ > 0. So the claim holds as long as the solution exists. Then ℓ_s ≥ 2k − k/4 ≥ k, that is u′ ≥ ku². So u increases and becomes infinite at a finite y. There is no point with a′ = 0 and the solution is not smooth for all y. So it is not regular.
+Hence for a regular solution and s ≤ S, either X > κ or |P|² < k. In the second case −e^{−2ℓ}V = k − ½|P|² + |β| ≥ k/2. In both cases u ≤ C(1+|φ|).
+
+*Step 5.* 2D = ℓ(S) − ℓ(0) + ∫|β| ≤ C log(2+S).
+
+*Steps 6 to 9.* ν = μ/h₀² ranges over [−1,1] instead of [0,1]. The set on which the right side of (4) is differentiated is ℓ ≥ −log(2R) − 1, |ν| ≤ 2. In (8) and in Step 6 read ∫|β| for ∫β. The lower bound of ℓ for neighbouring solutions comes from their closeness to the reference solution, not from monotonicity of u. The sign of ν is not used in these steps.
+
+*Two sides, curved field space.* The changes above concern each side separately, and only scalar quantities. ∎
+
+*Remarks.* (1) The exponent 2 cannot be improved here either: for V constant and negative, kc² = |V| + μ/k. (2) The tensions for which the four-dimensional curvature is small, of either sign, form a set of length at most C·h₀^{2−δ}. Nothing about localization of gravity is used. (3) The same changes apply to Theorem H\* and Theorem J′ of `sums_of_exponentials.md` (there Steps 4 and 5 are replaced by u ≤ M) and to the proposition on finite smoothness below.
+
 ## Finite smoothness: the loss in the exponent is of order 1/r
 
 Let r ≥ 2, V ∈ C^{r+1}(ℝ^N) with bounded derivatives of orders 2, …, r+1, U ∈ C^{r+1}, ∂_cU > 0. Λ_* = ½(4k + (16k² + 4R²M₊)^{1/2}) ≥ 4k, where M₊ ≥ 0 is an upper bound of Hess V.
@@ -168,7 +198,7 @@ So for U = c and small M₊ the best exponent lies between 2 − 2(N+1)/r − (s
 - **Smoothness is needed.** For constant solutions the question is about the entropy of the set of critical values: Yomdin, Math. Ann. 264 (1983) 495–515, Theorem 1.3 (entropy dimension of the critical values of a C^k function on a ball in ℝ^n at most n/k) and Theorem 1.5 (every bounded set of smaller entropy dimension occurs). Read in the original by an AI system.
 - **The flat case.** h₀ → 0 gives that S(0,R) has measure zero. So Theorem H contains Theorem G′ for potentials with bounded derivatives and solutions with u(0) > 0, with a shorter proof, because no induction over the zeros of G is needed.
 - **Bounded φ.** For any V ∈ C^∞ the theorems hold for the regular solutions with |φ| ≤ R up to the horizon (cut V off outside |φ| ≤ R + 1).
-- **Not covered:** anti-de Sitter slices, V with growing derivatives, field spaces without bounded geometry, anything that depends on time, more than one brane.
+- **Not covered:** V with growing derivatives, field spaces without bounded geometry, anything that depends on time, more than one brane.
 
 ## A small numerical test (evidence, not proof)
 

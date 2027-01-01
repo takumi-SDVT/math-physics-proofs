@@ -1,0 +1,60 @@
+======================================================================
+PART A TEST: Identity theta = -2 J dE0 on the graph (N = 3)
+======================================================================
+
+Y = 2.0: Sigma_Y(t0) = [ 0.00833088 -0.06697669  0.03735499], J_Y = 0.4901840447, omega(Y) = 1.818e-02
+  dir  dx: theta0=-1.66617554e-02, -2 J_Y dE0=-1.66657520e-02, theta0+2J_YdE0=+3.997e-06, exact_err=-4.423e-13
+  dir dz1: theta0=+1.33953371e-01, -2 J_Y dE0=+1.31520784e-01, theta0+2J_YdE0=+2.433e-03, exact_err=+3.789e-13
+  dir dz2: theta0=-7.47099867e-02, -2 J_Y dE0=-7.33533963e-02, theta0+2J_YdE0=-1.357e-03, exact_err=-2.170e-12
+  dir  du: theta0=+1.00000000e+00, -2 J_Y dE0=+9.81834046e-01, theta0+2J_YdE0=+1.817e-02, exact_err=+1.402e-12
+  max |theta0 + 2 J_Y dE0| = 1.817e-02, max exact err = 2.170e-12
+
+Y = 4.0: Sigma_Y(t0) = [ 0.008483   -0.06697713  0.03735533], J_Y = 0.4990851419, omega(Y) = 3.299e-04
+  dir  dx: theta0=-1.69659939e-02, -2 J_Y dE0=-1.69658836e-02, theta0+2J_YdE0=-1.102e-07, exact_err=-1.960e-13
+  dir dz1: theta0=+1.33954252e-01, -2 J_Y dE0=+1.33910140e-01, theta0+2J_YdE0=+4.411e-05, exact_err=+4.267e-13
+  dir dz2: theta0=-7.47106572e-02, -2 J_Y dE0=-7.46860582e-02, theta0+2J_YdE0=-2.460e-05, exact_err=+1.840e-14
+  dir  du: theta0=+1.00000000e+00, -2 J_Y dE0=+9.99670570e-01, theta0+2J_YdE0=+3.294e-04, exact_err=-1.679e-13
+  max |theta0 + 2 J_Y dE0| = 3.294e-04, max exact err = 4.267e-13
+
+Y = 6.0: Sigma_Y(t0) = [ 0.00848567 -0.06697713  0.03735533], J_Y = 0.4992465160, omega(Y) = 5.978e-06
+  dir  dx: theta0=-1.69713310e-02, -2 J_Y dE0=-1.69713258e-02, theta0+2J_YdE0=-5.179e-09, exact_err=+3.947e-13
+  dir dz1: theta0=+1.33954268e-01, -2 J_Y dE0=+1.33953469e-01, theta0+2J_YdE0=+7.990e-07, exact_err=+3.232e-14
+  dir dz2: theta0=-7.47106696e-02, -2 J_Y dE0=-7.47102240e-02, theta0+2J_YdE0=-4.456e-07, exact_err=-2.035e-13
+  dir  du: theta0=+1.00000000e+00, -2 J_Y dE0=+9.99994033e-01, theta0+2J_YdE0=+5.967e-06, exact_err=+8.177e-15
+  max |theta0 + 2 J_Y dE0| = 5.967e-06, max exact err = 3.947e-13
+
+Y = 8.0: Sigma_Y(t0) = [ 0.00848571 -0.06697713  0.03735533], J_Y = 0.4992494384, omega(Y) = 1.082e-07
+  dir  dx: theta0=-1.69714246e-02, -2 J_Y dE0=-1.69714244e-02, theta0+2J_YdE0=-1.482e-10, exact_err=+3.990e-13
+  dir dz1: theta0=+1.33954268e-01, -2 J_Y dE0=+1.33954253e-01, theta0+2J_YdE0=+1.446e-08, exact_err=+4.338e-15
+  dir dz2: theta0=-7.47106698e-02, -2 J_Y dE0=-7.47106618e-02, theta0+2J_YdE0=-8.062e-09, exact_err=+3.233e-13
+  dir  du: theta0=+1.00000000e+00, -2 J_Y dE0=+9.99999892e-01, theta0+2J_YdE0=+1.080e-07, exact_err=-5.360e-14
+  max |theta0 + 2 J_Y dE0| = 1.080e-07, max exact err = 3.990e-13
+
+======================================================================
+PART B TEST 1: Identity (7) with mu < 0 (off constraint E != 0)
+======================================================================
+Base: mu = -0.05, s = 1.8, E(0) = -1.5382110519, E(s) = -1.5382110519, |E(s)-E(0)| = 1.73e-14
+  dir dphi1: LHS=+0.0000000000, RHS=-0.0000000001, err=5.977e-11
+  dir dphi2: LHS=+0.0000000000, RHS=+0.0000000001, err=1.108e-10
+  dir    dc: LHS=+1.0295520207, RHS=+1.0295520206, err=6.536e-11
+  dir   dmu: LHS=+0.0000000000, RHS=+0.0000000000, err=9.800e-12
+
+======================================================================
+PART B TEST 2: Trap of Step 4 with mu < 0
+======================================================================
+
+Boundary (|P|^2=k, |beta|=k/4):
+  initial (|P|^2)_s = +1.107572 (> 0 expected at boundary)
+  min |P|^2 on [0,10] = 0.500000 (k = 0.5)
+  max dX = -3.831e-18 (<= 0 expected), X(0)=9.4281e-02 -> X(10)=2.8950e-17
+  max d|beta| = -2.428e-15 (<= 0 expected), |beta|(0)=1.2500e-01 -> |beta|(10)=2.3757e-14
+  min ell_s = 0.875000 (>= 7k/4 = 0.875000 expected)
+  y(s=10) = 0.09737135 (finite!), u(s=0)=6.5048 -> u(s=10)=2.214e+09
+
+Interior (|P|^2=1.2k, |beta|=0.2k):
+  initial (|P|^2)_s = +1.068068 (> 0 expected at boundary)
+  min |P|^2 on [0,10] = 0.600000 (k = 0.5)
+  max dX = -1.994e-18 (<= 0 expected), X(0)=5.8926e-02 -> X(10)=1.5030e-17
+  max d|beta| = -1.611e-15 (<= 0 expected), |beta|(0)=1.0000e-01 -> |beta|(10)=1.5729e-14
+  min ell_s = 1.100000 (>= 7k/4 = 0.875000 expected)
+  y(s=10) = 0.07242397 (finite!), u(s=0)=8.2280 -> u(s=10)=3.079e+09
