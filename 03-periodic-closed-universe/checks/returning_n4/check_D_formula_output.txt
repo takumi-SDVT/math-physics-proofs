@@ -1,0 +1,12 @@
+1 0 numerical (-1e-07-4e-07j) formula 0j
+1 0.001 numerical (0.00683+0.0036631j) formula (0.0068303+0.003662j)
+1 -0.002 numerical (-0.0135986-0.0075677j) formula (-0.0135982-0.0075669j)
+2 0 numerical (-3e-07+1e-07j) formula 0j
+2 0.001 numerical (0.0109173+0.0164294j) formula (0.0109174+0.0164295j)
+2 -0.002 numerical (-0.0208608-0.03363j) formula (-0.0208608-0.0336304j)
+3 0 numerical (-0.0474497-0.6013776j) formula (-0.047449-0.6013789j)
+3 0.001 numerical (-0.0541323-0.5720248j) formula (-0.0541318-0.5720255j)
+3 -0.002 numerical (-0.0312987-0.6595916j) formula (-0.0312987-0.6595916j)
+22 0 numerical (-2.7e-06-4.52e-05j) formula 0j
+22 0.001 numerical (0.0382533+0.2251323j) formula (0.0382588+0.2251655j)
+22 -0.002 numerical (0.0796493-0.4481835j) formula (0.0796381-0.4481165j)

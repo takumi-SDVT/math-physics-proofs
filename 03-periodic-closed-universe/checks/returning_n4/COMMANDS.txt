@@ -1,0 +1,7 @@
+second_order_N4.py            -> second_order_N4_output.txt     (sympy; needs ../returning_n5/modes_N.py)
+check_ricci_N4.py             -> check_ricci_N4_output.txt      (sympy; reads second_order_N4_output.txt; does not use modes_N.py)
+exponents_N4.py               -> exponents_N4_output.txt        (standard library)
+check_D_formula.py 1 2 3; check_D_formula.py 22
+                              -> check_D_formula_output.txt     (numpy; needs ../returning_even_n/numeric_even_N.py; formula (1.1) against finite differences; the second one takes about a minute)
+numeric_N4.py eps sign        -> numeric_N4_output.txt, with eps sign = 0.002 1, 0.008 1, 0.004 1, 0.004 -1 (numpy; the same module; last digits can vary)
+check_jacobian_N4.py          -> check_jacobian_N4_output.txt   (numpy; the same module; last digits can vary)

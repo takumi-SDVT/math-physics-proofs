@@ -136,5 +136,5 @@ Unknown F_j, U_j, T_{j−1}, α_j, κ_j at order j (as an index j is the order; 
  The difference for N = 6 is multiplied by 4 when ε is doubled, as it should be. This does not show that the series converge, and says nothing about the numbers c_k.
 
 ## 10. What is open
-N = 4 (two oscillations in the resonance 1:2), N ≥ 21, large amplitude, stability.
+N = 4 (two oscillations in the resonance 1:2) is treated in `returning_spherical_N4.md`. Open: N ≥ 21, large amplitude, stability.
 Programs, in `checks/returning_even_n/`: `check_gluing.py`, `check_A_variation.py`, `check_formulas.py` (identities of Sections 2, 3 and the rotation number of the single trip in 6.6), `check_background.py` ((F0)), `stage8_N.py`, `resonance_N.py`, `table_N.py` (output `table_N_output.txt`, with W_2, R_N, S_N as fractions), `verify_even_N.py` (the comparison with Gemini's program), `numeric_even_N.py` (Section 9).

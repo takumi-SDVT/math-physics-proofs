@@ -1,0 +1,3 @@
+eps 0.0004 |a|,|b| 46.6371464657435 117.73990441005557 cos of angle(a,b) -9.4e-04 relative error of the second column, s=+,-: [np.float64(0.07195273170226066), np.float64(0.0719618535763247)]
+eps 0.0008 |a|,|b| 47.49066705962515 117.17215286803605 cos of angle(a,b) -1.8e-03 relative error of the second column, s=+,-: [np.float64(0.14344724131393283), np.float64(0.14348269802224148)]
+eps 0 |a|,|b| 46.53838742750277 118.31274628280282 cos of angle(a,b) -2.6e-05 relative error of the second column, s=+,-: [np.float64(0.002419350413846229), np.float64(0.0024717922500698203)]

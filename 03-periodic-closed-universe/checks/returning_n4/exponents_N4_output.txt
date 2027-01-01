@@ -1,0 +1,7 @@
+R_4: [2, 22, 41, 439, 818, 8758, 16319, 174721, 325562]
+growth: max over N of #(R,N) - 1.55*log10(N): 0.5334035067208291
+{'lip': (1.05, 0), 'tangent': (2.425, 1), 'Znext': (0.65, 0), 'quad': (2.6, 0), 'tail': (1.95, 0), 'sZ': (1.95, 0), 'width': (0.064, 2), 'lipM': (2.55, 0), 'small': (9, 0)}
+31 error exponent wide strip 14.399999999999999 harmonics <= 68.2
+32 error exponent wide strip 14.849999999999998 harmonics <= 70.4
+33 error exponent wide strip 15.299999999999999 harmonics <= 72.6
+o(22),o(41),o(44),o(63): 10 19 20 29  min o(k)/k: (0.45454545454545453, 22)
