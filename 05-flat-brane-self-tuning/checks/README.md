@@ -15,5 +15,8 @@ Python 3 with numpy, scipy and sympy. Each program takes less than about two min
 | `check_H_numeric.py` | the table at the end of `nearly_flat.md`, one scalar (evidence, not proof) |
 | `check_M_graph.py` | the formula ϑ = −2J dE₀ of Proposition S in `valleys_and_ridges.md`, in an example with three scalars |
 | `check_MH_gemini.py` | written by Gemini in its reading: the same formula in another example, and for slices of negative curvature identity (7) and the trap in Step 4 of `nearly_flat.md` |
+| `check_P_branes.py` | identity (5) of `parallel_branes.md` against finite differences, two branes |
+| `check_P_reader.py` | written by the Claude session that read `parallel_branes.md`: identities (5) and (6) against finite differences, one to three further branes, one and two sides, flat and curved field space |
+| `check_P_reader_remarks.py` | by the same session: Remarks 2, 3 and 5 of `parallel_branes.md` |
 
 These programs check identities, constants and exponents. They do not replace the proofs.

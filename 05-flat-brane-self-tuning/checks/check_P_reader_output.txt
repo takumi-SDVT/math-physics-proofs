@@ -1,0 +1,24 @@
+== (5) off the constraint, all parameters (q,l,nu)
+m=1 al=0 mu=-0.069 E=[-0.124] max|lhs|=0.449 max|lhs-rhs|=9.6e-13 drift(E)=8e-16
+m=1 al=0 mu=-0.304 E=[0.052] max|lhs|=0.822 max|lhs-rhs|=9.3e-13 drift(E)=1e-15
+m=1 al=0.6 mu=-0.137 E=[-0.408] max|lhs|=0.353 max|lhs-rhs|=4.7e-13 drift(E)=7e-16
+m=1 al=0.6 mu=-0.000 E=[0.142] max|lhs|=0.341 max|lhs-rhs|=4.9e-13 drift(E)=6e-16
+m=2 al=0 mu=+0.452 E=[1.601 1.32 ] max|lhs|=0.905 max|lhs-rhs|=1.1e-12 drift(E)=9e-16
+m=2 al=0 mu=-0.108 E=[-1.237 -0.364] max|lhs|=0.620 max|lhs-rhs|=1.1e-12 drift(E)=1e-15
+m=2 al=0.6 mu=-0.104 E=[-0.515 -1.202] max|lhs|=0.665 max|lhs-rhs|=6.5e-13 drift(E)=1e-15
+m=2 al=0.6 mu=+0.014 E=[1.095 0.411] max|lhs|=0.908 max|lhs-rhs|=7.2e-13 drift(E)=4e-15
+m=3 al=0 mu=-0.037 E=[-2.997 -2.043 -0.694] max|lhs|=0.687 max|lhs-rhs|=2.7e-12 drift(E)=2e-15
+m=3 al=0 mu=+0.000 E=[-0.029  0.31  -0.024] max|lhs|=2.116 max|lhs-rhs|=3.0e-12 drift(E)=4e-15
+m=3 al=0.6 mu=-0.093 E=[-1.761 -1.356 -0.915] max|lhs|=0.693 max|lhs-rhs|=1.2e-12 drift(E)=2e-15
+m=3 al=0.6 mu=-0.051 E=[-1.456 -3.877 -1.213] max|lhs|=0.960 max|lhs-rhs|=1.9e-12 drift(E)=4e-15
+== (6) at exact solutions; dF by differences of F
+one side  m=1 al=0 |E|=2e-16 F-c=-6e-17 max|dF|=0.297 max|dF-rhs|=9.2e-13
+one side  m=2 al=0 |E|=5e-16 F-c=-2e-16 max|dF|=0.773 max|dF-rhs|=3.9e-13
+one side  m=3 al=0 |E|=1e-15 F-c=-6e-17 max|dF|=2.538 max|dF-rhs|=2.5e-11
+two sides m=(1,1) al=0 |E|=2e-16 F-c=-3e-17 max|dF|=0.206 max|dF-rhs|=1.1e-12
+two sides m=(2,1) al=0 |E|=6e-13 F-c=-6e-14 max|dF|=0.300 max|dF-rhs|=9.2e-13
+one side  m=1 al=0.6 |E|=1e-16 F-c=+0e+00 max|dF|=0.251 max|dF-rhs|=3.5e-13
+one side  m=2 al=0.6 |E|=2e-16 F-c=+1e-16 max|dF|=0.753 max|dF-rhs|=1.1e-12
+one side  m=3 al=0.6 |E|=6e-16 F-c=+6e-16 max|dF|=1.572 max|dF-rhs|=3.7e-12
+two sides m=(1,1) al=0.6 |E|=8e-17 F-c=+0e+00 max|dF|=0.138 max|dF-rhs|=6.6e-13
+two sides m=(2,1) al=0.6 |E|=7e-13 F-c=+2e-13 max|dF|=0.281 max|dF-rhs|=1.6e-12

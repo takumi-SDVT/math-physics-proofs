@@ -1,0 +1,11 @@
+Remark 2: E,res = 2.220446049250313e-16 2.220446049250313e-16 phi'(0)= -0.05578899705003818
+  nu -0.0001 residual 1.3183898417423734e-16 q,l [0.39994698 0.50023165]
+  nu 0.0001 residual 1.8735013540549517e-16 q,l [0.40005301 0.49976858]
+  dmu/dc numeric 3.849122869378397  formula k dcU/A = 3.8491226184214824
+Remark 5: y1*2k/log2 (must be <=1): [np.float64(0.932886), np.float64(0.999279), np.float64(0.999999), np.float64(0.628031), np.float64(0.677531), np.float64(0.678071), np.float64(0.381871), np.float64(0.414677), np.float64(0.415037)]
+Remark 3, single constant-scalar model (u1 fixed=1.1): distance as c->0: [np.float64(1.13), np.float64(3.43), np.float64(8.03)]
+example A: n>=1 True y1 min,max 1.3770176490263011e-07 0.3465726918958976 (bound log2/2 = 0.34657359027997264 ) max mu/c 2.497899678639546
+example B: lam=h0^2=1e-02 |union|/lam=3.896  /(lam*log(1/lam))=0.846
+example B: lam=h0^2=1e-04 |union|/lam=7.228  /(lam*log(1/lam))=0.785
+example B: lam=h0^2=1e-06 |union|/lam=10.571  /(lam*log(1/lam))=0.765
+example B: lam=h0^2=1e-08 |union|/lam=13.863  /(lam*log(1/lam))=0.753

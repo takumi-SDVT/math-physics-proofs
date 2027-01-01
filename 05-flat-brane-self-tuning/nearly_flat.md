@@ -198,7 +198,7 @@ So for U = c and small M₊ the best exponent lies between 2 − 2(N+1)/r − (s
 - **Smoothness is needed.** For constant solutions the question is about the entropy of the set of critical values: Yomdin, Math. Ann. 264 (1983) 495–515, Theorem 1.3 (entropy dimension of the critical values of a C^k function on a ball in ℝ^n at most n/k) and Theorem 1.5 (every bounded set of smaller entropy dimension occurs). Read in the original by an AI system.
 - **The flat case.** h₀ → 0 gives that S(0,R) has measure zero. So Theorem H contains Theorem G′ for potentials with bounded derivatives and solutions with u(0) > 0, with a shorter proof, because no induction over the zeros of G is needed.
 - **Bounded φ.** For any V ∈ C^∞ the theorems hold for the regular solutions with |φ| ≤ R up to the horizon (cut V off outside |φ| ≤ R + 1).
-- **Not covered:** V with growing derivatives, field spaces without bounded geometry, anything that depends on time, more than one brane.
+- **Not covered:** V with growing derivatives, field spaces without bounded geometry, anything that depends on time. More than one brane is treated in `parallel_branes.md`.
 
 ## A small numerical test (evidence, not proof)
 
