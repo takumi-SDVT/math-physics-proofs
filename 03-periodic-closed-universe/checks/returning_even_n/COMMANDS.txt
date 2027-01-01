@@ -1,0 +1,9 @@
+check_gluing.py                      -> check_gluing_output.txt       (sympy)
+check_A_variation.py                 -> check_A_variation_output.txt  (sympy)
+check_formulas.py                    -> check_formulas_output.txt     (sympy)
+check_background.py 6 8 10 12 14 16 18 20
+                                     -> check_background_output.txt   (sympy; needs ../returning_n5/modes_N.py; lines "order 2/3: unknowns" left out)
+table_N.py 6 8 10 12 14 16 18 20     -> table_N_output.txt (about 1 minute on 4 cores; the same lines left out; needs python-flint and ../returning_n5/modes_N.py)
+verify_even_N.py N points            -> verify_even_N_output.txt, with N points = 6 40, 8 40, 10 40, 12 30, 14 20, 16 12, 18 10, 20 8
+                                       (standard library only; needs ../returning_odd_n/verify_odd_N.py and table_N_output.txt)
+numeric_even_N.py N eps              -> numeric_even_N_output.txt, with N eps = 6 0.01, 6 0.02, 8 0.01 (numpy; about 1 to 2 minutes each; last digits can vary)

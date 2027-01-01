@@ -1,0 +1,2 @@
+remainder: (Vps*a*c + 2*Vps*a*r2 + Vps*c*m - Vs*b*c - Vs*c*n)/r2
+at a=b=c=0: 0

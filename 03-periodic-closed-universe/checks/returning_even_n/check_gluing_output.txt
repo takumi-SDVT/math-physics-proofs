@@ -1,0 +1,4 @@
+ODE identities (all 0): [0, 0, 0, 0, 0, 0, 0]
+static is an equilibrium: Matrix([[0, 0, 0, 0]])
+linearisation Matrix([[0, 1/2, 1/2, 0], [1, 0, 0, -1/2], [1, 0, 0, -1/2], [0, -1, -1, 0]]) eigenvalues {-sqrt(2): 1, sqrt(2): 1, 0: 2}
+det(monodromy+sigma)= 0  kernel [Matrix([[0, -1, 1, 0]])]

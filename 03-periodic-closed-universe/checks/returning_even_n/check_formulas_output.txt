@@ -1,0 +1,4 @@
+Corollary: d_v B / phi_v - formula = 0
+(2.2a): 0 0
+6.6 amplitude 0.02 one way: (rot-A)/s^2=1.24235, formula 1.23926 ; round trip: rot-2A=5.7e-07
+6.6 amplitude 0.04 one way: (rot-A)/s^2=1.23951, formula 1.23926 ; round trip: rot-2A=1.2e-06

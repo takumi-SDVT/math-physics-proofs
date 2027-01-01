@@ -1,0 +1,8 @@
+6 all coefficients of E1,E2,E3, orders 0..3 zero: True
+8 all coefficients of E1,E2,E3, orders 0..3 zero: True
+10 all coefficients of E1,E2,E3, orders 0..3 zero: True
+12 all coefficients of E1,E2,E3, orders 0..3 zero: True
+14 all coefficients of E1,E2,E3, orders 0..3 zero: True
+16 all coefficients of E1,E2,E3, orders 0..3 zero: True
+18 all coefficients of E1,E2,E3, orders 0..3 zero: True
+20 all coefficients of E1,E2,E3, orders 0..3 zero: True
