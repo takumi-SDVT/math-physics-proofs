@@ -1,0 +1,14 @@
+k=0.02  max|P|=0.067 max|g|=0.006  branches up to 11
+  h0=1e-01  length=3.2545e+00  length/h0^2=325.446  (constant solutions alone 325.446)
+  h0=3e-02  length=3.5987e-01  length/h0^2=399.859  (constant solutions alone 361.722)
+  h0=1e-02  length=5.7782e-02  length/h0^2=577.817  (constant solutions alone 365.807)
+  h0=3e-03  length=6.9976e-03  length/h0^2=777.506  (constant solutions alone 366.285)
+  h0=1e-03  length=8.8271e-04  length/h0^2=882.710  (constant solutions alone 366.327)
+  h0=3e-04  length=9.2946e-05  length/h0^2=1032.731  (constant solutions alone 366.332)
+k=0.2  max|P|=0.078 max|g|=0.062  branches up to 0
+  h0=1e-01  length=1.1423e-01  length/h0^2=11.423  (constant solutions alone 11.423)
+  h0=3e-02  length=1.0413e-02  length/h0^2=11.569  (constant solutions alone 11.569)
+  h0=1e-02  length=1.1583e-03  length/h0^2=11.583  (constant solutions alone 11.583)
+  h0=3e-03  length=1.0426e-04  length/h0^2=11.584  (constant solutions alone 11.584)
+  h0=1e-03  length=1.1584e-05  length/h0^2=11.584  (constant solutions alone 11.584)
+  h0=3e-04  length=1.0426e-06  length/h0^2=11.584  (constant solutions alone 11.584)

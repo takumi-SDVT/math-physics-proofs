@@ -9,5 +9,9 @@ Python 3 with numpy, scipy and sympy. Each program takes less than about two min
 | `check_two_scalars.py` | the exact equations of Section 4.3 of `two_scalars.md`, and the exponents of Sections 4.6 to 4.8 |
 | `check_G_offconstraint.py` | formula (6) of `smooth_potentials.md` |
 | `referee_check.py` | written by the AI session that read `smooth_potentials.md`: identities, the exponential bound of Step 2, the exponents of Steps 7 and 9, formula (7) against finite differences, one example with one scalar |
+| `check_H_offconstraint.py` | identity (7) of `nearly_flat.md` against finite differences |
+| `check_H_two_sides.py` | the same for two different sides and a general U(φ,c) |
+| `check_H_curved.py` | the same for the hyperbolic plane as field space |
+| `check_H_numeric.py` | the table at the end of `nearly_flat.md`, one scalar (evidence, not proof) |
 
 These programs check identities, constants and exponents. They do not replace the proofs.

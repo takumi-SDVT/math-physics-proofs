@@ -1,0 +1,1 @@
+E constant up to 1.8e-13, largest relative error in 20 tests: 4.5e-11
