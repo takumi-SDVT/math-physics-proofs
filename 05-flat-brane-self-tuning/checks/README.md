@@ -1,6 +1,6 @@
 # Checks for part 5
 
-Python 3 with numpy, scipy and sympy. Each program takes less than about two minutes; run `python3 NAME.py`. The expected output is in `NAME_output.txt`. The last digits of `referee_check.py` vary from one computer to another.
+Python 3 with numpy, scipy and sympy. Each program takes less than about two minutes (`check_Q_arms_reader.py` about four); run `python3 NAME.py`. The expected output is in `NAME_output.txt`. The last digits of `referee_check.py` vary from one computer to another.
 
 | Program | What it checks |
 |---|---|
@@ -18,5 +18,7 @@ Python 3 with numpy, scipy and sympy. Each program takes less than about two min
 | `check_P_branes.py` | identity (5) of `parallel_branes.md` against finite differences, two branes |
 | `check_P_reader.py` | written by the Claude session that read `parallel_branes.md`: identities (5) and (6) against finite differences, one to three further branes, one and two sides, flat and curved field space |
 | `check_P_reader_remarks.py` | by the same session: Remarks 2, 3 and 5 of `parallel_branes.md` |
+| `check_Q_graph.py` | F = c and identity (7) of `finite_shapes_and_far_branes.md` at exact solutions against finite differences: circles, an interval, and branching shapes |
+| `check_Q_arms_reader.py` | written by the Claude session that read `finite_shapes_and_far_branes.md` (line breaks restored from a printed copy): the identity of Step 6 of Part 2 with inner branes and all three kinds of ends |
 
 These programs check identities, constants and exponents. They do not replace the proofs.

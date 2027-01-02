@@ -1,0 +1,12 @@
+circle, one brane                  mu=+0.05 F-c=+0e+00 max|dF|=0.447 max|dF-rhs|=4.1e-13
+circle, three branes               mu=-0.05 F-c=+0e+00 max|dF|=1.261 max|dF-rhs|=1.7e-12
+interval, two ends                 mu=+0.05 F-c=+1e-15 max|dF|=0.410 max|dF-rhs|=2.2e-12
+three edges between two branes     mu=+0.05 F-c=+0e+00 max|dF|=0.897 max|dF-rhs|=4.4e-13
+star with three ends               mu=-0.05 F-c=+0e+00 max|dF|=1.159 max|dF-rhs|=1.1e-12
+circle with a tail                 mu=-0.05 F-c=+7e-16 max|dF|=1.219 max|dF-rhs|=9.5e-13
+circle, one brane                  mu=-0.05 F-c=+0e+00 max|dF|=0.490 max|dF-rhs|=2.5e-13
+circle, three branes               mu=+0.05 F-c=-5e-16 max|dF|=1.439 max|dF-rhs|=1.3e-11
+interval, two ends                 mu=-0.05 F-c=-3e-16 max|dF|=0.344 max|dF-rhs|=1.3e-12
+three edges between two branes     mu=-0.05 F-c=+6e-17 max|dF|=1.531 max|dF-rhs|=2.6e-12
+star with three ends               mu=-0.05 F-c=-3e-15 max|dF|=1.284 max|dF-rhs|=6.0e-12
+circle with a tail                 mu=-0.05 F-c=+1e-16 max|dF|=1.052 max|dF-rhs|=9.4e-13
