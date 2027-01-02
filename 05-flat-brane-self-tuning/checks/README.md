@@ -20,5 +20,9 @@ Python 3 with numpy, scipy and sympy. Each program takes less than about two min
 | `check_P_reader_remarks.py` | by the same session: Remarks 2, 3 and 5 of `parallel_branes.md` |
 | `check_Q_graph.py` | F = c and identity (7) of `finite_shapes_and_far_branes.md` at exact solutions against finite differences: circles, an interval, and branching shapes |
 | `check_Q_arms_reader.py` | written by the Claude session that read `finite_shapes_and_far_branes.md` (line breaks restored from a printed copy): the identity of Step 6 of Part 2 with inner branes and all three kinds of ends |
+| `check_T_identity.py` | identity (5) of `no_settling_down.md` at data that are not solutions, against finite differences: six shapes |
+| `check_T_split.py` | the decomposition of the field equations in Part 2, Step 1 of `no_settling_down.md`, symbolically, for a homogeneous and isotropic metric with flat space |
+| `check_T_runaway.py` | Remark 4 of `no_settling_down.md`: the known solution in which the distance of two branes grows without bound |
+| `check_T_circle.py` | Remark 6 of `no_settling_down.md`: a circle along which the light cones turn |
 
 These programs check identities, constants and exponents. They do not replace the proofs.

@@ -1,0 +1,12 @@
+circle, one brane                  violation=0.13 max|g dF|=0.248 max|g dF-rhs|=4.9e-08
+circle, three branes               violation=0.48 max|g dF|=1.649 max|g dF-rhs|=1.9e-07
+interval, two ends                 violation=0.38 max|g dF|=0.789 max|g dF-rhs|=1.5e-07
+three edges between two branes     violation=1.09 max|g dF|=1.829 max|g dF-rhs|=1.6e-06
+star with three ends               violation=5.12 max|g dF|=2.289 max|g dF-rhs|=2.2e-05
+circle with a tail                 violation=1.50 max|g dF|=100.521 max|g dF-rhs|=7.9e-06
+circle, one brane                  violation=0.13 max|g dF|=0.174 max|g dF-rhs|=3.0e-08
+circle, three branes               violation=1.00 max|g dF|=1.013 max|g dF-rhs|=6.5e-07
+interval, two ends                 violation=0.92 max|g dF|=0.618 max|g dF-rhs|=1.8e-07
+three edges between two branes     violation=5.45 max|g dF|=146.007 max|g dF-rhs|=2.3e-03
+star with three ends               violation=0.47 max|g dF|=0.836 max|g dF-rhs|=4.5e-07
+circle with a tail                 violation=0.55 max|g dF|=0.548 max|g dF-rhs|=4.6e-08
