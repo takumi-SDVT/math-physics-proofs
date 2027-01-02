@@ -1,0 +1,4 @@
+residuals tt,xx,yy: [0, 0, 0]  ty: 0
+box phi: 0
+sinh: residuals tt,xx,yy: [0, 0, 0]  ty: 0
+sinh: box phi: 0

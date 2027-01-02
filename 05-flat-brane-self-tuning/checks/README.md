@@ -24,5 +24,9 @@ Python 3 with numpy, scipy and sympy. Each program takes less than about two min
 | `check_T_split.py` | the decomposition of the field equations in Part 2, Step 1 of `no_settling_down.md`, symbolically, for a homogeneous and isotropic metric with flat space |
 | `check_T_runaway.py` | Remark 4 of `no_settling_down.md`: the known solution in which the distance of two branes grows without bound |
 | `check_T_circle.py` | Remark 6 of `no_settling_down.md`: a circle along which the light cones turn |
+| `check_U_identity.py` | identities (7) and (8) of `no_eternal_oscillation.md`, symbolically |
+| `check_U_geometric.py` | the two identities in the proof of Lemma 4 (iv) there, symbolically |
+| `check_U_flow.py` | the motion of slices of Step 1 there, solved numerically in the expanding solution of Remark 3, and the same on four grids (evidence, not proof; takes a few minutes) |
+| `check_U_separable.py` | Remark 9 (a) there: the solution with a³ proportional to sin(3ωt), and the one with sinh(3ωt) |
 
 These programs check identities, constants and exponents. They do not replace the proofs.
